@@ -1,0 +1,140 @@
+{
+  "intros": {
+    "1": {
+      "nome": "Certificação CPA (ANBIMA 2026)",
+      "oque": "Certificação de entrada obrigatória do novo modelo ANBIMA 2026 (50 questões: 40 contextualizadas + 10 árvores de decisão, 2h30, corte 70%, taxa R$ 225). Pré-requisito formal para C-Pro R e C-Pro I.",
+      "porque": "Sem CPA ativa, 90% das vagas comerciais em bancos privados e cooperativas em Recife cortam o currículo já na triagem automática. Como você já bateu 45/50 (90%) no Simulado #1, o foco aqui é fechar os 5 erros e aprovar rápido.",
+      "sai": [
+        "Erros do Simulado #1 corrigidos sem hesitação (FIIs, PGBL/VGBL, finanças comportamentais, ética)",
+        "3 simulados balanceados >= 85% em tempo de prova",
+        "Certificado CPA ANBIMA ativo no currículo e LinkedIn"
+      ]
+    },
+    "2": {
+      "nome": "Vendas & Atendimento — Base Gratuita",
+      "oque": "Trilha enxuta de cursos gratuitos com certificado de instituições reconhecidas pelo RH bancário e PMEs: Sebrae, Fundação Bradesco (Escola Virtual), FGV Online e Santander Open Academy.",
+      "porque": "Quem vem de Engenharia/TI precisa comprovar interesse real em atendimento e negociação sem gastar semanas nem dinheiro à toa. Sebrae conversa direto com conta PJ e cooperativas (Sicredi/Sicoob/Unicred); Bradesco e FGV reforçam marca no CV.",
+      "sai": [
+        "Vocabulário comercial de atendimento consultivo e gestão de objeções",
+        "Certificados gratuitos de Sebrae, Fundação Bradesco, FGV e Santander Open Academy",
+        "Base de relacionamento voltada a varejo PF, PMEs e cooperativas"
+      ]
+    },
+    "3": {
+      "nome": "Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
+      "oque": "Cursos pagos de curta duração emitidos diretamente pelas duas maiores associações de bancos do Brasil: FEBRABAN Educação (antigo INFI) e ABBC.",
+      "porque": "Cursos genéricos de 'gurus de vendas' não dialogam com compliance, suitability e margem bancária. FEBRABAN e ABBC falam exatamente a língua dos gerentes regionais de Itaú, Bradesco, Santander, Safra e cooperativas.",
+      "sai": [
+        "Domínio de abordagem consultiva, ciclo de vida e objeções em produtos bancários",
+        "Visão integrada da prateleira PF/PJ (crédito, seguros, consórcio, previdência, adquirência)",
+        "Negociação focada em LTV, cross-sell e defesa de margem para clientes PJ/Alta Renda"
+      ]
+    },
+    "4": {
+      "nome": "Certificação C-Pro R (ANBIMA — Relacionamento)",
+      "oque": "Certificação comercial da nova trilha em Y da ANBIMA (45 questões: 30 contextualizadas + 15 cases/árvores de decisão, 2h30, taxa R$ 500). Exige CPA ativa.",
+      "porque": "É a credencial que separa o atendimento básico de agência das cadeiras comerciais de maior remuneração: Assistente Alta Renda, Gerente de Relacionamento PF/PJ (Uniclass, Select, Prime, Safra) e Cooperativas.",
+      "sai": [
+        "Domínio dos 4 módulos oficiais (prospecção, análise do cliente, indicação e monitoramento)",
+        "Alta precisão em cases e árvores de decisão de suitability (API)",
+        "Certificado C-Pro R ativo no currículo"
+      ]
+    },
+    "5": {
+      "nome": "Venda Consultiva, Prateleira PF/PJ & Roleplay",
+      "oque": "Aplicação prática de SPIN Selling, método de reunião consultiva em 4 fases, produtos reais de agência (crédito, consórcio, seguros, PGBL/VGBL, matriz pós-IR) e simulações faladas de objeções.",
+      "porque": "A maioria dos engenheiros é reprovada na entrevista comercial não por falta de inteligência, mas por empurrar produto sem fazer discovery ou travar no roleplay ('me venda este produto').",
+      "sai": [
+        "Execução fluida de reunião consultiva (Discovery -> Diagnóstico -> 3 Caixas -> Fechamento)",
+        "Respostas prontas para as 5 objeções clássicas de agência e CDB de concorrente",
+        "Explicação clara e em 2 frases de cada produto da prateleira PF/PJ"
+      ]
+    },
+    "6": {
+      "nome": "Funil Comercial Recife (CV, Cooperativas & Bancos)",
+      "oque": "Reposicionamento completo de CV e LinkedIn (respeitando NDA), preparação de 6 histórias STAR e funil ativo de candidaturas + abordagem direta a gerentes de Recife (Sicredi, Sicoob, Unicred, Itaú, Bradesco, Santander).",
+      "porque": "Seu LinkedIn atual de Backend Dev gera rejeição automática em vagas comerciais. Em Recife, cooperativas e bancos privados contratam muito via indicação de gerentes de agência combinada com Gupy/portais oficiais.",
+      "sai": [
+        "CV comercial bancário de 1 página sem ruído técnico e sob compliance de NDA",
+        "Cadência semanal de candidaturas e abordagens diretas a gestores de Recife",
+        "Prontidão completa para entrevista STAR + dinâmica comercial"
+      ]
+    },
+    "7": {
+      "nome": "Certificação C-Pro I (ANBIMA — Investimentos)",
+      "oque": "Perna técnica avançada da trilha em Y da ANBIMA (40 questões, 2h30, exige CPA ativa), voltada a construção de carteiras, produtos complexos e suporte técnico a gerentes.",
+      "porque": "Libera a transição de gerente/assistente comercial para Especialista de Investimentos, elevando remuneração fixa, variável e autoridade técnica frente a clientes Alta Renda.",
+      "sai": [
+        "Domínio técnico de RF, RV, fundos, derivativos, previdência e tributação",
+        "Capacidade de estruturar carteiras recomendadas e monitorar risco/retorno",
+        "Certificado C-Pro I ativo"
+      ]
+    },
+    "8": {
+      "nome": "Negociação Executiva & Vendas B2B Tier 1 (Pagos)",
+      "oque": "Formação executiva paga em escolas de negócios referência no mercado financeiro: Insper (Negociação Estratégica — Modelo Harvard / Vendas B2B) e Saint Paul / LIT.",
+      "porque": "Recomendado após o ingresso no banco (idealmente com subsídio corporativo) para subir o nível de negociação com empresários, médicos, CFOs e clientes PJ/Alta Renda.",
+      "sai": [
+        "Negociação baseada em princípios (Método Harvard) em mesas complexas",
+        "Storytelling de valor e condução de vendas consultivas B2B/PJ",
+        "Sinalização executiva Tier 1 no currículo"
+      ]
+    },
+    "9": {
+      "nome": "Certificação CFP® (Planejar — 8 Módulos)",
+      "oque": "Certificação internacional de Planejamento Financeiro Pessoal (140 questões / 7h em prova completa ou modular + Plano Financeiro Integrado + comprovação de experiência PF).",
+      "porque": "É o padrão ouro do Brasil para Especialista Sênior e porta de entrada real para Private Banking. Buscar subsídio/bolsa do banco após o ingresso.",
+      "sai": [
+        "Domínio dos 8 módulos (planejamento, investimentos, aposentadoria, riscos/seguros, fiscal, sucessório, ética)",
+        "Plano Financeiro Integrado aprovado",
+        "Elegibilidade ao selo CFP®"
+      ]
+    },
+    "10": {
+      "nome": "Valuation para Empresários & CFA® Level I",
+      "oque": "Aulas abertas de Valuation & Corporate Finance (Aswath Damodaran — NYU Stern, gratuito) + preparação estruturada para o CFA® Level I (com patrocínio do banco).",
+      "porque": "Alavanca sua graduação em Engenharia de Produção para conversar de igual para igual com donos de empresas sobre WACC, dívida, caixa e M&A — e abre a trilha Private Global / Asset / Corporate.",
+      "sai": [
+        "Leitura crítica de balanços, WACC, fluxo de caixa e estrutura de capital PJ",
+        "Base consolidada para o exame CFA® Level I (e futura equivalência CFG/CGA)",
+        "Posicionamento híbrido comercial + quantitativo de elite"
+      ]
+    }
+  },
+  "levels": {
+    "base": {
+      "nome": "Entrada Comercial",
+      "pilares": [
+        1,
+        2,
+        3
+      ],
+      "meta": "Aprovar na CPA ANBIMA 2026 + concluir cursos gratuitos e pagos de vendas bancárias (FEBRABAN / ABBC)"
+    },
+    "pleno": {
+      "nome": "Alta Renda & Ingresso",
+      "pilares": [
+        4,
+        5,
+        6
+      ],
+      "meta": "Aprovar na C-Pro R, dominar venda consultiva (SPIN + roleplay) e assinar entrada CLT em Recife"
+    },
+    "senior": {
+      "nome": "Especialista & CFP®",
+      "pilares": [
+        7,
+        8,
+        9
+      ],
+      "meta": "Aprovar na C-Pro I, elevar negociação B2B/executivo (Insper/Saint Paul) e concluir CFP® (8 módulos)"
+    },
+    "staff": {
+      "nome": "Private & Elite Global",
+      "pilares": [
+        10
+      ],
+      "meta": "Valuation para atendimento a empresários (Damodaran) e preparação estruturada CFA® Level I"
+    }
+  }
+}

@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plano Bancário Comercial · Pedro</title>
+<meta name="description" content="Trilha prática para a área comercial bancária em Recife: certificações ANBIMA 2026 (CPA, C-Pro R, C-Pro I), CFP®, cursos gratuitos e pagos de vendas consultivas (FEBRABAN, ABBC, Sebrae, Bradesco, FGV, Insper, Saint Paul) e funil de ingresso. 10 módulos, 490 horas estimadas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --canvas:#F3F5F9; --card:#FFFFFF; --sunk:#E8ECF4; --ink:#0B1B3F; --ink-2:#26324F; --muted:#5B6785; --line:#DCE2EC; --line-2:#EEF1F6;
+  --base:#475569; --pleno:#0F766E; --senior:#6D28D9; --staff:#C2410C;
+  --lvl:var(--pleno); --hero:var(--lvl); --focus:#2563EB; --topbg:rgba(243,245,249,.86);
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Figtree",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r:14px; color-scheme:light;
+}
+:root[data-theme="dark"]{
+  --canvas:#0B1220; --card:#121B2E; --sunk:#1A2540; --ink:#E8EDF7; --ink-2:#C9D2E4; --muted:#8B97B3; --line:#24304A; --line-2:#1B2640;
+  --base:#7C8BA5; --pleno:#2DB3A3; --senior:#A78BFA; --staff:#FB8C4A; --focus:#60A5FA; --topbg:rgba(11,18,32,.82); --hero:color-mix(in oklab,var(--lvl) 52%,#000);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --canvas:#0B1220; --card:#121B2E; --sunk:#1A2540; --ink:#E8EDF7; --ink-2:#C9D2E4; --muted:#8B97B3; --line:#24304A; --line-2:#1B2640;
+    --base:#7C8BA5; --pleno:#2DB3A3; --senior:#A78BFA; --staff:#FB8C4A; --focus:#60A5FA; --topbg:rgba(11,18,32,.82); --hero:color-mix(in oklab,var(--lvl) 52%,#000);
+    color-scheme:dark;
+  }
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--canvas);color:var(--ink);font:15px/1.55 var(--body);min-height:100vh}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:var(--topbg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:20px;padding:12px 24px;max-width:1440px;margin:auto}
+.brand{font:800 18px var(--display);letter-spacing:-.02em;white-space:nowrap}
+.brand span{color:var(--muted);font-weight:500}
+.xp{flex:1;display:flex;gap:4px;height:10px;min-width:120px}
+.xp-seg{position:relative;border-radius:99px;background:var(--sunk);overflow:hidden}
+.xp-seg i{position:absolute;inset:0;width:0;border-radius:99px;background:var(--c);transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.xp-legend{display:flex;gap:14px;font:500 12px var(--mono);color:var(--muted);white-space:nowrap}
+.xp-legend b{color:var(--ink)}
+.tabs{display:flex;background:var(--sunk);border-radius:99px;padding:3px}
+.tabs button{padding:6px 14px;border-radius:99px;font-weight:600;font-size:13px;color:var(--muted)}
+.tabs button[aria-pressed="true"]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(11,27,63,.14)}
+.icon-btn{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:var(--muted);border:1px solid var(--line);background:var(--card)}
+.icon-btn:hover{color:var(--ink)}
+.icon-btn svg{width:18px;height:18px}
+
+.notice{max-width:1440px;margin:12px auto 0;padding:12px 16px;display:flex;gap:14px;align-items:center;justify-content:space-between;
+  background:color-mix(in oklab,#F79009 14%,var(--card));border:1px solid color-mix(in oklab,#F79009 45%,var(--card));border-radius:12px;font-size:14px}
+.notice p{color:var(--ink)}
+
+/* layout */
+.shell{display:grid;grid-template-columns:300px minmax(0,1fr);max-width:1440px;margin:auto}
+aside.side{position:sticky;top:61px;height:calc(100vh - 61px);overflow:auto;padding:18px 16px 40px;border-right:1px solid var(--line)}
+.summary{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 14px 12px;margin-bottom:20px}
+.summary .row{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:3px 0}
+.summary .row span{color:var(--muted)}
+.summary .row b{font-weight:700;text-align:right}
+.summary .now{font:700 13px var(--display);margin:8px 0 2px;color:var(--ink)}
+.summary .next{font-size:12.5px;color:var(--muted)}
+.summary button{margin-top:10px;width:100%;padding:8px;border-radius:10px;background:var(--sunk);font-weight:600;font-size:13px}
+.summary button:hover{background:var(--line)}
+.lv{margin-bottom:20px}
+.lv-h{display:flex;justify-content:space-between;align-items:baseline;padding:0 8px 8px}
+.lv-h strong{font:700 13px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--c)}
+.lv-h small{font:500 11px var(--mono);color:var(--muted)}
+.mod{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;padding:7px 8px;border-radius:10px;transition:background .15s}
+.mod:hover{background:var(--sunk)}
+.mod[aria-current="true"]{background:var(--card);box-shadow:0 1px 4px rgba(11,27,63,.1),inset 3px 0 0 var(--c)}
+.mod .nm{font-size:13.5px;font-weight:600;line-height:1.25}
+.mod .nm small{display:block;font:500 11px var(--mono);color:var(--muted)}
+.mod .h{font:500 11px var(--mono);color:var(--muted)}
+.ring{width:34px;height:34px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:4}
+.ring .bg{stroke:var(--sunk)}
+.ring .fg{stroke:var(--c);stroke-linecap:round;transition:stroke-dashoffset 1s cubic-bezier(.2,.8,.2,1)}
+
+main.main{padding:28px 36px 80px;min-width:0}
+
+/* hero do modulo */
+.hero{position:relative;border-radius:22px;padding:34px 36px 30px;color:#fff;overflow:hidden;
+  background:radial-gradient(120% 140% at 100% 0%,color-mix(in oklab,var(--hero) 70%,#fff) 0%,var(--hero) 45%,color-mix(in oklab,var(--hero) 65%,#000) 100%)}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;border:46px solid rgba(255,255,255,.08);pointer-events:none}
+.eyebrow{font:500 12px var(--mono);letter-spacing:.04em;opacity:.88}
+.hero h1{font:800 clamp(32px,4.4vw,54px)/1.02 var(--display);letter-spacing:-.03em;margin:10px 0 18px;max-width:18ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stat{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.24);border-radius:99px;padding:6px 14px;font:500 13px var(--mono)}
+.cta{margin-top:22px;display:inline-flex;align-items:center;gap:8px;background:#fff;color:color-mix(in oklab,var(--hero) 85%,#000);font-weight:700;padding:11px 20px;border-radius:12px;transition:transform .15s;text-decoration:none;max-width:100%}
+.cta:hover{transform:translateY(-2px)}
+.hero-nav{position:absolute;right:24px;bottom:24px;display:flex;gap:8px;z-index:1}
+.hero-nav button{width:38px;height:38px;border-radius:12px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);color:#fff;font-size:18px}
+.hero-nav button:disabled{opacity:.35;cursor:default}
+
+.intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:20px 0 28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.card h3{font:700 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--lvl);margin-bottom:8px}
+.card p{color:var(--ink-2)}
+.card ul{padding-left:0;list-style:none;display:grid;gap:8px}
+.card li{display:flex;gap:9px;align-items:flex-start;color:var(--ink-2)}
+.card li::before{content:"";flex:none;width:8px;height:8px;margin-top:7px;border-radius:2px;background:var(--lvl);transform:rotate(45deg)}
+
+.marco{display:flex;gap:16px;align-items:center;background:var(--card);border:1px dashed var(--lvl);border-radius:var(--r);padding:16px 20px;margin-bottom:28px}
+.marco .flag{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in oklab,var(--lvl) 14%,var(--card));color:var(--lvl);font-size:20px}
+.marco b{display:block;font:700 15px var(--display)}
+.marco span{color:var(--muted);font-size:14px}
+.marco.ok{border-style:solid}
+
+.syl-h{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:12px;flex-wrap:wrap}
+.syl-h h2{font:700 24px var(--display);letter-spacing:-.02em}
+.toggle{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);cursor:pointer}
+.toggle input{accent-color:var(--lvl);width:16px;height:16px}
+.course{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:10px;overflow:hidden}
+.course.active{border-color:var(--lvl);box-shadow:0 0 0 3px color-mix(in oklab,var(--lvl) 18%,transparent)}
+.course>button{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:center;width:100%;text-align:left;padding:14px 18px}
+.c-t{font-weight:600}
+.c-t small{display:block;font:500 11px var(--mono);color:var(--muted);margin-top:2px}
+.c-t .now{display:inline-block;margin-left:8px;font:700 10px var(--mono);letter-spacing:.06em;color:#fff;background:var(--lvl);padding:2px 7px;border-radius:99px;vertical-align:2px}
+.c-p{font:500 12px var(--mono);color:var(--muted);white-space:nowrap}
+.chev{transition:transform .25s;color:var(--muted)}
+.course[data-open] .chev{transform:rotate(180deg)}
+.c-body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
+.course[data-open] .c-body{grid-template-rows:1fr}
+.c-body>div{overflow:hidden}
+.task{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:start;padding:12px 18px;border-top:1px solid var(--line-2)}
+.task label{cursor:pointer}
+.chk{appearance:none;width:22px;height:22px;border:2px solid var(--line);border-radius:7px;margin-top:1px;display:grid;place-items:center;transition:background .2s,border-color .2s;cursor:pointer;background:var(--card)}
+.chk:hover{border-color:var(--lvl)}
+.chk:checked{background:var(--lvl);border-color:var(--lvl);animation:pop .3s}
+.chk:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+@keyframes pop{50%{transform:scale(1.2)}}
+.tx{font-size:14px;display:block}
+.pt{font:500 11px var(--mono);color:var(--muted)}
+.task.done .tx{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+.meta{display:flex;gap:8px;margin-top:5px;flex-wrap:wrap}
+.pill{font:500 11px var(--mono);background:var(--sunk);color:var(--ink-2);border-radius:6px;padding:2px 8px;text-decoration:none}
+a.pill:hover{background:color-mix(in oklab,var(--lvl) 16%,var(--card));color:var(--lvl)}
+.hr{font:500 12px var(--mono);color:var(--muted)}
+.empty{padding:28px;text-align:center;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--r)}
+
+/* roadmap */
+.mapwrap{max-width:1440px;margin:auto;padding:28px 24px 60px}
+.road{max-width:980px;margin:0 auto;position:relative;padding:10px 0 60px}
+.road::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;background:linear-gradient(var(--base),var(--pleno) 15%,var(--senior) 50%,var(--staff) 85%);transform:translateX(-50%);border-radius:3px}
+.road-lv{position:relative;text-align:center;margin:34px 0 18px}
+.road-lv span{display:inline-block;background:var(--c);color:#fff;font:700 13px var(--display);letter-spacing:.08em;text-transform:uppercase;padding:8px 18px;border-radius:99px}
+.node{position:relative;width:calc(50% - 34px);margin:12px 0}
+.node.r{margin-left:auto}
+.node button{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;transition:transform .2s,box-shadow .2s}
+.node button:hover{transform:translateY(-3px);box-shadow:0 10px 24px -12px rgba(11,27,63,.4)}
+.node::before{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--canvas);border:4px solid var(--c);transform:translateY(-50%);box-sizing:border-box}
+.node.l::before{right:-43px}.node.r::before{left:-43px}
+.node.full::before{background:var(--c)}
+.node.cur::before{box-shadow:0 0 0 6px color-mix(in oklab,var(--c) 25%,transparent);animation:beat 1.8s ease-in-out infinite}
+@keyframes beat{50%{box-shadow:0 0 0 11px color-mix(in oklab,var(--c) 8%,transparent)}}
+.node .n{font:700 13px var(--mono);color:var(--c)}
+.node .t{font-weight:700;font-family:var(--display)}
+.node .t small{display:block;font:400 13px var(--body);color:var(--muted)}
+
+/* ritmo e prazo */
+dialog{border:1px solid var(--line);border-radius:18px;padding:0;background:var(--card);color:var(--ink);width:min(520px,calc(100% - 32px));box-shadow:0 30px 80px -30px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(11,27,63,.35);backdrop-filter:blur(2px)}
+dialog[open]{animation:up .3s cubic-bezier(.2,.8,.2,1)}
+.dlg-h{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.dlg-h h2{font:700 20px var(--display)}
+.dlg-b{padding:18px 22px 22px;display:grid;gap:18px}
+.fld label{display:block;font:600 13px var(--body);margin-bottom:6px}
+.fld input[type=date],.fld input[type=number]{border:1px solid var(--line);background:var(--canvas);border-radius:10px;padding:8px 10px;width:100%}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.presets button{padding:6px 12px;border-radius:99px;border:1px solid var(--line);font:500 13px var(--mono)}
+.presets button[aria-pressed="true"]{background:var(--ink);color:var(--canvas);border-color:var(--ink)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi{background:var(--canvas);border-radius:12px;padding:10px 12px}
+.kpi span{display:block;font-size:12px;color:var(--muted)}
+.kpi b{font:700 17px var(--display)}
+.hint{font-size:12.5px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:8px}
+.btn{padding:9px 14px;border-radius:10px;border:1px solid var(--line);font-weight:600;font-size:13px;background:var(--card)}
+.btn:hover{background:var(--sunk)}
+.btn.primary{background:var(--ink);color:var(--canvas);border-color:var(--ink)}
+.btn.danger{color:#B42318}
+
+/* entrada */
+.in>*{animation:up .55s cubic-bezier(.2,.8,.2,1) both}
+.in>*:nth-child(2){animation-delay:.07s}.in>*:nth-child(3){animation-delay:.14s}.in>*:nth-child(4){animation-delay:.21s}.in>*:nth-child(5){animation-delay:.28s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+
+@media (max-width:980px){
+  .shell{grid-template-columns:1fr}
+  aside.side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;padding:12px 16px;align-items:center}
+  .summary{display:none}
+  .lv{margin:0;display:flex;gap:6px;align-items:center}.lv-h{display:none}
+  .mod{grid-template-columns:34px auto;white-space:nowrap}.mod .h{display:none}
+  main.main{padding:20px 16px 60px}
+  .intro{grid-template-columns:1fr}
+  .xp-legend{display:none}
+  .road::before{left:18px}
+  .node,.node.r{width:auto;margin-left:44px}
+  .node.l::before,.node.r::before{left:-35px;right:auto}
+  .road-lv{text-align:left}
+}
+@media (max-width:600px){
+  .top-in{flex-wrap:wrap;gap:10px;padding:10px 16px}
+  .xp{order:3;flex-basis:100%}
+  .hero{padding:26px 22px 76px}
+  .course>button{grid-template-columns:minmax(0,1fr) auto}
+  .c-p{display:none}
+  .mapwrap{padding:20px 16px 40px}
+}
+
+.top-in{flex-wrap:wrap}
+.xp-legend{flex-wrap:wrap;white-space:normal}
+.plan-context{max-width:1440px;margin:auto;padding:18px 24px 0}
+.plan-context details{padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.plan-context summary{cursor:pointer}
+.plan-context p{font-size:14px;line-height:1.5;margin-top:6px}
+</style>
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <div class="brand">Bancário Comercial <span>· Pedro</span></div>
+  <div class="xp" id="xp" role="img"></div>
+  <div class="xp-legend" id="xpLegend" aria-hidden="true"></div>
+  <div class="tabs" role="group" aria-label="Visualização">
+    <button type="button" id="tabMod" aria-pressed="true">Módulos</button>
+    <button type="button" id="tabMap" aria-pressed="false">Roadmap</button>
+  </div>
+  <button type="button" class="icon-btn" id="settingsBtn" aria-label="Ritmo e prazo" title="Ritmo e prazo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></button>
+  <button type="button" class="icon-btn" id="themeBtn" aria-label="Alternar tema claro ou escuro" title="Tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+</div></header>
+<div class="notice" id="notice" role="alert" hidden><p id="noticeText"></p><button type="button" class="btn" id="noticeClose">Entendi</button></div>
+
+<section class="plan-context" aria-label="Objetivo e prioridades"><details>
+  <summary><strong>Entrar na área comercial bancária em Recife e escalar até Especialista / Private</strong> · prioridades do plano</summary>
+  <p><strong>Sequência de entrada (Degraus 1 e 2):</strong> fechar CPA ANBIMA 2026 (já em 90% no Simulado #1) → cursos gratuitos curtos de atendimento/vendas (Sebrae, Fundação Bradesco, FGV, Santander Open Academy) → cursos pagos de chancela bancária (FEBRABAN Educação e ABBC) → certificação C-Pro R → roleplay SPIN Selling e funil ativo em cooperativas (Sicredi, Sicoob, Unicred) e bancos privados (Itaú, Bradesco, Santander).</p>
+  <p><strong>Sequência pós-ingresso (Degraus 3 e 4):</strong> certificação C-Pro I → negociação executiva Tier 1 (Insper / Saint Paul, preferencialmente com subsídio do banco) → certificação CFP® (8 módulos) → Valuation (Damodaran) e trilha CFA® Level I.</p>
+  <p class="hint">Regra de ouro: nunca deixar curso livre de vendas atrasar a aprovação na CPA ou na C-Pro R. Ajuste a carga semanal (padrão 8h/sem) no botão de configurações para recalcular todas as datas automaticamente.</p>
+</details></section>
+
+<div class="shell" id="shell">
+  <aside class="side" id="side" aria-label="Módulos"></aside>
+  <main class="main" id="main"></main>
+</div>
+<div class="mapwrap" id="map" hidden></div>
+
+<dialog id="settings" aria-labelledby="settingsTitle">
+  <div class="dlg-h"><h2 id="settingsTitle">Ritmo e prazo</h2><button type="button" class="icon-btn" id="closeSettings" aria-label="Fechar">×</button></div>
+  <div class="dlg-b">
+    <div class="kpis" id="kpis"></div>
+    <div class="fld"><label for="weeklyHours">Horas semanais disponíveis para este plano</label>
+      <div class="presets" id="presets"></div>
+      <input type="number" id="weeklyHours" min="1" max="80" step="1"></div>
+    <div class="fld"><label for="startDate">Data de início</label><input type="date" id="startDate"></div>
+    <div><div class="actions"><button type="button" class="btn primary" id="recalcBtn">Recalcular a partir de hoje</button></div>
+      <p class="hint" id="recalcInfo"></p></div>
+    <div class="actions">
+      <button type="button" class="btn" id="exportBtn">Exportar progresso</button>
+      <button type="button" class="btn" id="importBtn">Importar progresso</button>
+      <button type="button" class="btn danger" id="resetBtn">Resetar progresso</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+    </div>
+  </div>
+</dialog>
+
+<script>
+const DEFAULT_WEEKS = [{"id": 1, "fase": "fase1", "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)", "title": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1", "nivel": "base", "tasks": [{"text": "Corrigir Q24 e Q29: tributação de FIIs (20% DARF no ganho de capital, sem isenção de R$ 20k) e PGBL (IR sobre total) vs VGBL (IR sobre rendimentos).", "platform": "ANBIMA Edu (Gratuito)", "link": "https://anbimaedu.com.br/", "hours": 4, "course": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1", "completed": false, "id": "1_1"}, {"text": "Corrigir Q33, Q34 e Q35: finanças comportamentais (Aversão à Perda / Efeito Disposição vs Ancoragem) e práticas vedadas (Churning vs Spoofing).", "platform": "ANBIMA Edu (Gratuito)", "link": "https://anbimaedu.com.br/", "hours": 4, "course": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1", "completed": false, "id": "1_2"}]}, {"id": 2, "fase": "fase1", "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)", "title": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão", "nivel": "base", "tasks": [{"text": "Executar Simulado Balanceado #1 (50 questões em 2h30, foco nas 10 questões de árvore de decisão) e revisar 100% dos erros.", "platform": "TopInvest · Simulados", "link": "https://www.topinvest.com.br/", "hours": 5, "course": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão", "completed": false, "id": "2_1"}]}, {"id": 3, "fase": "fase1", "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)", "title": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão", "nivel": "base", "tasks": [{"text": "Executar Simulado Balanceado #2 (50 questões cronometradas) buscando >= 85% de acertos gerais e >= 80% em contextualizadas.", "platform": "TopInvest · Simulados", "link": "https://www.topinvest.com.br/", "hours": 5, "course": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão", "completed": false, "id": "3_1"}]}, {"id": 4, "fase": "fase1", "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)", "title": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão", "nivel": "base", "tasks": [{"text": "Executar Simulado Balanceado #3 de validação final + revisão de ética, PLD/FT, API (suitability) e produtos básicos.", "platform": "ANBIMA Certificações", "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/", "hours": 4, "course": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão", "completed": false, "id": "4_1"}]}, {"id": 5, "fase": "fase1", "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)", "title": "3/3 · CPA ANBIMA 2026 — Inscrição e Prova Oficial (Taxa R$ 225)", "nivel": "base", "tasks": [{"text": "Agendar e realizar exame oficial da Nova CPA (50 questões, 2h30, nota de corte 70% = 35 acertos) e emitir certificado no ANBIMA Edu.", "platform": "ANBIMA Edu · Exame Oficial (Pago R$ 225)", "link": "https://anbimaedu.com.br/", "hours": 4, "course": "3/3 · CPA ANBIMA 2026 — Inscrição e Prova Oficial (Taxa R$ 225)", "completed": false, "id": "5_1"}], "marketMilestone": {"role": "Certificado CPA ANBIMA 2026", "description": "Pré-requisito obrigatório destravado: currículo habilitado para triagem comercial em bancos privados e cooperativas."}}, {"id": 6, "fase": "fase2", "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita", "title": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)", "nivel": "base", "tasks": [{"text": "Concluir módulos 1 e 2: princípios de atendimento consultivo, geração de valor, escuta ativa e jornada do cliente.", "platform": "Sebrae (Gratuito)", "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline", "hours": 4, "course": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)", "completed": false, "id": "6_1"}, {"text": "Concluir módulos finais: gestão de reclamações, fidelização, uso de CRM e emissão do certificado digital Sebrae.", "platform": "Sebrae (Gratuito)", "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline", "hours": 4, "course": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)", "completed": false, "id": "6_2"}]}, {"id": 7, "fase": "fase2", "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita", "title": "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)", "nivel": "base", "tasks": [{"text": "Concluir 'Comunicação no Processo de Vendas para Pequenos Negócios' (abordagem empática, ciclo comercial e perfil de PMEs/conta PJ).", "platform": "Sebrae (Gratuito)", "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline", "hours": 4, "course": "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)", "completed": false, "id": "7_1"}, {"text": "Concluir 'Negociação para Empreendedores' (acordos ganha-ganha, condução de objeções e fechamento) e emitir certificado.", "platform": "Sebrae (Gratuito)", "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline", "hours": 3, "course": "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)", "completed": false, "id": "7_2"}]}, {"id": 8, "fase": "fase2", "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita", "title": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)", "nivel": "base", "tasks": [{"text": "Concluir curso de Atendimento ao Público / Postura Profissional na Escola Virtual Fundação Bradesco + avaliação final.", "platform": "Fundação Bradesco (Gratuito)", "link": "https://www.ev.org.br/cursos", "hours": 3, "course": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)", "completed": false, "id": "8_1"}, {"text": "Concluir curso de Comunicação Empresarial ou Estratégia de Negócios na Escola Virtual Fundação Bradesco + certificado.", "platform": "Fundação Bradesco (Gratuito)", "link": "https://www.ev.org.br/cursos", "hours": 3, "course": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)", "completed": false, "id": "8_2"}]}, {"id": 9, "fase": "fase2", "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita", "title": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)", "nivel": "base", "tasks": [{"text": "Concluir curso gratuito FGV: 'Aspectos Conceituais Associados ao Processo de Negociação' ou 'Empreendedorismo para o Mercado Financeiro'.", "platform": "FGV Online (Gratuito)", "link": "https://educacao-executiva.fgv.br/cursos/gratuitos", "hours": 3, "course": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)", "completed": false, "id": "9_1"}, {"text": "Concluir 1 módulo curto de Negociação ou Comunicação Persuasiva no Santander Open Academy + certificado.", "platform": "Santander Open Academy (Gratuito)", "link": "https://www.santanderopenacademy.com/pt_br/index.html", "hours": 2, "course": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)", "completed": false, "id": "9_2"}], "marketMilestone": {"role": "Base Comercial Gratuita Concluída", "description": "Certificados Sebrae, Fundação Bradesco, FGV e Santander emitidos sem atrasar as certificações ANBIMA."}}, {"id": 10, "fase": "fase3", "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)", "title": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)", "nivel": "base", "tasks": [{"text": "Consultar turma vigente e concluir bloco 1: comportamento do consumidor bancário, ciclo de vida e jornada multicanal do cliente.", "platform": "FEBRABAN Educação (Pago)", "link": "https://febrabaneducacao.com.br/cursos", "hours": 6, "course": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)", "completed": false, "id": "10_1"}]}, {"id": 11, "fase": "fase3", "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)", "title": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)", "nivel": "base", "tasks": [{"text": "Concluir bloco 2: técnicas de abordagem consultiva, rapport, conexão e apresentação de valor em produtos financeiros.", "platform": "FEBRABAN Educação (Pago)", "link": "https://febrabaneducacao.com.br/cursos", "hours": 6, "course": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)", "completed": false, "id": "11_1"}]}, {"id": 12, "fase": "fase3", "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)", "title": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)", "nivel": "base", "tasks": [{"text": "Concluir bloco 3: gestão prática de objeções em agência, pós-venda, fidelização e emissão do certificado oficial FEBRABAN.", "platform": "FEBRABAN Educação (Pago)", "link": "https://febrabaneducacao.com.br/cursos", "hours": 6, "course": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)", "completed": false, "id": "12_1"}]}, {"id": 13, "fase": "fase3", "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)", "title": "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)", "nivel": "base", "tasks": [{"text": "Estudar prateleira PF e PJ (conta, crédito consignado, capital de giro, financiamentos, cartões, adquirência, seguros e consórcios).", "platform": "FEBRABAN Educação (Pago)", "link": "https://febrabaneducacao.com.br/cursos", "hours": 4, "course": "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)", "completed": false, "id": "13_1"}, {"text": "Estudar custos, tributação, oferta responsável (autorregulação FEBRABAN/BCB) e emitir certificado.", "platform": "FEBRABAN Educação (Pago)", "link": "https://febrabaneducacao.com.br/cursos", "hours": 4, "course": "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)", "completed": false, "id": "13_2"}]}, {"id": 14, "fase": "fase3", "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)", "title": "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)", "nivel": "base", "tasks": [{"text": "Concluir módulo 1: migração de venda transacional para consultiva/corporativa, LTV e proteção de margem em negociações bancárias.", "platform": "ABBC Educação Executiva (Pago)", "link": "https://abbc.org.br/educacao-executiva/", "hours": 4, "course": "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)", "completed": false, "id": "14_1"}, {"text": "Concluir módulo 2: cross-sell/up-sell estruturado, defesa de propostas para empresários/CFOs, gestão de carteira e certificado ABBC.", "platform": "ABBC Educação Executiva (Pago)", "link": "https://abbc.org.br/educacao-executiva/", "hours": 4, "course": "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)", "completed": false, "id": "14_2"}], "marketMilestone": {"role": "Chancela Bancária Comercial (FEBRABAN + ABBC)", "description": "Formação comercial paga diretamente das federações bancárias — forte diferenciação para Itaú, Bradesco, Santander, Safra e Cooperativas."}}, {"id": 15, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor", "nivel": "pleno", "tasks": [{"text": "Estudar prospecção ética, construção de confiança, jornada de relacionamento e comunicação transparente no modelo ANBIMA 2026.", "platform": "ANBIMA Edu (Gratuito / Oficial)", "link": "https://anbimaedu.com.br/", "hours": 6, "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor", "completed": false, "id": "15_1"}]}, {"id": 16, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor", "nivel": "pleno", "tasks": [{"text": "Resolver bateria de questões contextualizadas do Módulo 1 + revisão dos erros.", "platform": "TopInvest · Preparatório C-Pro R", "link": "https://www.topinvest.com.br/", "hours": 4, "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor", "completed": false, "id": "16_1"}]}, {"id": 17, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API", "nivel": "pleno", "tasks": [{"text": "Dominar levantamento patrimonial, fluxo de caixa, objetivos, horizonte, tolerância a risco e regras formais de suitability (API).", "platform": "ANBIMA Edu (Gratuito / Oficial)", "link": "https://anbimaedu.com.br/", "hours": 6, "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API", "completed": false, "id": "17_1"}]}, {"id": 18, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API", "nivel": "pleno", "tasks": [{"text": "Resolver bateria de questões de análise de perfil e desenquadramento (API vencido, recusa de perfil, termo de ciência).", "platform": "TopInvest · Preparatório C-Pro R", "link": "https://www.topinvest.com.br/", "hours": 6, "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API", "completed": false, "id": "18_1"}]}, {"id": 19, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos", "nivel": "pleno", "tasks": [{"text": "Dominar indicação de renda fixa, renda variável, fundos (Resolução CVM 175), previdência (PGBL/VGBL), COE e tributação comparada.", "platform": "ANBIMA Edu (Gratuito / Oficial)", "link": "https://anbimaedu.com.br/", "hours": 8, "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos", "completed": false, "id": "19_1"}]}, {"id": 20, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos", "nivel": "pleno", "tasks": [{"text": "Resolver bateria de cases de indicação de produtos para perfis conservador, moderado e arrojado.", "platform": "TopInvest · Preparatório C-Pro R", "link": "https://www.topinvest.com.br/", "hours": 6, "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos", "completed": false, "id": "20_1"}]}, {"id": 21, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)", "nivel": "pleno", "tasks": [{"text": "Estudar Módulo 4 (análise de portfólio, rebalanceamento e monitoramento contínuo) + 2 simulados completos (45q em 2h30: 30 contextualizadas + 15 cases/árvores).", "platform": "ANBIMA Certificações", "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/", "hours": 8, "course": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)", "completed": false, "id": "21_1"}]}, {"id": 22, "fase": "fase4", "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)", "title": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)", "nivel": "pleno", "tasks": [{"text": "Agendar e aprovar na prova oficial C-Pro R (taxa R$ 500) e atualizar selo no LinkedIn e CV.", "platform": "ANBIMA Edu · Exame Oficial (Pago R$ 500)", "link": "https://anbimaedu.com.br/", "hours": 4, "course": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)", "completed": false, "id": "22_1"}], "marketMilestone": {"role": "Certificado C-Pro R ANBIMA", "description": "Habilitação comercial completa para Varejo Alta Renda (Uniclass/Select/Prime), Gerência PJ e Cooperativas."}}, {"id": 23, "fase": "fase5", "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay", "title": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)", "nivel": "pleno", "tasks": [{"text": "Estudar módulos de Cidadania Financeira, finanças comportamentais e crédito consciente no portal do Banco Central.", "platform": "Banco Central do Brasil (Gratuito)", "link": "https://www.bcb.gov.br/cidadaniafinanceira", "hours": 4, "course": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)", "completed": false, "id": "23_1"}]}, {"id": 24, "fase": "fase5", "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay", "title": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)", "nivel": "pleno", "tasks": [{"text": "Mapear em ficha de 1 página a prateleira PF/PJ (crédito consignado, capital de giro, consórcio, seguro de vida/prestamista, previdência, adquirência e matriz pós-IR).", "platform": "Dossiê · Módulo 04 Produtos", "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#04-dominio-tecnico-produtos", "hours": 6, "course": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)", "completed": false, "id": "24_1"}]}, {"id": 25, "fase": "fase5", "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay", "title": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções", "nivel": "pleno", "tasks": [{"text": "Estudar e roteirizar o método de reunião consultiva em 4 fases (Discovery SPIN -> Diagnóstico -> 3 Caixas -> Fechamento) e as 5 objeções clássicas de agência.", "platform": "Dossiê · Módulo 07 Comercial", "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite", "hours": 6, "course": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções", "completed": false, "id": "25_1"}]}, {"id": 26, "fase": "fase5", "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay", "title": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções", "nivel": "pleno", "tasks": [{"text": "Executar e gravar 4 simulações de roleplay (10 min cada): cliente conservador com CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e marcação a mercado.", "platform": "Dossiê · Módulo 09 Cases", "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes", "hours": 8, "course": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções", "completed": false, "id": "26_1"}]}, {"id": 27, "fase": "fase6", "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos)", "title": "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)", "nivel": "pleno", "tasks": [{"text": "Montar CV comercial bancário de 1 página (Eng. Produção UFPE + CPA/C-Pro R + FEBRABAN/ABBC + portfólio/decisão no CDSID, respeitando NDA).", "platform": "Dossiê · Módulo 08 Ingresso", "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global", "hours": 4, "course": "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)", "completed": false, "id": "27_1"}, {"text": "Preparar 6 histórias no método STAR (meta sob pressão, stakeholder cético convencido com dados, erro corrigido, ética, aprendizado rápido, priorização).", "platform": "Dossiê · Módulo 08 Ingresso", "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global", "hours": 4, "course": "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)", "completed": false, "id": "27_2"}]}, {"id": 28, "fase": "fase6", "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos)", "title": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)", "nivel": "pleno", "tasks": [{"text": "Aplicar para vagas de Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.", "platform": "Sicredi Carreiras", "link": "https://www.sicredi.com.br/site/carreiras/", "hours": 3, "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)", "completed": false, "id": "28_1"}, {"text": "Aplicar no portal do Sicoob e cadastrar perfil em cooperativas atuantes em Pernambuco (Sicoob/Unicred) destacando perfil consultivo + CPA/C-Pro R.", "platform": "Sicoob Carreiras", "link": "https://www.sicoob.com.br/web/sicoob/trabalhe-conosco", "hours": 3, "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)", "completed": false, "id": "28_2"}]}, {"id": 29, "fase": "fase6", "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos)", "title": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)", "nivel": "pleno", "tasks": [{"text": "Aplicar no portal de carreiras do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass / Personnalité) e abordar gerentes de agência de Recife.", "platform": "Itaú Carreiras", "link": "https://carreiras.itau.com.br/", "hours": 2, "course": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)", "completed": false, "id": "29_1"}, {"text": "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo cadência de 5–10 abordagens/semana.", "platform": "Bradesco Carreiras", "link": "https://banco.bradesco/html/classic/sobre/trabalhe-conosco/index.shtm", "hours": 2, "course": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)", "completed": false, "id": "29_2"}], "marketMilestone": {"role": "Ingresso Comercial em Banco / Cooperativa (Recife)", "description": "Entrada assinada em regime CLT (Assistente de Negócios, Agente Comercial ou Gerente/Especialista Jr.) para iniciar track record de carteira."}}, {"id": 30, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos", "nivel": "senior", "tasks": [{"text": "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (FIDC, FIP, FII, CVM 175) e derivativos (hedge e alavancagem).", "platform": "ANBIMA Edu (Oficial)", "link": "https://anbimaedu.com.br/", "hours": 8, "course": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos", "completed": false, "id": "30_1"}]}, {"id": 31, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos", "nivel": "senior", "tasks": [{"text": "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (FIDC, FIP, FII, CVM 175) e derivativos (hedge e alavancagem).", "platform": "ANBIMA Edu (Oficial)", "link": "https://anbimaedu.com.br/", "hours": 8, "course": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos", "completed": false, "id": "31_1"}]}, {"id": 32, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada", "nivel": "senior", "tasks": [{"text": "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Treynor, Beta, VaR), tributação onshore/offshore (Lei 14.754) e previdência avançada.", "platform": "TopInvest · Preparatório C-Pro I", "link": "https://www.topinvest.com.br/", "hours": 8, "course": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada", "completed": false, "id": "32_1"}]}, {"id": 33, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada", "nivel": "senior", "tasks": [{"text": "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Treynor, Beta, VaR), tributação onshore/offshore (Lei 14.754) e previdência avançada.", "platform": "TopInvest · Preparatório C-Pro I", "link": "https://www.topinvest.com.br/", "hours": 8, "course": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada", "completed": false, "id": "33_1"}]}, {"id": 34, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar pontos de cálculo financeiro (HP-12C).", "platform": "ANBIMA Certificações", "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/", "hours": 8, "course": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial", "completed": false, "id": "34_1"}]}, {"id": 35, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar pontos de cálculo financeiro (HP-12C).", "platform": "ANBIMA Certificações", "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/", "hours": 8, "course": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial", "completed": false, "id": "35_1"}]}, {"id": 36, "fase": "fase7", "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)", "title": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Agendar e aprovar na prova oficial C-Pro I para habilitar atuação como Especialista de Investimentos.", "platform": "ANBIMA Edu · Exame Oficial (Pago)", "link": "https://anbimaedu.com.br/", "hours": 6, "course": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial", "completed": false, "id": "36_1"}], "marketMilestone": {"role": "Certificado C-Pro I ANBIMA", "description": "Qualificação técnica avançada concluída: elegível a Especialista de Investimentos e suporte a carteiras de maior ticket."}}, {"id": 37, "fase": "fase8", "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)", "title": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)", "nivel": "senior", "tasks": [{"text": "Solicitar subsídio corporativo (após ingresso no banco) e concluir módulo de planejamento de negociação complexa e Método Harvard.", "platform": "Insper Educação Executiva (Pago)", "link": "https://www.insper.edu.br/pt/cursos/educacao-executiva", "hours": 8, "course": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)", "completed": false, "id": "37_1"}]}, {"id": 38, "fase": "fase8", "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)", "title": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)", "nivel": "senior", "tasks": [{"text": "Concluir módulo prático de vendas B2B de alto desempenho, gestão de conflitos e storytelling de valor para empresários/PJ.", "platform": "Insper Educação Executiva (Pago)", "link": "https://www.insper.edu.br/pt/cursos/educacao-executiva", "hours": 8, "course": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)", "completed": false, "id": "38_1"}]}, {"id": 39, "fase": "fase8", "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)", "title": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)", "nivel": "senior", "tasks": [{"text": "Concluir trilha de Técnicas de Negociação e Vendas Consultivas aplicadas ao ecossistema de bancos, assets e corretoras.", "platform": "Saint Paul Escola de Negócios (Pago)", "link": "https://www.saintpaul.com.br/", "hours": 8, "course": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)", "completed": false, "id": "39_1"}]}, {"id": 40, "fase": "fase8", "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)", "title": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)", "nivel": "senior", "tasks": [{"text": "Aplicar pílulas práticas da plataforma LIT Onlearning em simulações de reuniões com clientes Alta Renda e PJ.", "platform": "LIT · Saint Paul (Pago)", "link": "https://www.lit.com.br/", "hours": 6, "course": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)", "completed": false, "id": "40_1"}]}, {"id": 41, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).", "platform": "Planejar · CFP® (Buscar Bolsa Banco)", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "41_1"}]}, {"id": 42, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).", "platform": "Planejar · CFP® (Buscar Bolsa Banco)", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "42_1"}]}, {"id": 43, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).", "platform": "Planejar · CFP® (Buscar Bolsa Banco)", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "43_1"}]}, {"id": 44, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "44_1"}]}, {"id": 45, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "45_1"}]}, {"id": 46, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "46_1"}]}, {"id": 47, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética", "completed": false, "id": "47_1"}]}, {"id": 48, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "48_1"}]}, {"id": 49, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "49_1"}]}, {"id": 50, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 4, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "50_1"}]}, {"id": 51, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "51_1"}]}, {"id": 52, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "52_1"}]}, {"id": 53, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "53_1"}]}, {"id": 54, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "nivel": "senior", "tasks": [{"text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório", "completed": false, "id": "54_1"}]}, {"id": 55, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "completed": false, "id": "55_1"}]}, {"id": 56, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "completed": false, "id": "56_1"}]}, {"id": 57, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.", "platform": "Planejar · CFP®", "link": "https://www.planejar.org.br/", "hours": 8, "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "completed": false, "id": "57_1"}]}, {"id": 58, "fase": "fase9", "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)", "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "nivel": "senior", "tasks": [{"text": "Realizar prova oficial CFP®, entregar o Plano Financeiro Integrado e protocolar comprovação de experiência PF.", "platform": "Planejar · Exame Oficial CFP® (Pago)", "link": "https://www.planejar.org.br/", "hours": 8, "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial", "completed": false, "id": "58_1"}], "marketMilestone": {"role": "Planejador Financeiro CFP® (Planejar)", "description": "Padrão ouro do planejamento patrimonial no Brasil: habilita Especialista Sênior e acesso ao Private Banking."}}, {"id": 59, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "nivel": "staff", "tasks": [{"text": "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e política de dividendos) para atender empresários e sócios PJ.", "platform": "NYU Stern · Damodaran (Gratuito)", "link": "https://pages.stern.nyu.edu/~adamodar/", "hours": 8, "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "completed": false, "id": "59_1"}]}, {"id": 60, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "nivel": "staff", "tasks": [{"text": "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e política de dividendos) para atender empresários e sócios PJ.", "platform": "NYU Stern · Damodaran (Gratuito)", "link": "https://pages.stern.nyu.edu/~adamodar/", "hours": 8, "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "completed": false, "id": "60_1"}]}, {"id": 61, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "nivel": "staff", "tasks": [{"text": "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e M&A junto ao Corporate/Private.", "platform": "NYU Stern · Damodaran (Gratuito)", "link": "https://pages.stern.nyu.edu/~adamodar/", "hours": 8, "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "completed": false, "id": "61_1"}]}, {"id": 62, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "nivel": "staff", "tasks": [{"text": "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e M&A junto ao Corporate/Private.", "platform": "NYU Stern · Damodaran (Gratuito)", "link": "https://pages.stern.nyu.edu/~adamodar/", "hours": 6, "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)", "completed": false, "id": "62_1"}]}, {"id": 63, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "63_1"}]}, {"id": 64, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "64_1"}]}, {"id": 65, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "65_1"}]}, {"id": 66, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "66_1"}]}, {"id": 67, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "67_1"}]}, {"id": 68, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "68_1"}]}, {"id": 69, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 8, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "69_1"}]}, {"id": 70, "fase": "fase10", "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I", "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "nivel": "staff", "tasks": [{"text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.", "platform": "CFA Institute (Pago · Buscar Subsídio)", "link": "https://www.cfainstitute.org/programs/cfa-program", "hours": 4, "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)", "completed": false, "id": "70_1"}], "marketMilestone": {"role": "Prontidão Private Banking / Corporate / Elite Global", "description": "Combinação rara no mercado: histórico comercial bancário + CFP® + Valuation + trilha CFA® em curso."}}];
+const INTROS = {"1": {"nome": "Certificação CPA (ANBIMA 2026)", "oque": "Certificação de entrada obrigatória do novo modelo ANBIMA 2026 (50 questões: 40 contextualizadas + 10 árvores de decisão, 2h30, corte 70%, taxa R$ 225). Pré-requisito formal para C-Pro R e C-Pro I.", "porque": "Sem CPA ativa, 90% das vagas comerciais em bancos privados e cooperativas em Recife cortam o currículo já na triagem automática. Como você já bateu 45/50 (90%) no Simulado #1, o foco aqui é fechar os 5 erros e aprovar rápido.", "sai": ["Erros do Simulado #1 corrigidos sem hesitação (FIIs, PGBL/VGBL, finanças comportamentais, ética)", "3 simulados balanceados >= 85% em tempo de prova", "Certificado CPA ANBIMA ativo no currículo e LinkedIn"]}, "2": {"nome": "Vendas & Atendimento — Base Gratuita", "oque": "Trilha enxuta de cursos gratuitos com certificado de instituições reconhecidas pelo RH bancário e PMEs: Sebrae, Fundação Bradesco (Escola Virtual), FGV Online e Santander Open Academy.", "porque": "Quem vem de Engenharia/TI precisa comprovar interesse real em atendimento e negociação sem gastar semanas nem dinheiro à toa. Sebrae conversa direto com conta PJ e cooperativas (Sicredi/Sicoob/Unicred); Bradesco e FGV reforçam marca no CV.", "sai": ["Vocabulário comercial de atendimento consultivo e gestão de objeções", "Certificados gratuitos de Sebrae, Fundação Bradesco, FGV e Santander Open Academy", "Base de relacionamento voltada a varejo PF, PMEs e cooperativas"]}, "3": {"nome": "Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)", "oque": "Cursos pagos de curta duração emitidos diretamente pelas duas maiores associações de bancos do Brasil: FEBRABAN Educação (antigo INFI) e ABBC.", "porque": "Cursos genéricos de 'gurus de vendas' não dialogam com compliance, suitability e margem bancária. FEBRABAN e ABBC falam exatamente a língua dos gerentes regionais de Itaú, Bradesco, Santander, Safra e cooperativas.", "sai": ["Domínio de abordagem consultiva, ciclo de vida e objeções em produtos bancários", "Visão integrada da prateleira PF/PJ (crédito, seguros, consórcio, previdência, adquirência)", "Negociação focada em LTV, cross-sell e defesa de margem para clientes PJ/Alta Renda"]}, "4": {"nome": "Certificação C-Pro R (ANBIMA — Relacionamento)", "oque": "Certificação comercial da nova trilha em Y da ANBIMA (45 questões: 30 contextualizadas + 15 cases/árvores de decisão, 2h30, taxa R$ 500). Exige CPA ativa.", "porque": "É a credencial que separa o atendimento básico de agência das cadeiras comerciais de maior remuneração: Assistente Alta Renda, Gerente de Relacionamento PF/PJ (Uniclass, Select, Prime, Safra) e Cooperativas.", "sai": ["Domínio dos 4 módulos oficiais (prospecção, análise do cliente, indicação e monitoramento)", "Alta precisão em cases e árvores de decisão de suitability (API)", "Certificado C-Pro R ativo no currículo"]}, "5": {"nome": "Venda Consultiva, Prateleira PF/PJ & Roleplay", "oque": "Aplicação prática de SPIN Selling, método de reunião consultiva em 4 fases, produtos reais de agência (crédito, consórcio, seguros, PGBL/VGBL, matriz pós-IR) e simulações faladas de objeções.", "porque": "A maioria dos engenheiros é reprovada na entrevista comercial não por falta de inteligência, mas por empurrar produto sem fazer discovery ou travar no roleplay ('me venda este produto').", "sai": ["Execução fluida de reunião consultiva (Discovery -> Diagnóstico -> 3 Caixas -> Fechamento)", "Respostas prontas para as 5 objeções clássicas de agência e CDB de concorrente", "Explicação clara e em 2 frases de cada produto da prateleira PF/PJ"]}, "6": {"nome": "Funil Comercial Recife (CV, Cooperativas & Bancos)", "oque": "Reposicionamento completo de CV e LinkedIn (respeitando NDA), preparação de 6 histórias STAR e funil ativo de candidaturas + abordagem direta a gerentes de Recife (Sicredi, Sicoob, Unicred, Itaú, Bradesco, Santander).", "porque": "Seu LinkedIn atual de Backend Dev gera rejeição automática em vagas comerciais. Em Recife, cooperativas e bancos privados contratam muito via indicação de gerentes de agência combinada com Gupy/portais oficiais.", "sai": ["CV comercial bancário de 1 página sem ruído técnico e sob compliance de NDA", "Cadência semanal de candidaturas e abordagens diretas a gestores de Recife", "Prontidão completa para entrevista STAR + dinâmica comercial"]}, "7": {"nome": "Certificação C-Pro I (ANBIMA — Investimentos)", "oque": "Perna técnica avançada da trilha em Y da ANBIMA (40 questões, 2h30, exige CPA ativa), voltada a construção de carteiras, produtos complexos e suporte técnico a gerentes.", "porque": "Libera a transição de gerente/assistente comercial para Especialista de Investimentos, elevando remuneração fixa, variável e autoridade técnica frente a clientes Alta Renda.", "sai": ["Domínio técnico de RF, RV, fundos, derivativos, previdência e tributação", "Capacidade de estruturar carteiras recomendadas e monitorar risco/retorno", "Certificado C-Pro I ativo"]}, "8": {"nome": "Negociação Executiva & Vendas B2B Tier 1 (Pagos)", "oque": "Formação executiva paga em escolas de negócios referência no mercado financeiro: Insper (Negociação Estratégica — Modelo Harvard / Vendas B2B) e Saint Paul / LIT.", "porque": "Recomendado após o ingresso no banco (idealmente com subsídio corporativo) para subir o nível de negociação com empresários, médicos, CFOs e clientes PJ/Alta Renda.", "sai": ["Negociação baseada em princípios (Método Harvard) em mesas complexas", "Storytelling de valor e condução de vendas consultivas B2B/PJ", "Sinalização executiva Tier 1 no currículo"]}, "9": {"nome": "Certificação CFP® (Planejar — 8 Módulos)", "oque": "Certificação internacional de Planejamento Financeiro Pessoal (140 questões / 7h em prova completa ou modular + Plano Financeiro Integrado + comprovação de experiência PF).", "porque": "É o padrão ouro do Brasil para Especialista Sênior e porta de entrada real para Private Banking. Buscar subsídio/bolsa do banco após o ingresso.", "sai": ["Domínio dos 8 módulos (planejamento, investimentos, aposentadoria, riscos/seguros, fiscal, sucessório, ética)", "Plano Financeiro Integrado aprovado", "Elegibilidade ao selo CFP®"]}, "10": {"nome": "Valuation para Empresários & CFA® Level I", "oque": "Aulas abertas de Valuation & Corporate Finance (Aswath Damodaran — NYU Stern, gratuito) + preparação estruturada para o CFA® Level I (com patrocínio do banco).", "porque": "Alavanca sua graduação em Engenharia de Produção para conversar de igual para igual com donos de empresas sobre WACC, dívida, caixa e M&A — e abre a trilha Private Global / Asset / Corporate.", "sai": ["Leitura crítica de balanços, WACC, fluxo de caixa e estrutura de capital PJ", "Base consolidada para o exame CFA® Level I (e futura equivalência CFG/CGA)", "Posicionamento híbrido comercial + quantitativo de elite"]}};
+const LEVELS = {"base": {"nome": "Entrada Comercial", "pilares": [1, 2, 3], "meta": "Aprovar na CPA ANBIMA 2026 + concluir cursos gratuitos e pagos de vendas bancárias (FEBRABAN / ABBC)"}, "pleno": {"nome": "Alta Renda & Ingresso", "pilares": [4, 5, 6], "meta": "Aprovar na C-Pro R, dominar venda consultiva (SPIN + roleplay) e assinar entrada CLT em Recife"}, "senior": {"nome": "Especialista & CFP®", "pilares": [7, 8, 9], "meta": "Aprovar na C-Pro I, elevar negociação B2B/executivo (Insper/Saint Paul) e concluir CFP® (8 módulos)"}, "staff": {"nome": "Private & Elite Global", "pilares": [10], "meta": "Valuation para atendimento a empresários (Damodaran) e preparação estruturada CFA® Level I"}};
+const DEFAULT_START_DATE = "2026-12-16";
+const DEFAULT_WEEKLY_HOURS = 8;
+const STORAGE_KEY = "plano_bancario_comercial_v1";
+const CURRICULUM_VERSION = "2026-12-16-bancario-comercial-v1";
+const PRESETS = [5, 8, 10, 12, 15, 20];
+const LEVEL_KEYS = Object.keys(LEVELS);
+const LEVEL_VAR = { base: "var(--base)", pleno: "var(--pleno)", senior: "var(--senior)", staff: "var(--staff)" };
+const MONTHS = ["Jan", "Fev", "Mar", "Abr", "Mai", "Jun", "Jul", "Ago", "Set", "Out", "Nov", "Dez"];
+
+let state = freshState();
+let schedule = [];
+let taskWeek = new Map();   // id da tarefa -> semana do calendario
+let view = "mod";
+let lastRendered = null;
+let sideCentered = null;
+
+const $ = s => document.querySelector(s);
+const levelOf = n => LEVEL_KEYS.find(k => LEVELS[k].pilares.includes(n));
+
+function freshState() {
+    return {
+        startDate: DEFAULT_START_DATE,
+        weeklyHours: DEFAULT_WEEKLY_HOURS,
+        hideCompleted: false,
+        recalcDate: DEFAULT_START_DATE,
+        recalcDone: DEFAULT_WEEKS.flatMap(w => w.tasks).filter(t => t.completed).map(t => t.id),
+        expanded: {},
+        currentModule: null,
+        weeks: JSON.parse(JSON.stringify(DEFAULT_WEEKS))
+    };
+}
+
+// Tarefas que o plano ja traz concluidas (CS50, HackerRank...). Desmarca-las precisa ficar salvo a parte.
+const PRE_DONE = new Set(DEFAULT_WEEKS.flatMap(w => w.tasks.filter(t => t.completed).map(t => t.id)));
+const idList = v => Array.isArray(v) ? v.filter(x => typeof x === "string") : null;
+
+// Aceita o formato novo ({completed: [ids]}) e o antigo ({weeks: [...]}).
+// Valores vindos de arquivo importado nunca chegam crus ao DOM: datas e numeros sao validados aqui.
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+const validDate = v => typeof v === "string" && ISO_DATE.test(v) && !isNaN(new Date(v + "T00:00:00"));
+const validHours = v => { const h = parseInt(v, 10); return h >= 1 && h <= 80 ? h : null; };
+
+function applySavedState(saved) {
+    const s = freshState();
+    if (!saved || typeof saved !== "object") return s;
+    s.startDate = validDate(saved.startDate) ? saved.startDate : s.startDate;
+    s.weeklyHours = validHours(saved.weeklyHours) || s.weeklyHours;
+    s.hideCompleted = saved.hideCompleted === true;
+    s.recalcDate = validDate(saved.recalcDate) ? saved.recalcDate : null;
+    s.recalcDone = idList(saved.recalcDone);   // null = salvo antes deste campo existir
+    s.expanded = {};
+    if (saved.expanded && typeof saved.expanded === "object") {
+        Object.entries(saved.expanded).forEach(([k, v]) => { if (/^c\d+-\d+$/.test(k)) s.expanded[k] = v === true; });
+    }
+    s.currentModule = Number.isInteger(saved.currentModule) ? saved.currentModule : null;
+    let ids = idList(saved.completed);
+    if (!ids) {
+        ids = [];
+        (saved.weeks || []).forEach(w => (w.tasks || []).forEach(t => { if (t.completed) ids.push(t.id); }));
+    }
+    const done = new Set(ids), unchecked = new Set(idList(saved.unchecked) || []);
+    // Concluida = marcada pelo usuario, ou pre-concluida pelo plano e nunca desmarcada.
+    const migrating = saved.curriculumVersion !== CURRICULUM_VERSION;
+    const migrateLegacy = !saved.curriculumVersion; // Splits já migrados continuam independentes.
+    s.weeks.forEach(w => w.tasks.forEach(t => {
+        t.completed = done.has(t.id) || (migrateLegacy && t.legacyId && done.has(t.legacyId)) ||
+            (PRE_DONE.has(t.id) && !unchecked.has(t.id));
+    }));
+    resolveCredits(s.weeks);
+    if (migrating) {
+        s.currentModule = null;
+        s.expanded = {};
+        s.recalcDate = todayISO();
+        s.recalcDone = s.weeks.flatMap(w => w.tasks).filter(t => t.completed).map(t => t.id);
+    }
+    if (s.recalcDate && !s.recalcDone) s.recalcDone = [...done];   // migracao: melhor aproximacao disponivel
+    if (!s.recalcDate) s.recalcDone = [];
+    return s;
+}
+
+function serializeState() {
+    const completed = [], unchecked = [];
+    state.weeks.forEach(w => w.tasks.forEach(t => {
+        if (t.completed) completed.push(t.id);
+        else if (PRE_DONE.has(t.id)) unchecked.push(t.id);
+    }));
+    return {
+        startDate: state.startDate, weeklyHours: state.weeklyHours, hideCompleted: state.hideCompleted,
+        recalcDate: state.recalcDate, recalcDone: state.recalcDone, expanded: state.expanded,
+        currentModule: state.currentModule, curriculumVersion: CURRICULUM_VERSION, completed, unchecked
+    };
+}
+
+function saveState() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(serializeState())); } catch (e) { /* armazenamento indisponivel: o progresso vale so nesta aba */ }
+}
+
+// ---------- calendario ----------
+// Reempacota as tarefas em semanas com a carga escolhida. Uma semana nunca mistura pilares.
+function packTasks(items, capacity) {
+    const out = [];
+    let cur = null;
+    const flush = () => { if (cur && cur.tasks.length) out.push(cur); cur = null; };
+    items.forEach(it => {
+        if (cur && (cur.fase !== it.week.fase || cur.hours + it.task.hours > capacity)) flush();
+        if (!cur) cur = { fase: it.week.fase, tasks: [], hours: 0 };
+        cur.tasks.push(it.task);
+        cur.hours += it.task.hours;
+    });
+    flush();
+    return out;
+}
+
+function resolveCredits(weeks) {
+    const tasks = new Map(weeks.flatMap(w => w.tasks).map(t => [t.id, t]));
+    tasks.forEach(t => {
+        if (t.creditFrom) t.completed = t.creditFrom.every(id => tasks.get(id)?.completed === true);
+    });
+}
+
+function buildSchedule() {
+    resolveCredits(state.weeks);
+    const capacity = Math.max(1, state.weeklyHours || DEFAULT_WEEKLY_HOURS);
+    const out = state.weeks.filter(w => w.preDone).map(w => ({ preDone: true, fase: w.fase, tasks: w.tasks }));
+    const items = [];
+    state.weeks.filter(w => !w.preDone).forEach(w => w.tasks.filter(t => !t.creditFrom).forEach(t => items.push({ task: t, week: w })));
+    let base = state.startDate;
+    if (state.recalcDate) {
+        // Concluidas ate o recalculo saem do calendario; o resto recomeca na data do recalculo,
+        // inclusive o que for concluido depois dela.
+        const before = new Set(state.recalcDone);
+        const wasDone = i => before.has(i.task.id) && i.task.completed;
+        packTasks(items.filter(wasDone), capacity).forEach(w => out.push({ ...w, doneBeforeRecalc: true }));
+        packTasks(items.filter(i => !wasDone(i)), capacity).forEach(w => out.push(w));
+        base = state.recalcDate;
+    } else {
+        packTasks(items, capacity).forEach(w => out.push(w));
+    }
+    let cursor = new Date(base + "T00:00:00");
+    const today = new Date();
+    out.forEach((w, i) => {
+        w.num = i + 1;
+        if (w.preDone || w.doneBeforeRecalc) return;
+        w.start = new Date(cursor);
+        w.end = new Date(cursor); w.end.setDate(w.end.getDate() + 7);
+        w.isActive = today >= w.start && today < w.end;
+        cursor = w.end;
+    });
+    taskWeek = new Map();
+    out.forEach(w => w.tasks.forEach(t => taskWeek.set(t.id, w)));
+    return out;
+}
+
+const fmt = d => `${String(d.getDate()).padStart(2, "0")} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+const fmtShort = d => `${String(d.getDate()).padStart(2, "0")} ${MONTHS[d.getMonth()]}`;
+
+// ---------- modelo ----------
+function modules() {
+    resolveCredits(state.weeks);
+    const map = new Map();
+    state.weeks.forEach(w => {
+        const n = parseInt(w.fase.slice(4), 10);
+        if (!map.has(n)) {
+            const intro = INTROS[n] || {};
+            map.set(n, { n, fase: w.fase, nivel: levelOf(n), nome: intro.nome || w.faseLabel, intro, weeks: [], marco: null });
+        }
+        const m = map.get(n);
+        m.weeks.push(w);
+        if (w.marketMilestone) m.marco = typeof w.marketMilestone === "string"
+            ? { role: w.marketMilestone, description: m.intro.porque || "" }
+            : w.marketMilestone;
+    });
+    const list = [...map.values()].sort((a, b) => a.n - b.n);
+    list.forEach(m => {
+        m.tasks = m.weeks.flatMap(w => w.tasks);
+        m.hours = m.tasks.reduce((a, t) => a + t.hours, 0);
+        m.doneHours = m.tasks.filter(t => t.completed).reduce((a, t) => a + t.hours, 0);
+        m.pct = m.hours ? m.doneHours / m.hours : 0;
+    });
+    return list;
+}
+
+// Cursos = tarefas consecutivas do mesmo curso dentro do modulo (a chave usa o id da 1a tarefa).
+function courses(m) {
+    const out = [];
+    m.weeks.forEach(w => w.tasks.forEach(t => {
+        const count = t.courseCount || Math.max(...m.tasks.filter(x => x.formationId === t.formationId).map(x => x.courseIndex || 0));
+        const course = t.course || w.title;
+        const title = t.formationId && t.courseIndex && count ? `${t.courseIndex}/${count} · ${course}` : course, g = out[out.length - 1];
+        if (g && g.title === title) g.tasks.push(t);
+        else out.push({ key: "c" + t.id.replace("_", "-"), title, tasks: [t] });
+    }));
+    return out;
+}
+
+function withParts(tasks) {
+    const tot = {}, k = {};
+    tasks.forEach(t => { tot[t.text] = (tot[t.text] || 0) + 1; });
+    return tasks.map(t => ({ t, part: tot[t.text] > 1 ? `parte ${(k[t.text] = (k[t.text] || 0) + 1)} de ${tot[t.text]}` : "" }));
+}
+
+function courseDates(g) {
+    if (g.tasks.every(t => t.creditFrom)) return "aproveitamento da formação anterior · sem horas adicionais";
+    const ws = g.tasks.map(t => taskWeek.get(t.id)).filter(Boolean);
+    if (ws.some(w => w.preDone)) return "concluído antes do plano";
+    if (ws.length && ws.every(w => w.doneBeforeRecalc)) return "concluído antes do recálculo";
+    const dated = ws.filter(w => w.start);
+    if (!dated.length) return "";
+    const s = dated[0].start, e = dated[dated.length - 1].end;
+    return s.getFullYear() === e.getFullYear() ? `${fmtShort(s)} – ${fmt(e)}` : `${fmt(s)} – ${fmt(e)}`;
+}
+
+function milestones(mods) {
+    const ms = mods.filter(m => m.marco);
+    let atual = null, proximo = ms[0] || null;
+    for (let i = 0; i < ms.length; i++) {
+        if (ms[i].tasks.every(t => t.completed)) { atual = ms[i]; proximo = ms[i + 1] || null; } else break;
+    }
+    return { atual, proximo };
+}
+
+// ---------- render ----------
+function ring(f) {
+    const C = 2 * Math.PI * 13;
+    return `<svg class="ring" viewBox="0 0 34 34" aria-hidden="true"><circle class="bg" cx="17" cy="17" r="13"/><circle class="fg" cx="17" cy="17" r="13" stroke-dasharray="${C}" stroke-dashoffset="${C}" data-off="${C * (1 - f)}"/></svg>`;
+}
+function animateRings(root) {
+    requestAnimationFrame(() => requestAnimationFrame(() => root.querySelectorAll(".fg").forEach(c => { c.style.strokeDashoffset = c.dataset.off; })));
+}
+
+function render() {
+    schedule = buildSchedule();
+    const mods = modules();
+    if (!state.currentModule || !mods.some(m => m.n === state.currentModule)) {
+        state.currentModule = (mods.find(m => m.pct < 1) || mods[0]).n;
+    }
+    renderTop(mods);
+    if (view === "map") renderMap(mods); else { renderSide(mods); renderModule(mods); }
+    saveState();
+}
+
+function renderTop(mods) {
+    const xp = $("#xp"), lg = $("#xpLegend");
+    xp.innerHTML = ""; lg.innerHTML = "";
+    LEVEL_KEYS.forEach(k => {
+        const ms = mods.filter(m => m.nivel === k), tot = ms.reduce((a, m) => a + m.hours, 0), d = ms.reduce((a, m) => a + m.doneHours, 0);
+        const seg = document.createElement("div");
+        seg.className = "xp-seg"; seg.style.flex = tot; seg.style.setProperty("--c", LEVEL_VAR[k]);
+        seg.title = `${LEVELS[k].nome}: ${d}h de ${tot}h`;
+        seg.innerHTML = "<i></i>";
+        xp.appendChild(seg);
+        requestAnimationFrame(() => requestAnimationFrame(() => { seg.firstChild.style.width = (tot ? 100 * d / tot : 0) + "%"; }));
+        lg.insertAdjacentHTML("beforeend", `<span>${LEVELS[k].nome} <b>${tot ? Math.round(100 * d / tot) : 0}%</b></span>`);
+    });
+    xp.setAttribute("aria-label", "Progresso por degrau: " + lg.textContent);
+}
+
+function summaryHTML(mods) {
+    const tot = mods.reduce((a, m) => a + m.hours, 0), d = mods.reduce((a, m) => a + m.doneHours, 0);
+    const pend = schedule.filter(w => w.end && w.tasks.some(t => !t.completed));
+    const last = pend[pend.length - 1];
+    const { atual, proximo } = milestones(mods);
+    return `<div class="summary">
+        <div class="row"><span>Progresso</span><b>${Math.round(100 * d / tot)}% · ${d}h de ${tot}h</b></div>
+        <div class="row"><span>Término previsto</span><b>${last ? fmt(last.end) : "Concluído"}</b></div>
+        <div class="row"><span>Ritmo</span><b>${state.weeklyHours}h por semana</b></div>
+        <div class="now">${atual ? "✓ " + atual.marco.role : "Nenhum marco atingido ainda"}</div>
+        <div class="next">${proximo ? `Próximo: ${proximo.marco.role} (P${proximo.n})` : "Todos os marcos atingidos."}</div>
+        <button type="button" data-open-settings>Ajustar ritmo e prazo</button>
+    </div>`;
+}
+
+function renderSide(mods) {
+    const side = $("#side");
+    side.innerHTML = summaryHTML(mods) + LEVEL_KEYS.map(k => {
+        const ms = mods.filter(m => m.nivel === k);
+        return `<section class="lv" style="--c:${LEVEL_VAR[k]}" aria-label="${LEVELS[k].nome}">
+            <div class="lv-h"><strong>${LEVELS[k].nome}</strong><small>${ms.reduce((a, m) => a + m.hours, 0)}h</small></div>
+            ${ms.map(m => `<button class="mod" data-n="${m.n}" aria-current="${m.n === state.currentModule}">${ring(m.pct)}<span class="nm"><small>P${m.n}</small>${m.nome}</span><span class="h">${m.hours}h</span></button>`).join("")}
+        </section>`;
+    }).join("");
+    side.querySelectorAll(".mod").forEach(b => b.onclick = () => openModule(+b.dataset.n));
+    side.querySelector("[data-open-settings]").onclick = openSettings;
+    animateRings(side);
+    // No mobile o menu vira uma faixa horizontal: centraliza o modulo atual so quando ele muda.
+    const cur = side.querySelector('[aria-current="true"]');
+    if (cur && sideCentered !== state.currentModule && window.matchMedia("(max-width:980px)").matches) {
+        side.scrollLeft = cur.offsetLeft - (side.clientWidth - cur.offsetWidth) / 2;
+    }
+    sideCentered = state.currentModule;
+}
+
+function renderModule(mods) {
+    const i = mods.findIndex(m => m.n === state.currentModule), m = mods[i], lv = LEVELS[m.nivel];
+    document.documentElement.style.setProperty("--lvl", LEVEL_VAR[m.nivel]);
+    const fresh = lastRendered !== m.n;
+    lastRendered = m.n;
+    const gs = courses(m);
+    const next = gs.find(g => g.tasks.some(t => !t.completed));
+    const activeIds = new Set((schedule.find(w => w.isActive) || { tasks: [] }).tasks.map(t => t.id));
+    const nDone = m.tasks.filter(t => t.completed).length;
+    const intro = m.intro;
+    const isOpen = g => state.expanded[g.key] !== undefined ? !!state.expanded[g.key] : g === next;
+    const marcoOk = m.marco && m.tasks.every(t => t.completed);
+
+    const courseHTML = gs.map(g => {
+        const tasks = state.hideCompleted ? g.tasks.filter(t => !t.completed) : g.tasks;
+        if (!tasks.length) return "";
+        const gd = g.tasks.filter(t => t.completed).length;
+        const active = g.tasks.some(t => activeIds.has(t.id));
+        const dates = courseDates(g);
+        return `<div class="course ${active ? "active" : ""}" id="${g.key}" ${isOpen(g) ? "data-open" : ""}>
+            <button type="button" aria-expanded="${isOpen(g)}" aria-controls="${g.key}-b">
+                <span class="c-t">${g.title}${active ? '<span class="now">ESTA SEMANA</span>' : ""}<small>${dates}</small></span>
+                <span class="c-p">${gd}/${g.tasks.length} · ${g.tasks.reduce((a, t) => a + t.hours, 0)}h</span>
+                <span class="chev" aria-hidden="true">▾</span>
+            </button>
+            <div class="c-body" id="${g.key}-b"><div>${withParts(tasks).map(({ t, part }) => `
+                <div class="task ${t.completed ? "done" : ""}">
+                    <input type="checkbox" class="chk" id="t-${t.id}" data-id="${t.id}" ${t.completed ? "checked" : ""}>
+                    <div><label for="t-${t.id}" class="tx">${t.text}${part ? ` <span class="pt">· ${part}</span>` : ""}</label>
+                        <div class="meta">${t.link ? `<a class="pill" href="${t.link}" target="_blank" rel="noopener">${t.platform} ↗</a>` : `<span class="pill">${t.platform}</span>`}</div></div>
+                    <span class="hr">${t.hours}h</span>
+                </div>`).join("")}</div></div>
+        </div>`;
+    }).join("");
+
+    $("#main").innerHTML = `<div class="${fresh ? "in" : ""}">
+        <section class="hero" aria-labelledby="modTitle">
+            <div class="eyebrow">${lv.nome.toUpperCase()} · MÓDULO P${m.n} · ${i + 1} DE ${mods.length}</div>
+            <h1 id="modTitle">${m.nome}</h1>
+            <div class="stats"><span class="stat">${m.hours}h</span><span class="stat">${gs.length} ${gs.length === 1 ? 'curso / trilha' : 'cursos / trilhas'}</span><span class="stat">${nDone}/${m.tasks.length} tarefas</span><span class="stat">${Math.round(m.pct * 100)}% concluído</span></div>
+            ${next ? `<a class="cta" href="#${next.key}" data-goto="${next.key}">Continuar: ${next.title.length > 52 ? next.title.slice(0, 50) + "…" : next.title} →</a>` : `<span class="cta">Módulo concluído ✓</span>`}
+            <div class="hero-nav"><button type="button" data-step="-1" aria-label="Módulo anterior" ${i === 0 ? "disabled" : ""}>←</button><button type="button" data-step="1" aria-label="Próximo módulo" ${i === mods.length - 1 ? "disabled" : ""}>→</button></div>
+        </section>
+        <div class="intro">
+            <article class="card"><h3>O que é</h3><p>${intro.oque || ""}</p></article>
+            <article class="card"><h3>Por que importa</h3><p>${intro.porque || ""}</p></article>
+            <article class="card"><h3>Você sai sabendo</h3><ul>${(intro.sai || []).map(s => `<li>${s}</li>`).join("")}</ul></article>
+        </div>
+        ${m.marco ? `<div class="marco ${marcoOk ? "ok" : ""}"><div class="flag" aria-hidden="true">${marcoOk ? "✓" : "⚑"}</div><div><b>${marcoOk ? "Marco atingido" : "Marco"}: ${m.marco.role}</b><span>${m.marco.description}</span></div></div>` : ""}
+        <div>
+            <div class="syl-h"><h2>Conteúdo do módulo</h2><label class="toggle"><input type="checkbox" id="hideDone" ${state.hideCompleted ? "checked" : ""}> Ocultar concluídas</label></div>
+            ${courseHTML || `<div class="empty">Tudo concluído neste módulo. Desmarque "Ocultar concluídas" para rever as tarefas.</div>`}
+        </div>
+    </div>`;
+
+    const main = $("#main");
+    main.querySelectorAll(".course>button").forEach(b => b.onclick = () => {
+        const c = b.parentElement, open = !c.hasAttribute("data-open");
+        c.toggleAttribute("data-open", open); b.setAttribute("aria-expanded", open);
+        state.expanded[c.id] = open; saveState();
+    });
+    main.querySelectorAll(".chk").forEach(c => c.onchange = () => toggleTask(c.dataset.id, c.checked));
+    main.querySelectorAll("[data-step]").forEach(b => b.onclick = () => openModule(mods[i + +b.dataset.step].n));
+    main.querySelector("#hideDone").onchange = e => { state.hideCompleted = e.target.checked; render(); };
+    const go = main.querySelector("[data-goto]");
+    if (go) go.onclick = e => {
+        e.preventDefault();
+        const c = document.getElementById(go.dataset.goto);
+        if (!c.hasAttribute("data-open")) c.querySelector("button").click();
+        c.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+}
+
+function renderMap(mods) {
+    const cur = state.currentModule;
+    let html = '<div class="road">', side = 0;
+    LEVEL_KEYS.forEach(k => {
+        html += `<div class="road-lv" style="--c:${LEVEL_VAR[k]}"><span>${LEVELS[k].nome} · ${LEVELS[k].meta}</span></div>`;
+        mods.filter(m => m.nivel === k).forEach(m => {
+            html += `<div class="node ${side++ % 2 ? "r" : "l"} ${m.pct >= 1 ? "full" : ""} ${m.n === cur ? "cur" : ""}" style="--c:${LEVEL_VAR[k]}">
+                <button type="button" data-n="${m.n}">${ring(m.pct)}<span class="t">${m.nome}<small>${(m.intro.oque || "").split(". ")[0].replace(/\.$/, "")}.</small></span><span class="n">P${m.n}</span></button></div>`;
+        });
+    });
+    $("#map").innerHTML = html + "</div>";
+    $("#map").querySelectorAll(".node button").forEach(b => b.onclick = () => { setView("mod"); openModule(+b.dataset.n); });
+    animateRings($("#map"));
+}
+
+// ---------- acoes ----------
+function openModule(n) {
+    state.currentModule = n;
+    render();
+    window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+}
+
+function toggleTask(id, checked) {
+    for (const w of state.weeks) {
+        const t = w.tasks.find(x => x.id === id);
+        if (t) { t.completed = checked; break; }
+    }
+    // Se a tarefa sumir (ocultar concluidas), o foco vai para a proxima do curso ou para o cabecalho dele.
+    const box = document.getElementById("t-" + id);
+    const course = box && box.closest(".course");
+    const nextBox = box && [...course.querySelectorAll(".chk")].find(c => c.compareDocumentPosition(box) & Node.DOCUMENT_POSITION_PRECEDING);
+    const courseId = course && course.id, nextId = nextBox && nextBox.id;
+    render();
+    const target = document.getElementById("t-" + id) || (nextId && document.getElementById(nextId))
+        || (courseId && document.querySelector(`#${courseId} > button`)) || document.getElementById("modTitle");
+    if (target) { if (target.id === "modTitle") target.tabIndex = -1; target.focus({ preventScroll: true }); }
+}
+
+function setView(v) {
+    view = v;
+    $("#shell").hidden = v === "map";
+    $("#map").hidden = v !== "map";
+    $("#tabMod").setAttribute("aria-pressed", v === "mod");
+    $("#tabMap").setAttribute("aria-pressed", v === "map");
+    lastRendered = null;
+    render();
+    window.scrollTo({ top: 0 });
+}
+
+function openSettings() {
+    syncSettings();
+    $("#settings").showModal();
+}
+
+function syncSettings() {
+    const mods = modules();
+    const tot = mods.reduce((a, m) => a + m.hours, 0), d = mods.reduce((a, m) => a + m.doneHours, 0);
+    const pend = schedule.filter(w => w.end && w.tasks.some(t => !t.completed));
+    const last = pend[pend.length - 1];
+    $("#startDate").value = state.startDate;
+    $("#weeklyHours").value = state.weeklyHours;
+    $("#presets").innerHTML = PRESETS.map(h => `<button type="button" data-h="${h}" aria-pressed="${h === state.weeklyHours}">${h}h</button>`).join("");
+    $("#presets").querySelectorAll("button").forEach(b => b.onclick = () => setHours(+b.dataset.h));
+    $("#kpis").innerHTML = `
+        <div class="kpi"><span>Progresso geral</span><b>${Math.round(100 * d / tot)}%</b></div>
+        <div class="kpi"><span>Horas</span><b>${d}h de ${tot}h</b></div>
+        <div class="kpi"><span>Semanas pendentes</span><b>${pend.length} a ${state.weeklyHours}h</b></div>
+        <div class="kpi"><span>Término previsto</span><b>${last ? fmt(last.end) : "Concluído"}</b></div>`;
+    $("#recalcInfo").textContent = state.recalcDate
+        ? `Recalculado em ${fmt(new Date(state.recalcDate + "T00:00:00"))}. Alterar a data de início volta ao cronograma original.`
+        : "As tarefas concluídas saem do calendário e as pendentes recomeçam hoje.";
+}
+
+function setHours(v) {
+    const h = validHours(v);
+    if (!h) { syncSettings(); return; }
+    state.weeklyHours = h;
+    render(); syncSettings();
+}
+
+function todayISO() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+function exportData() {
+    const a = document.createElement("a");
+    a.href = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(serializeState()));
+    a.download = "plano_bancario_comercial_backup.json";
+    document.body.appendChild(a); a.click(); a.remove();
+}
+
+function importData(file) {
+    const reader = new FileReader();
+    reader.onload = e => {
+        try {
+            const imported = JSON.parse(e.target.result);
+            if (!Array.isArray(imported.completed) && !Array.isArray(imported.weeks)) { alert("Arquivo inválido: não contém o progresso do plano."); return; }
+            state = applySavedState(imported);
+            render(); syncSettings();
+            alert("Progresso importado.");
+        } catch (err) { alert("Não foi possível ler o arquivo JSON."); }
+    };
+    reader.readAsText(file);
+}
+
+// ---------- tema ----------
+function initTheme() {
+    let saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (e) { /* sem armazenamento: segue o sistema */ }
+    if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+}
+function toggleTheme() {
+    const root = document.documentElement;
+    const dark = root.dataset.theme ? root.dataset.theme === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.dataset.theme = dark ? "light" : "dark";
+    try { localStorage.setItem("theme", root.dataset.theme); } catch (e) { /* tema vale so nesta aba */ }
+}
+
+function initApp() {
+    initTheme();
+    let saved = null;
+    try { saved = localStorage.getItem(STORAGE_KEY); } catch (e) { /* sem armazenamento */ }
+    if (saved) {
+        try { state = applySavedState(JSON.parse(saved)); }
+        catch (e) {
+            // Nao sobrescreve em silencio: guarda o texto ilegivel e avisa.
+            const backup = `${STORAGE_KEY}_ilegivel_${todayISO()}`;
+            try { localStorage.setItem(backup, saved); } catch (err) { /* sem espaco: o aviso ainda aparece */ }
+            $("#notice").hidden = false;
+            $("#noticeText").textContent = `O progresso salvo neste navegador estava ilegível e o plano abriu do zero. O conteúdo original foi guardado em "${backup}". Se você tem um backup exportado, use Ritmo e prazo → Importar progresso.`;
+        }
+    }
+    $("#noticeClose").onclick = () => { $("#notice").hidden = true; };
+    $("#tabMod").onclick = () => setView("mod");
+    $("#tabMap").onclick = () => setView("map");
+    $("#themeBtn").onclick = toggleTheme;
+    $("#settingsBtn").onclick = openSettings;
+    $("#closeSettings").onclick = () => $("#settings").close();
+    $("#startDate").onchange = e => { if (validDate(e.target.value)) { state.startDate = e.target.value; state.recalcDate = null; state.recalcDone = []; render(); syncSettings(); } };
+    $("#weeklyHours").onchange = e => setHours(parseInt(e.target.value, 10));
+    $("#recalcBtn").onclick = () => {
+        state.recalcDate = todayISO();
+        state.recalcDone = state.weeks.flatMap(w => w.tasks.filter(t => t.completed).map(t => t.id));
+        render(); syncSettings();
+    };
+    $("#exportBtn").onclick = exportData;
+    $("#importBtn").onclick = () => $("#importFile").click();
+    $("#importFile").onchange = e => { if (e.target.files[0]) importData(e.target.files[0]); e.target.value = ""; };
+    $("#resetBtn").onclick = () => {
+        if (confirm("Resetar o progresso? Todas as tarefas serão desmarcadas e o ritmo volta ao padrão.")) { state = freshState(); render(); syncSettings(); }
+    };
+    const q = new URLSearchParams(location.search);
+    if (q.get("m")) state.currentModule = +q.get("m");
+    setView(q.get("v") === "map" ? "map" : "mod");
+}
+
+window.addEventListener("DOMContentLoaded", initApp);
+
+</script>
+</body>
+</html>
