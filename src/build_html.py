@@ -52,8 +52,8 @@ html = """<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Plano Bancário Comercial · Pedro</title>
-<meta name="description" content="Trilha enxuta e de baixo custo para a área comercial bancária em Recife: cursos gratuitos com certificado (ANBIMA Edu, B3 Educação, Sebrae, Fundação Bradesco, FGV, Santander, HubSpot, Damodaran), pagos opcionais até R$ 200/mês e certificações ANBIMA 2026 (CPA, C-Pro R, C-Pro I). __PILARES__ módulos, __HORAS__ horas estimadas.">
+<title>Vendas, Gestão &amp; Bancário Comercial · Pedro</title>
+<meta name="description" content="Trilha enxuta focada em vendas consultivas, gestão comercial, CRM, liderança e certificações comerciais bancárias (CPA e C-Pro R) para Recife. Prioridade 100% gratuito com certificado e pagos opcionais até R$ 200/mês. __PILARES__ módulos, __HORAS__ horas estimadas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -69,7 +69,7 @@ __STYLE__
 </head>
 <body>
 <header class="top"><div class="top-in">
-  <div class="brand">Bancário Comercial <span>· Pedro</span></div>
+  <div class="brand">Vendas &amp; Gestão Bancária <span>· Pedro</span></div>
   <div class="xp" id="xp" role="img"></div>
   <div class="xp-legend" id="xpLegend" aria-hidden="true"></div>
   <div class="tabs" role="group" aria-label="Visualização">
@@ -82,10 +82,10 @@ __STYLE__
 <div class="notice" id="notice" role="alert" hidden><p id="noticeText"></p><button type="button" class="btn" id="noticeClose">Entendi</button></div>
 
 <section class="plan-context" aria-label="Objetivo e prioridades"><details>
-  <summary><strong>Entrar na área comercial bancária em Recife com orçamento enxuto</strong> · prioridades e teto de gasto</summary>
-  <p><strong>Regra de caixa:</strong> prioridade absoluta para cursos <strong>100% gratuitos com certificado</strong> (ANBIMA Edu, B3 Educação, Sebrae, Fundação Bradesco, FGV Online, Santander Open Academy, Banco Central, HubSpot Academy e Damodaran). Qualquer pago opcional respeita o teto de <strong>até R$ 200/mês</strong> (TopInvest Simulados R$ 39,90/mês ou Saint Paul LIT ~R$ 98–129/mês).</p>
-  <p><strong>Mínimo para entrar no banco (Degraus 1 e 2):</strong> taxas oficiais da <strong>CPA (R$ 225)</strong> + <strong>C-Pro R (R$ 500)</strong> = <strong>R$ 725 no total</strong> + trilha gratuita completa + funil ativo em cooperativas e bancos privados de Recife. <strong>C-Pro I (R$ 500)</strong> e <strong>CFP®</strong> entram pós-ingresso (preferencialmente com reembolso do banco).</p>
-  <p class="hint">Nunca deixe curso livre atrasar CPA ou C-Pro R. Ajuste a carga semanal (padrão 8h/sem) no botão de configurações para recalcular todas as datas automaticamente.</p>
+  <summary><strong>Foco total em Vendas Consultivas, Gestão Comercial e Ingresso em Recife</strong> · prioridades e orçamento</summary>
+  <p><strong>Núcleo do plano (~66% das horas):</strong> atendimento consultivo, administração de vendas, experiência do cliente, CRM (HubSpot + Salesforce Trailhead), gestão comercial/metas, gestão de equipes e liderança, negociação, gestão financeira PJ e roleplay de agência — <strong>100% gratuito com certificados</strong> (Sebrae, FGV, Fundação Bradesco, ENAP, HubSpot, Salesforce, ANBIMA Edu, B3, Santander Open Academy e BCB).</p>
+  <p><strong>Certificações comerciais obrigatórias (~34%):</strong> apenas <strong>CPA (R$ 225)</strong> e <strong>C-Pro R (R$ 500)</strong> = <strong>R$ 725 total</strong>. Pagos opcionais respeitam teto de <strong>até R$ 200/mês</strong> (TopInvest Simulados R$ 39,90/mês e Saint Paul LIT ~R$ 98–129/mês).</p>
+  <p class="hint">Certificações mais avançadas (C-Pro I, CFP®) ficam fora deste tracker comercial — só entram após a contratação, no dossiê de longo prazo e com reembolso do banco.</p>
 </details></section>
 
 <div class="shell" id="shell">

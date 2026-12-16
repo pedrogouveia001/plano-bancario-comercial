@@ -1,14 +1,18 @@
 # plano-bancario-comercial
 
-Tracker interativo de estudos **enxuto e de baixo custo** para a **Área Comercial Bancária (Recife / Brasil)** no formato **Campus v6** (mesma engine de `plano-engenharia-ia`).
+Tracker interativo focado em **Vendas Consultivas, Gestão Comercial/de Pessoas e Ingresso Bancário em Recife** no formato **Campus v6** (mesma engine de `plano-engenharia-ia`).
 
 Site público (GitHub Pages): <https://pedrogouveia001.github.io/plano-bancario-comercial/>
 
-## Regra de orçamento
+## Foco e Orçamento
 
-- **Prioridade 100% gratuitos com certificado:** ANBIMA Edu, B3 Educação, Sebrae, Fundação Bradesco (`ev.org.br`), FGV Online, Santander Open Academy, HubSpot Academy, Banco Central e Aswath Damodaran (NYU Stern).
-- **Pagos opcionais com teto de R$ 200/mês:** TopInvest Simulados (R$ 39,90/mês, cancelável) e Saint Paul LIT (~R$ 98–129/mês, totalmente opcional).
-- **Mínimo obrigatório para entrar no banco:** taxa oficial **CPA (R$ 225)** + **C-Pro R (R$ 500)** = **R$ 725**. **C-Pro I (R$ 500)** e **CFP®** entram pós-ingresso (buscando reembolso do banco).
+- **~66% Vendas & Gestão (100% gratuito com certificado — R$ 0):**
+  - Atendimento, Vendas & Negociação: **Sebrae**, **FGV Online**, **Fundação Bradesco**, **Santander Open Academy**.
+  - Venda Consultiva B2B & CRM: **HubSpot Academy** (*Inbound Sales*, *Frictionless Sales*, *Sales Management*) e **Salesforce Trailhead** (CRM real dos grandes bancos).
+  - Gestão Comercial, Metas & Liderança: **Sebrae** (*Gestão de Equipe de Vendas* + *Gestão de Pessoas*), **ENAP (EV.G)** (*Liderança* + *Comunicação Assertiva*) e **Fundação Bradesco** (*Estratégia de Negócios*).
+  - Gestão Financeira PJ & Produtos: **FGV Corporate Finance**, **Sebrae**, **Banco Central**, **ANBIMA Edu** e **B3 Educação**.
+- **~34% Certificações Comerciais Obrigatórias:** apenas **CPA (R$ 225)** e **C-Pro R (R$ 500)** = **R$ 725 total**.
+- **Pagos opcionais <= R$ 200/mês:** TopInvest Simulados (**R$ 39,90/mês**) e Saint Paul LIT (**~R$ 98–129/mês**, opcional).
 
 ## Como gerar e testar
 
