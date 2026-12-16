@@ -1,10 +1,12 @@
 # -*- coding: utf-8 -*-
 """Gera data/comercial_weeks.json e data/comercial_route.json de forma determinística.
 
-Plano de estudos focado na Área Comercial Bancária (Recife / Brasil):
-- Certificações ANBIMA 2026 (CPA -> C-Pro R -> C-Pro I) + Planejar (CFP®) + CFA® Level I
-- Cursos gratuitos e pagos de atendimento, vendas consultivas e negociação que dialogam com bancos
-- Funil prático de ingresso em cooperativas e bancos privados em Recife
+Plano de estudos enxuto e de baixo custo para a Área Comercial Bancária (Recife / Brasil):
+- Prioridade absoluta para cursos 100% gratuitos com certificado de peso (ANBIMA Edu, B3 Educação,
+  Sebrae, Fundação Bradesco, FGV Online, Santander Open Academy, Banco Central, HubSpot Academy, Damodaran)
+- Qualquer curso pago opcional respeita teto rígido de até R$ 200/mês (ex.: TopInvest Simulados R$ 39,90/mês,
+  Saint Paul LIT ~R$ 98–129/mês)
+- Certificações ANBIMA 2026 (CPA R$ 225 -> C-Pro R R$ 500 -> C-Pro I R$ 500) + CFP® somente com reembolso do banco
 """
 from __future__ import annotations
 
@@ -16,126 +18,116 @@ DATA_DIR = BASE_DIR / "data"
 
 LEVELS = {
     "base": {
-        "nome": "Entrada Comercial",
+        "nome": "Entrada (CPA + Grátis)",
         "pilares": [1, 2, 3],
-        "meta": "Aprovar na CPA ANBIMA 2026 + concluir cursos gratuitos e pagos de vendas bancárias (FEBRABAN / ABBC)",
+        "meta": "Aprovar na CPA (R$ 225) + concluir cursos gratuitos de vendas, atendimento e produtos (R$ 0)",
     },
     "pleno": {
-        "nome": "Alta Renda & Ingresso",
+        "nome": "C-Pro R & Ingresso",
         "pilares": [4, 5, 6],
-        "meta": "Aprovar na C-Pro R, dominar venda consultiva (SPIN + roleplay) e assinar entrada CLT em Recife",
+        "meta": "Aprovar na C-Pro R (R$ 500), dominar roleplay SPIN (LIT opcional <= R$ 129/mês) e entrar em Recife",
     },
     "senior": {
-        "nome": "Especialista & CFP®",
-        "pilares": [7, 8, 9],
-        "meta": "Aprovar na C-Pro I, elevar negociação B2B/executivo (Insper/Saint Paul) e concluir CFP® (8 módulos)",
+        "nome": "Especialista (C-Pro I)",
+        "pilares": [7, 8],
+        "meta": "Aprovar na C-Pro I (R$ 500 ou reembolso) + Valuation gratuito (Damodaran) para clientes PJ",
     },
     "staff": {
-        "nome": "Private & Elite Global",
-        "pilares": [10],
-        "meta": "Valuation para atendimento a empresários (Damodaran) e preparação estruturada CFA® Level I",
+        "nome": "Private (c/ Bolsa Banco)",
+        "pilares": [9],
+        "meta": "CFP® (8 módulos) somente após ingresso e usando reembolso/subsídio do banco (R$ 0 do bolso antes)",
     },
 }
 
 INTROS = {
     1: {
-        "nome": "Certificação CPA (ANBIMA 2026)",
-        "oque": "Certificação de entrada obrigatória do novo modelo ANBIMA 2026 (50 questões: 40 contextualizadas + 10 árvores de decisão, 2h30, corte 70%, taxa R$ 225). Pré-requisito formal para C-Pro R e C-Pro I.",
-        "porque": "Sem CPA ativa, 90% das vagas comerciais em bancos privados e cooperativas em Recife cortam o currículo já na triagem automática. Como você já bateu 45/50 (90%) no Simulado #1, o foco aqui é fechar os 5 erros e aprovar rápido.",
+        "nome": "Certificação CPA (ANBIMA 2026 · Taxa R$ 225)",
+        "oque": "Certificação obrigatória de entrada do modelo ANBIMA 2026 (50 questões: 40 contextualizadas + 10 árvores de decisão, 2h30, corte 70%). Estudo gratuito no ANBIMA Edu + simulados opcionais (TopInvest R$ 39,90/mês).",
+        "porque": "É a única barreira paga obrigatória para destravar triagem em bancos privados e cooperativas em Recife. Como você já fez 45/50 (90%) no Simulado #1, basta corrigir os 5 erros e fazer a prova sem gastar com cursinho caro.",
         "sai": [
-            "Erros do Simulado #1 corrigidos sem hesitação (FIIs, PGBL/VGBL, finanças comportamentais, ética)",
+            "5 erros do Simulado #1 corrigidos (FIIs, PGBL/VGBL, finanças comportamentais, ética)",
             "3 simulados balanceados >= 85% em tempo de prova",
-            "Certificado CPA ANBIMA ativo no currículo e LinkedIn",
+            "Certificado CPA ANBIMA ativo gastando só a taxa oficial (R$ 225)",
         ],
     },
     2: {
-        "nome": "Vendas & Atendimento — Base Gratuita",
-        "oque": "Trilha enxuta de cursos gratuitos com certificado de instituições reconhecidas pelo RH bancário e PMEs: Sebrae, Fundação Bradesco (Escola Virtual), FGV Online e Santander Open Academy.",
-        "porque": "Quem vem de Engenharia/TI precisa comprovar interesse real em atendimento e negociação sem gastar semanas nem dinheiro à toa. Sebrae conversa direto com conta PJ e cooperativas (Sicredi/Sicoob/Unicred); Bradesco e FGV reforçam marca no CV.",
+        "nome": "Atendimento, Vendas & Negociação (100% Gratuito · R$ 0)",
+        "oque": "Trilha 100% gratuita com certificados de instituições respeitadas por bancos e PMEs: Sebrae, Fundação Bradesco (Escola Virtual), FGV Online e Santander Open Academy.",
+        "porque": "Resolve o gargalo comercial no currículo gastando R$ 0. Sebrae dialoga direto com conta PJ e cooperativas (Sicredi, Sicoob, Unicred); Fundação Bradesco e FGV dão peso imediato no RH bancário.",
         "sai": [
-            "Vocabulário comercial de atendimento consultivo e gestão de objeções",
-            "Certificados gratuitos de Sebrae, Fundação Bradesco, FGV e Santander Open Academy",
-            "Base de relacionamento voltada a varejo PF, PMEs e cooperativas",
+            "Domínio de escuta ativa, jornada do cliente e gestão de reclamações",
+            "Técnicas de comunicação comercial e negociação ganha-ganha",
+            "4 certificados gratuitos de peso adicionados ao currículo e LinkedIn",
         ],
     },
     3: {
-        "nome": "Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
-        "oque": "Cursos pagos de curta duração emitidos diretamente pelas duas maiores associações de bancos do Brasil: FEBRABAN Educação (antigo INFI) e ABBC.",
-        "porque": "Cursos genéricos de 'gurus de vendas' não dialogam com compliance, suitability e margem bancária. FEBRABAN e ABBC falam exatamente a língua dos gerentes regionais de Itaú, Bradesco, Santander, Safra e cooperativas.",
+        "nome": "Produtos Bancários, Mercado & Venda Consultiva (100% Gratuito · R$ 0)",
+        "oque": "Trilha gratuita com certificado das próprias entidades do mercado financeiro (ANBIMA Edu, B3 Educação e Banco Central) + metodologia de venda consultiva B2B (HubSpot Academy).",
+        "porque": "Substitui cursos pagos caros de prateleira bancária sem perder credibilidade: certificados oficiais da ANBIMA e da B3 (Bolsa do Brasil) falam direto com qualquer gerente de agência em Recife.",
         "sai": [
-            "Domínio de abordagem consultiva, ciclo de vida e objeções em produtos bancários",
-            "Visão integrada da prateleira PF/PJ (crédito, seguros, consórcio, previdência, adquirência)",
-            "Negociação focada em LTV, cross-sell e defesa de margem para clientes PJ/Alta Renda",
+            "Microcertificações gratuitas da ANBIMA Edu (Planejamento de Investimentos, Fundos, RF/RV)",
+            "Certificados gratuitos da B3 Educação (Carreira e Produtos do Mercado Financeiro)",
+            "Base de venda consultiva estruturada (HubSpot Inbound Sales + Cidadania Financeira BCB)",
         ],
     },
     4: {
-        "nome": "Certificação C-Pro R (ANBIMA — Relacionamento)",
-        "oque": "Certificação comercial da nova trilha em Y da ANBIMA (45 questões: 30 contextualizadas + 15 cases/árvores de decisão, 2h30, taxa R$ 500). Exige CPA ativa.",
-        "porque": "É a credencial que separa o atendimento básico de agência das cadeiras comerciais de maior remuneração: Assistente Alta Renda, Gerente de Relacionamento PF/PJ (Uniclass, Select, Prime, Safra) e Cooperativas.",
+        "nome": "Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+        "oque": "Certificação comercial de relacionamento da nova trilha ANBIMA (45 questões: 30 contextualizadas + 15 cases/árvores de decisão, 2h30). Estudo pelo ANBIMA Edu (R$ 0) + opção barata de simulados (TopInvest R$ 39,90/mês ou curso ~R$ 48–66/mês em 12x).",
+        "porque": "É o selo que abre as vagas comerciais que pagam melhor (Assistente de Negócios, Gerente PJ/Alta Renda Uniclass/Select/Prime e Cooperativas). Vale cada centavo dos R$ 500 da prova.",
         "sai": [
-            "Domínio dos 4 módulos oficiais (prospecção, análise do cliente, indicação e monitoramento)",
-            "Alta precisão em cases e árvores de decisão de suitability (API)",
+            "4 módulos oficiais dominados (prospecção, análise do cliente/API, indicação e monitoramento)",
+            "Segurança total nas 15 questões de cases e árvores de decisão",
             "Certificado C-Pro R ativo no currículo",
         ],
     },
     5: {
-        "nome": "Venda Consultiva, Prateleira PF/PJ & Roleplay",
-        "oque": "Aplicação prática de SPIN Selling, método de reunião consultiva em 4 fases, produtos reais de agência (crédito, consórcio, seguros, PGBL/VGBL, matriz pós-IR) e simulações faladas de objeções.",
-        "porque": "A maioria dos engenheiros é reprovada na entrevista comercial não por falta de inteligência, mas por empurrar produto sem fazer discovery ou travar no roleplay ('me venda este produto').",
+        "nome": "Venda Consultiva na Prática (SPIN + Roleplay + LIT Opcional <= R$ 129/mês)",
+        "oque": "Prática falada de venda consultiva em 4 fases (SPIN Selling), contorno das 5 objeções clássicas de agência e opção paga enxuta dentro do teto (Saint Paul LIT ~R$ 98–129/mês — 100% opcional).",
+        "porque": "Entrevista comercial em banco reprova quem só sabe teoria e trava na hora do 'me venda este produto'. O treino gravado custa R$ 0; se quiser reforço pago de escola de negócios, o LIT da Saint Paul cabe abaixo de R$ 200/mês.",
         "sai": [
-            "Execução fluida de reunião consultiva (Discovery -> Diagnóstico -> 3 Caixas -> Fechamento)",
-            "Respostas prontas para as 5 objeções clássicas de agência e CDB de concorrente",
-            "Explicação clara e em 2 frases de cada produto da prateleira PF/PJ",
+            "Execução natural de Discovery -> Diagnóstico -> 3 Caixas -> Fechamento",
+            "Respostas afiadas para objeções de CDB de banco digital, seguros, consórcio e queda de mercado",
+            "4 simulações de roleplay gravadas e revisadas",
         ],
     },
     6: {
-        "nome": "Funil Comercial Recife (CV, Cooperativas & Bancos)",
-        "oque": "Reposicionamento completo de CV e LinkedIn (respeitando NDA), preparação de 6 histórias STAR e funil ativo de candidaturas + abordagem direta a gerentes de Recife (Sicredi, Sicoob, Unicred, Itaú, Bradesco, Santander).",
-        "porque": "Seu LinkedIn atual de Backend Dev gera rejeição automática em vagas comerciais. Em Recife, cooperativas e bancos privados contratam muito via indicação de gerentes de agência combinada com Gupy/portais oficiais.",
+        "nome": "Funil Comercial Recife (CV, Cooperativas & Bancos · R$ 0)",
+        "oque": "Reposicionamento de CV e LinkedIn sob NDA, 6 histórias STAR e cadência semanal de candidaturas + abordagem direta a gerentes de agência em Recife (Sicredi, Sicoob, Unicred, Itaú, Bradesco, Santander).",
+        "porque": "Seu LinkedIn de Backend Dev afasta recrutadores comerciais. Em Recife, combinar CPA/C-Pro R + certificados gratuitos (Sebrae/Bradesco/ANBIMA/B3) + abordagem direta a gerentes locais fura a fila da Gupy.",
         "sai": [
-            "CV comercial bancário de 1 página sem ruído técnico e sob compliance de NDA",
-            "Cadência semanal de candidaturas e abordagens diretas a gestores de Recife",
-            "Prontidão completa para entrevista STAR + dinâmica comercial",
+            "CV comercial bancário de 1 página sem jargão de dev e 100% dentro do NDA",
+            "Funil semanal rodando em cooperativas e bancos privados de Recife",
+            "Ingresso CLT no setor bancário comercial",
         ],
     },
     7: {
-        "nome": "Certificação C-Pro I (ANBIMA — Investimentos)",
-        "oque": "Perna técnica avançada da trilha em Y da ANBIMA (40 questões, 2h30, exige CPA ativa), voltada a construção de carteiras, produtos complexos e suporte técnico a gerentes.",
-        "porque": "Libera a transição de gerente/assistente comercial para Especialista de Investimentos, elevando remuneração fixa, variável e autoridade técnica frente a clientes Alta Renda.",
+        "nome": "Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+        "oque": "Perna técnica de investimentos da ANBIMA (40 questões, 2h30). Estudo pelo ANBIMA Edu (R$ 0) + TopInvest Simulados (R$ 39,90/mês); fazer preferencialmente já dentro do banco (muitos reembolsam a taxa de R$ 500).",
+        "porque": "Destrava promoção interna para Especialista de Investimentos, subindo salário fixo, PLR e bônus comercial sem precisar gastar com MBA.",
         "sai": [
-            "Domínio técnico de RF, RV, fundos, derivativos, previdência e tributação",
-            "Capacidade de estruturar carteiras recomendadas e monitorar risco/retorno",
+            "Domínio técnico de renda fixa avançada, fundos CVM 175, derivativos e tributação",
+            "Capacidade de montar e defender carteiras recomendadas",
             "Certificado C-Pro I ativo",
         ],
     },
     8: {
-        "nome": "Negociação Executiva & Vendas B2B Tier 1 (Pagos)",
-        "oque": "Formação executiva paga em escolas de negócios referência no mercado financeiro: Insper (Negociação Estratégica — Modelo Harvard / Vendas B2B) e Saint Paul / LIT.",
-        "porque": "Recomendado após o ingresso no banco (idealmente com subsídio corporativo) para subir o nível de negociação com empresários, médicos, CFOs e clientes PJ/Alta Renda.",
+        "nome": "Valuation & Finanças para Empresários PJ (100% Gratuito · R$ 0)",
+        "oque": "Aulas abertas oficiais de Corporate Finance e Valuation do Prof. Aswath Damodaran (NYU Stern, YouTube/site oficial — US$ 0).",
+        "porque": "Usa sua base de Engenharia de Produção (UFPE) para se diferenciar no atendimento a empresários e contas PJ sem gastar um real.",
         "sai": [
-            "Negociação baseada em princípios (Método Harvard) em mesas complexas",
-            "Storytelling de valor e condução de vendas consultivas B2B/PJ",
-            "Sinalização executiva Tier 1 no currículo",
+            "Conversa de alto nível com empresários sobre WACC, dívida, caixa e custo de capital",
+            "Avaliação prática de empresas fechadas para eventos de liquidez",
+            "Diferencial analítico gratuito frente a gerentes puramente comerciais",
         ],
     },
     9: {
-        "nome": "Certificação CFP® (Planejar — 8 Módulos)",
-        "oque": "Certificação internacional de Planejamento Financeiro Pessoal (140 questões / 7h em prova completa ou modular + Plano Financeiro Integrado + comprovação de experiência PF).",
-        "porque": "É o padrão ouro do Brasil para Especialista Sênior e porta de entrada real para Private Banking. Buscar subsídio/bolsa do banco após o ingresso.",
+        "nome": "Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+        "oque": "Certificação internacional de Planejamento Financeiro (8 módulos, 140q / 7h, taxa R$ 1.774 completa ou a partir de R$ 689 modular). Regra de caixa: só iniciar após entrar no banco e acionar bolsa/reembolso corporativo.",
+        "porque": "É o padrão ouro para Especialista Sênior e Private Banking no Brasil, mas não faz sentido pesar no seu orçamento antes do salário bancário + subsídio da instituição.",
         "sai": [
-            "Domínio dos 8 módulos (planejamento, investimentos, aposentadoria, riscos/seguros, fiscal, sucessório, ética)",
+            "8 módulos CFP® concluídos com subsídio do empregador",
             "Plano Financeiro Integrado aprovado",
-            "Elegibilidade ao selo CFP®",
-        ],
-    },
-    10: {
-        "nome": "Valuation para Empresários & CFA® Level I",
-        "oque": "Aulas abertas de Valuation & Corporate Finance (Aswath Damodaran — NYU Stern, gratuito) + preparação estruturada para o CFA® Level I (com patrocínio do banco).",
-        "porque": "Alavanca sua graduação em Engenharia de Produção para conversar de igual para igual com donos de empresas sobre WACC, dívida, caixa e M&A — e abre a trilha Private Global / Asset / Corporate.",
-        "sai": [
-            "Leitura crítica de balanços, WACC, fluxo de caixa e estrutura de capital PJ",
-            "Base consolidada para o exame CFA® Level I (e futura equivalência CFG/CGA)",
-            "Posicionamento híbrido comercial + quantitativo de elite",
+            "Elegibilidade ao selo CFP® (com experiência PF contada no banco)",
         ],
     },
 }
@@ -143,20 +135,20 @@ INTROS = {
 # Cada bloco vira semanas de até 8h sem misturar módulos.
 # Estrutura: (fase_num, course_title, [(text, platform, link, hours), ...], optional_milestone_dict)
 MODULES_PLAN = [
-    # --- P1: CPA ANBIMA 2026 (26h) ---
+    # --- P1: CPA ANBIMA 2026 (26h | Taxa única R$ 225) ---
     (
         1,
-        "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1",
+        "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1 (Gratuito · R$ 0)",
         [
             (
                 "Corrigir Q24 e Q29: tributação de FIIs (20% DARF no ganho de capital, sem isenção de R$ 20k) e PGBL (IR sobre total) vs VGBL (IR sobre rendimentos).",
-                "ANBIMA Edu (Gratuito)",
+                "ANBIMA Edu (Gratuito · R$ 0)",
                 "https://anbimaedu.com.br/",
                 4,
             ),
             (
                 "Corrigir Q33, Q34 e Q35: finanças comportamentais (Aversão à Perda / Efeito Disposição vs Ancoragem) e práticas vedadas (Churning vs Spoofing).",
-                "ANBIMA Edu (Gratuito)",
+                "ANBIMA Edu (Gratuito · R$ 0)",
                 "https://anbimaedu.com.br/",
                 4,
             ),
@@ -165,23 +157,23 @@ MODULES_PLAN = [
     ),
     (
         1,
-        "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+        "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
         [
             (
-                "Executar Simulado Balanceado #1 (50 questões em 2h30, foco nas 10 questões de árvore de decisão) e revisar 100% dos erros.",
-                "TopInvest · Simulados",
+                "Executar Simulado Balanceado #1 (50q em 2h30, foco nas 10 questões de árvore de decisão) e revisar 100% dos erros. Pode usar simulados gratuitos ou assinatura mensal TopInvest (R$ 39,90/mês, cancelável).",
+                "TopInvest Simulados (Grátis / R$ 39,90/mês)",
                 "https://www.topinvest.com.br/",
                 5,
             ),
             (
-                "Executar Simulado Balanceado #2 (50 questões cronometradas) buscando >= 85% de acertos gerais e >= 80% em contextualizadas.",
-                "TopInvest · Simulados",
+                "Executar Simulado Balanceado #2 (50q cronometradas) buscando >= 85% no geral e >= 80% em contextualizadas.",
+                "TopInvest Simulados (Grátis / R$ 39,90/mês)",
                 "https://www.topinvest.com.br/",
                 5,
             ),
             (
-                "Executar Simulado Balanceado #3 de validação final + revisão de ética, PLD/FT, API (suitability) e produtos básicos.",
-                "ANBIMA Certificações",
+                "Executar Simulado Balanceado #3 de validação final + revisão de ética, PLD/FT e suitability (API).",
+                "ANBIMA Certificações (Gratuito · R$ 0)",
                 "https://www.anbima.com.br/pt_br/educar/certificacoes/",
                 4,
             ),
@@ -190,34 +182,34 @@ MODULES_PLAN = [
     ),
     (
         1,
-        "3/3 · CPA ANBIMA 2026 — Inscrição e Prova Oficial (Taxa R$ 225)",
+        "3/3 · CPA ANBIMA 2026 — Prova Oficial (Taxa Única R$ 225)",
         [
             (
-                "Agendar e realizar exame oficial da Nova CPA (50 questões, 2h30, nota de corte 70% = 35 acertos) e emitir certificado no ANBIMA Edu.",
-                "ANBIMA Edu · Exame Oficial (Pago R$ 225)",
+                "Agendar e fazer o exame oficial da Nova CPA (50 questões, 2h30, corte 70% = 35 acertos) e emitir certificado no ANBIMA Edu.",
+                "ANBIMA Edu · Exame (Taxa R$ 225)",
                 "https://anbimaedu.com.br/",
                 4,
             ),
         ],
         {
-            "role": "Certificado CPA ANBIMA 2026",
-            "description": "Pré-requisito obrigatório destravado: currículo habilitado para triagem comercial em bancos privados e cooperativas.",
+            "role": "Certificado CPA ANBIMA 2026 (R$ 225)",
+            "description": "Pré-requisito obrigatório destravado com desembolso mínimo; currículo liberado para triagem comercial em Recife.",
         },
     ),
-    # --- P2: Vendas & Atendimento — Base Gratuita (26h) ---
+    # --- P2: Atendimento, Vendas & Negociação 100% Gratuito (26h | R$ 0) ---
     (
         2,
-        "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)",
+        "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · R$ 0 · 8h · Certificado)",
         [
             (
                 "Concluir módulos 1 e 2: princípios de atendimento consultivo, geração de valor, escuta ativa e jornada do cliente.",
-                "Sebrae (Gratuito)",
+                "Sebrae (Gratuito · R$ 0)",
                 "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
                 4,
             ),
             (
-                "Concluir módulos finais: gestão de reclamações, fidelização, uso de CRM e emissão do certificado digital Sebrae.",
-                "Sebrae (Gratuito)",
+                "Concluir módulos finais: gestão de reclamações, fidelização, uso de CRM e emitir certificado digital Sebrae.",
+                "Sebrae (Gratuito · R$ 0)",
                 "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
                 4,
             ),
@@ -226,17 +218,17 @@ MODULES_PLAN = [
     ),
     (
         2,
-        "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)",
+        "2/4 · Sebrae — Comunicação em Vendas & Negociação (Gratuito · R$ 0 · 7h)",
         [
             (
-                "Concluir 'Comunicação no Processo de Vendas para Pequenos Negócios' (abordagem empática, ciclo comercial e perfil de PMEs/conta PJ).",
-                "Sebrae (Gratuito)",
+                "Concluir 'Comunicação no Processo de Vendas para Pequenos Negócios' (abordagem empática, ciclo comercial e perfil de PMEs / conta PJ).",
+                "Sebrae (Gratuito · R$ 0)",
                 "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
                 4,
             ),
             (
                 "Concluir 'Negociação para Empreendedores' (acordos ganha-ganha, condução de objeções e fechamento) e emitir certificado.",
-                "Sebrae (Gratuito)",
+                "Sebrae (Gratuito · R$ 0)",
                 "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
                 3,
             ),
@@ -245,17 +237,17 @@ MODULES_PLAN = [
     ),
     (
         2,
-        "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)",
+        "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · R$ 0 · 6h)",
         [
             (
                 "Concluir curso de Atendimento ao Público / Postura Profissional na Escola Virtual Fundação Bradesco + avaliação final.",
-                "Fundação Bradesco (Gratuito)",
+                "Fundação Bradesco (Gratuito · R$ 0)",
                 "https://www.ev.org.br/cursos",
                 3,
             ),
             (
                 "Concluir curso de Comunicação Empresarial ou Estratégia de Negócios na Escola Virtual Fundação Bradesco + certificado.",
-                "Fundação Bradesco (Gratuito)",
+                "Fundação Bradesco (Gratuito · R$ 0)",
                 "https://www.ev.org.br/cursos",
                 3,
             ),
@@ -264,66 +256,41 @@ MODULES_PLAN = [
     ),
     (
         2,
-        "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)",
+        "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · R$ 0 · 5h)",
         [
             (
                 "Concluir curso gratuito FGV: 'Aspectos Conceituais Associados ao Processo de Negociação' ou 'Empreendedorismo para o Mercado Financeiro'.",
-                "FGV Online (Gratuito)",
+                "FGV Online (Gratuito · R$ 0)",
                 "https://educacao-executiva.fgv.br/cursos/gratuitos",
                 3,
             ),
             (
                 "Concluir 1 módulo curto de Negociação ou Comunicação Persuasiva no Santander Open Academy + certificado.",
-                "Santander Open Academy (Gratuito)",
+                "Santander Open Academy (Gratuito · R$ 0)",
                 "https://www.santanderopenacademy.com/pt_br/index.html",
                 2,
             ),
         ],
         {
-            "role": "Base Comercial Gratuita Concluída",
-            "description": "Certificados Sebrae, Fundação Bradesco, FGV e Santander emitidos sem atrasar as certificações ANBIMA.",
+            "role": "Base Comercial Gratuita Concluída (R$ 0)",
+            "description": "4 certificados gratuitos de peso (Sebrae, Fundação Bradesco, FGV e Santander) adicionados ao CV sem gastar nada.",
         },
     ),
-    # --- P3: Cursos Pagos de Chancela Bancária FEBRABAN & ABBC (34h) ---
+    # --- P3: Produtos Bancários, Mercado & Venda Consultiva 100% Gratuito (26h | R$ 0) ---
     (
         3,
-        "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+        "1/4 · ANBIMA Edu — Planejamento de Investimentos & Produtos (Gratuito · R$ 0 · 8h)",
         [
             (
-                "Consultar turma vigente e concluir bloco 1: comportamento do consumidor bancário, ciclo de vida e jornada multicanal do cliente.",
-                "FEBRABAN Educação (Pago)",
-                "https://febrabaneducacao.com.br/cursos",
-                6,
-            ),
-            (
-                "Concluir bloco 2: técnicas de abordagem consultiva, rapport, conexão e apresentação de valor em produtos financeiros.",
-                "FEBRABAN Educação (Pago)",
-                "https://febrabaneducacao.com.br/cursos",
-                6,
-            ),
-            (
-                "Concluir bloco 3: gestão prática de objeções em agência, pós-venda, fidelização e emissão do certificado oficial FEBRABAN.",
-                "FEBRABAN Educação (Pago)",
-                "https://febrabaneducacao.com.br/cursos",
-                6,
-            ),
-        ],
-        None,
-    ),
-    (
-        3,
-        "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)",
-        [
-            (
-                "Estudar prateleira PF e PJ (conta, crédito consignado, capital de giro, financiamentos, cartões, adquirência, seguros e consórcios).",
-                "FEBRABAN Educação (Pago)",
-                "https://febrabaneducacao.com.br/cursos",
+                "Concluir curso gratuito 'Planejamento de Investimentos' no ANBIMA Edu (avaliação de perfil e recomendação consultiva).",
+                "ANBIMA Edu (Gratuito · R$ 0)",
+                "https://anbimaedu.com.br/",
                 4,
             ),
             (
-                "Estudar custos, tributação, oferta responsável (autorregulação FEBRABAN/BCB) e emitir certificado.",
-                "FEBRABAN Educação (Pago)",
-                "https://febrabaneducacao.com.br/cursos",
+                "Concluir módulos gratuitos 'Mercado Financeiro de A a Z' e 'Fundos / Renda Fixa / Renda Variável' + emitir microcertificações.",
+                "ANBIMA Edu (Gratuito · R$ 0)",
+                "https://anbimaedu.com.br/",
                 4,
             ),
         ],
@@ -331,40 +298,66 @@ MODULES_PLAN = [
     ),
     (
         3,
-        "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)",
+        "2/4 · B3 Educação — Carreira & Produtos do Mercado Financeiro (Gratuito · R$ 0 · 8h)",
         [
             (
-                "Concluir módulo 1: migração de venda transacional para consultiva/corporativa, LTV e proteção de margem em negociações bancárias.",
-                "ABBC Educação Executiva (Pago)",
-                "https://abbc.org.br/educacao-executiva/",
+                "Concluir 'Carreira no Mercado Financeiro' e 'Principais Características do Mercado Financeiro' no Hub B3 Educação (certificado B3).",
+                "B3 Educação (Gratuito · R$ 0)",
+                "https://edu.b3.com.br/",
                 4,
             ),
             (
-                "Concluir módulo 2: cross-sell/up-sell estruturado, defesa de propostas para empresários/CFOs, gestão de carteira e certificado ABBC.",
-                "ABBC Educação Executiva (Pago)",
-                "https://abbc.org.br/educacao-executiva/",
+                "Concluir módulos práticos de Renda Fixa (Tesouro/CDB/LCI/LCA), FIIs e Ações no B3 Educação / Bora Investir.",
+                "B3 Educação (Gratuito · R$ 0)",
+                "https://edu.b3.com.br/",
+                4,
+            ),
+        ],
+        None,
+    ),
+    (
+        3,
+        "3/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h)",
+        [
+            (
+                "Concluir curso 'Inbound Sales' (identificação de perfil, discovery consultivo antes de ofertar e condução de pipeline) + certificado gratuito.",
+                "HubSpot Academy (Gratuito · R$ 0)",
+                "https://academy.hubspot.com/courses/inbound-sales",
+                6,
+            ),
+        ],
+        None,
+    ),
+    (
+        3,
+        "4/4 · Banco Central — Cidadania Financeira & Crédito Consciente (Gratuito · R$ 0 · 4h)",
+        [
+            (
+                "Concluir módulos gratuitos de finanças pessoais, economia comportamental e crédito consciente no portal do Banco Central.",
+                "Banco Central do Brasil (Gratuito · R$ 0)",
+                "https://www.bcb.gov.br/cidadaniafinanceira",
                 4,
             ),
         ],
         {
-            "role": "Chancela Bancária Comercial (FEBRABAN + ABBC)",
-            "description": "Formação comercial paga diretamente das federações bancárias — forte diferenciação para Itaú, Bradesco, Santander, Safra e Cooperativas.",
+            "role": "Trilha Gratuita de Mercado & Vendas Completa (R$ 0)",
+            "description": "Certificados oficiais de ANBIMA Edu, B3 Educação, Sebrae, Bradesco, FGV e HubSpot no currículo com custo zero.",
         },
     ),
-    # --- P4: Certificação C-Pro R ANBIMA (48h) ---
+    # --- P4: Certificação C-Pro R ANBIMA (48h | Taxa única R$ 500) ---
     (
         4,
-        "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor",
+        "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
         [
             (
-                "Estudar prospecção ética, construção de confiança, jornada de relacionamento e comunicação transparente no modelo ANBIMA 2026.",
-                "ANBIMA Edu (Gratuito / Oficial)",
+                "Estudar prospecção ética, construção de confiança, jornada de relacionamento e comunicação transparente no ANBIMA Edu (R$ 0).",
+                "ANBIMA Edu (Gratuito · R$ 0)",
                 "https://anbimaedu.com.br/",
                 6,
             ),
             (
-                "Resolver bateria de questões contextualizadas do Módulo 1 + revisão dos erros.",
-                "TopInvest · Preparatório C-Pro R",
+                "Resolver bateria de questões contextualizadas do Módulo 1 (simulados gratuitos ou TopInvest R$ 39,90/mês).",
+                "TopInvest Simulados (R$ 39,90/mês · Opcional)",
                 "https://www.topinvest.com.br/",
                 4,
             ),
@@ -377,13 +370,13 @@ MODULES_PLAN = [
         [
             (
                 "Dominar levantamento patrimonial, fluxo de caixa, objetivos, horizonte, tolerância a risco e regras formais de suitability (API).",
-                "ANBIMA Edu (Gratuito / Oficial)",
+                "ANBIMA Edu (Gratuito · R$ 0)",
                 "https://anbimaedu.com.br/",
                 6,
             ),
             (
-                "Resolver bateria de questões de análise de perfil e desenquadramento (API vencido, recusa de perfil, termo de ciência).",
-                "TopInvest · Preparatório C-Pro R",
+                "Resolver bateria de questões de desenquadramento (API vencido, recusa de perfil, termo de ciência).",
+                "TopInvest Simulados (R$ 39,90/mês · Opcional)",
                 "https://www.topinvest.com.br/",
                 6,
             ),
@@ -395,14 +388,14 @@ MODULES_PLAN = [
         "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
         [
             (
-                "Dominar indicação de renda fixa, renda variável, fundos (Resolução CVM 175), previdência (PGBL/VGBL), COE e tributação comparada.",
-                "ANBIMA Edu (Gratuito / Oficial)",
+                "Dominar indicação de renda fixa, renda variável, fundos (CVM 175), previdência (PGBL/VGBL), COE e tributação comparada.",
+                "ANBIMA Edu (Gratuito · R$ 0)",
                 "https://anbimaedu.com.br/",
                 8,
             ),
             (
                 "Resolver bateria de cases de indicação de produtos para perfis conservador, moderado e arrojado.",
-                "TopInvest · Preparatório C-Pro R",
+                "TopInvest Simulados (R$ 39,90/mês · Opcional)",
                 "https://www.topinvest.com.br/",
                 6,
             ),
@@ -411,79 +404,73 @@ MODULES_PLAN = [
     ),
     (
         4,
-        "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)",
+        "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
         [
             (
-                "Estudar Módulo 4 (análise de portfólio, rebalanceamento e monitoramento contínuo) + 2 simulados completos (45q em 2h30: 30 contextualizadas + 15 cases/árvores).",
-                "ANBIMA Certificações",
+                "Estudar Módulo 4 (análise de portfólio e monitoramento) + 2 simulados completos (45q em 2h30: 30 contextualizadas + 15 cases/árvores).",
+                "ANBIMA Certificações (Gratuito · R$ 0)",
                 "https://www.anbima.com.br/pt_br/educar/certificacoes/",
                 8,
             ),
             (
-                "Agendar e aprovar na prova oficial C-Pro R (taxa R$ 500) e atualizar selo no LinkedIn e CV.",
-                "ANBIMA Edu · Exame Oficial (Pago R$ 500)",
+                "Agendar e aprovar na prova oficial C-Pro R (taxa única R$ 500) e atualizar selo no LinkedIn e CV.",
+                "ANBIMA Edu · Exame (Taxa R$ 500)",
                 "https://anbimaedu.com.br/",
                 4,
             ),
         ],
         {
-            "role": "Certificado C-Pro R ANBIMA",
-            "description": "Habilitação comercial completa para Varejo Alta Renda (Uniclass/Select/Prime), Gerência PJ e Cooperativas.",
+            "role": "Certificado C-Pro R ANBIMA (R$ 500)",
+            "description": "Habilitação comercial completa para Varejo Alta Renda (Uniclass/Select/Prime), PJ e Cooperativas.",
         },
     ),
-    # --- P5: Venda Consultiva, Prateleira PF/PJ & Roleplay (24h) ---
+    # --- P5: Venda Consultiva na Prática + LIT Opcional <= R$ 129/mês (24h) ---
     (
         5,
-        "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)",
+        "1/2 · SPIN Selling, Prateleira PF/PJ & Roleplay de Objeções (Gratuito · R$ 0)",
         [
             (
-                "Estudar módulos de Cidadania Financeira, finanças comportamentais e crédito consciente no portal do Banco Central.",
-                "Banco Central do Brasil (Gratuito)",
-                "https://www.bcb.gov.br/cidadaniafinanceira",
-                4,
-            ),
-            (
-                "Mapear em ficha de 1 página a prateleira PF/PJ (crédito consignado, capital de giro, consórcio, seguro de vida/prestamista, previdência, adquirência e matriz pós-IR).",
-                "Dossiê · Módulo 04 Produtos",
-                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#04-dominio-tecnico-produtos",
-                6,
-            ),
-        ],
-        None,
-    ),
-    (
-        5,
-        "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções",
-        [
-            (
-                "Estudar e roteirizar o método de reunião consultiva em 4 fases (Discovery SPIN -> Diagnóstico -> 3 Caixas -> Fechamento) e as 5 objeções clássicas de agência.",
-                "Dossiê · Módulo 07 Comercial",
+                "Montar ficha de 1 página da prateleira real de agência (crédito consignado, capital de giro, consórcio, seguro vida/prestamista, PGBL/VGBL, adquirência) e estudar o método de 4 fases.",
+                "Dossiê · Comercial & Produtos (R$ 0)",
                 "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
                 6,
             ),
             (
-                "Executar e gravar 4 simulações de roleplay (10 min cada): cliente conservador com CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e marcação a mercado.",
-                "Dossiê · Módulo 09 Cases",
+                "Executar e gravar 4 simulações de roleplay (10 min cada): cliente com CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e marcação a mercado.",
+                "Dossiê · Cases Práticos (R$ 0)",
                 "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
                 8,
             ),
         ],
         None,
     ),
-    # --- P6: Funil de Contratação em Recife (18h) ---
     (
-        6,
-        "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)",
+        5,
+        "2/2 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Vendas no Mercado Financeiro",
         [
             (
-                "Montar CV comercial bancário de 1 página (Eng. Produção UFPE + CPA/C-Pro R + FEBRABAN/ABBC + portfólio/decisão no CDSID, respeitando NDA).",
-                "Dossiê · Módulo 08 Ingresso",
+                "Opcional (só assinar se couber no caixa): cursar módulos de Técnicas de Negociação e Vendas Consultivas no LIT Onlearning (Saint Paul — planos promo ~R$ 98–129/mês). Se preferir custo zero, pular direto para o P6.",
+                "Saint Paul LIT (Opcional · ~R$ 98–129/mês)",
+                "https://www.lit.com.br/",
+                10,
+            ),
+        ],
+        None,
+    ),
+    # --- P6: Funil de Contratação em Recife (18h | R$ 0) ---
+    (
+        6,
+        "1/3 · Reposicionamento de CV Comercial & LinkedIn Sob NDA (Gratuito · R$ 0)",
+        [
+            (
+                "Montar CV comercial bancário de 1 página (Eng. Produção UFPE + CPA/C-Pro R + Sebrae/Bradesco/ANBIMA/B3 + portfólio no CDSID, sob NDA).",
+                "Dossiê · Estratégia de Ingresso (R$ 0)",
                 "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
                 4,
             ),
             (
                 "Preparar 6 histórias no método STAR (meta sob pressão, stakeholder cético convencido com dados, erro corrigido, ética, aprendizado rápido, priorização).",
-                "Dossiê · Módulo 08 Ingresso",
+                "Dossiê · Estratégia de Ingresso (R$ 0)",
                 "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
                 4,
             ),
@@ -495,14 +482,14 @@ MODULES_PLAN = [
         "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
         [
             (
-                "Aplicar para vagas de Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.",
-                "Sicredi Carreiras",
+                "Aplicar para Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.",
+                "Sicredi Carreiras (Gratuito)",
                 "https://www.sicredi.com.br/site/carreiras/",
                 3,
             ),
             (
-                "Aplicar no portal do Sicoob e cadastrar perfil em cooperativas atuantes em Pernambuco (Sicoob/Unicred) destacando perfil consultivo + CPA/C-Pro R.",
-                "Sicoob Carreiras",
+                "Aplicar no portal do Sicoob e cadastrar perfil nas cooperativas atuantes em Pernambuco destacando perfil consultivo + CPA/C-Pro R.",
+                "Sicoob Carreiras (Gratuito)",
                 "https://www.sicoob.com.br/web/sicoob/trabalhe-conosco",
                 3,
             ),
@@ -514,31 +501,31 @@ MODULES_PLAN = [
         "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
         [
             (
-                "Aplicar no portal de carreiras do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass / Personnalité) e abordar gerentes de agência de Recife.",
-                "Itaú Carreiras",
+                "Aplicar no portal do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass) e abordar gerentes de agência de Recife.",
+                "Itaú Carreiras (Gratuito)",
                 "https://carreiras.itau.com.br/",
                 2,
             ),
             (
-                "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo cadência de 5–10 abordagens/semana.",
-                "Bradesco Carreiras",
+                "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo 5–10 abordagens/semana.",
+                "Bradesco Carreiras (Gratuito)",
                 "https://banco.bradesco/html/classic/sobre/trabalhe-conosco/index.shtm",
                 2,
             ),
         ],
         {
             "role": "Ingresso Comercial em Banco / Cooperativa (Recife)",
-            "description": "Entrada assinada em regime CLT (Assistente de Negócios, Agente Comercial ou Gerente/Especialista Jr.) para iniciar track record de carteira.",
+            "description": "Entrada CLT assinada (Assistente de Negócios, Agente Comercial ou Gerente/Especialista Jr.) gastando apenas as taxas ANBIMA.",
         },
     ),
-    # --- P7: Certificação C-Pro I ANBIMA (54h) ---
+    # --- P7: Certificação C-Pro I ANBIMA (54h | Taxa R$ 500 ou reembolso banco) ---
     (
         7,
-        "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos",
+        "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos (ANBIMA Edu · R$ 0)",
         [
             (
-                "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (FIDC, FIP, FII, CVM 175) e derivativos (hedge e alavancagem).",
-                "ANBIMA Edu (Oficial)",
+                "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (CVM 175) e derivativos.",
+                "ANBIMA Edu (Gratuito · R$ 0)",
                 "https://anbimaedu.com.br/",
                 16,
             ),
@@ -547,11 +534,11 @@ MODULES_PLAN = [
     ),
     (
         7,
-        "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada",
+        "2/3 · C-Pro I — Carteiras, Risco & Tributação (Grátis / TopInvest R$ 39,90/mês)",
         [
             (
-                "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Treynor, Beta, VaR), tributação onshore/offshore (Lei 14.754) e previdência avançada.",
-                "TopInvest · Preparatório C-Pro I",
+                "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Beta, VaR), tributação onshore/offshore e previdência avançada.",
+                "TopInvest Simulados (R$ 39,90/mês · Opcional)",
                 "https://www.topinvest.com.br/",
                 16,
             ),
@@ -560,166 +547,94 @@ MODULES_PLAN = [
     ),
     (
         7,
-        "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
+        "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
         [
             (
-                "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar pontos de cálculo financeiro (HP-12C).",
-                "ANBIMA Certificações",
+                "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar cálculo financeiro na HP-12C.",
+                "ANBIMA Certificações (Gratuito · R$ 0)",
                 "https://www.anbima.com.br/pt_br/educar/certificacoes/",
                 16,
             ),
             (
-                "Agendar e aprovar na prova oficial C-Pro I para habilitar atuação como Especialista de Investimentos.",
-                "ANBIMA Edu · Exame Oficial (Pago)",
+                "Agendar e aprovar na prova oficial C-Pro I (taxa R$ 500 — solicitar reembolso se já estiver no banco).",
+                "ANBIMA Edu · Exame (Taxa R$ 500)",
                 "https://anbimaedu.com.br/",
                 6,
             ),
         ],
         {
             "role": "Certificado C-Pro I ANBIMA",
-            "description": "Qualificação técnica avançada concluída: elegível a Especialista de Investimentos e suporte a carteiras de maior ticket.",
+            "description": "Qualificação técnica avançada concluída: habilita promoção a Especialista de Investimentos.",
         },
     ),
-    # --- P8: Negociação Executiva & Vendas B2B Tier 1 (30h) ---
+    # --- P8: Valuation para Empresários PJ (30h | 100% Gratuito R$ 0) ---
     (
         8,
-        "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)",
+        "1/2 · Aswath Damodaran (NYU Stern) — Corporate Finance (Gratuito · R$ 0 · 16h)",
         [
             (
-                "Solicitar subsídio corporativo (após ingresso no banco) e concluir módulo de planejamento de negociação complexa e Método Harvard.",
-                "Insper Educação Executiva (Pago)",
-                "https://www.insper.edu.br/pt/cursos/educacao-executiva",
-                8,
-            ),
-            (
-                "Concluir módulo prático de vendas B2B de alto desempenho, gestão de conflitos e storytelling de valor para empresários/PJ.",
-                "Insper Educação Executiva (Pago)",
-                "https://www.insper.edu.br/pt/cursos/educacao-executiva",
-                8,
-            ),
-        ],
-        None,
-    ),
-    (
-        8,
-        "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)",
-        [
-            (
-                "Concluir trilha de Técnicas de Negociação e Vendas Consultivas aplicadas ao ecossistema de bancos, assets e corretoras.",
-                "Saint Paul Escola de Negócios (Pago)",
-                "https://www.saintpaul.com.br/",
-                8,
-            ),
-            (
-                "Aplicar pílulas práticas da plataforma LIT Onlearning em simulações de reuniões com clientes Alta Renda e PJ.",
-                "LIT · Saint Paul (Pago)",
-                "https://www.lit.com.br/",
-                6,
-            ),
-        ],
-        None,
-    ),
-    # --- P9: Certificação CFP® Planejar (140h) ---
-    (
-        9,
-        "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-        [
-            (
-                "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).",
-                "Planejar · CFP® (Buscar Bolsa Banco)",
-                "https://www.planejar.org.br/",
-                24,
-            ),
-            (
-                "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).",
-                "Planejar · CFP®",
-                "https://www.planejar.org.br/",
-                32,
-            ),
-        ],
-        None,
-    ),
-    (
-        9,
-        "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-        [
-            (
-                "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).",
-                "Planejar · CFP®",
-                "https://www.planejar.org.br/",
-                20,
-            ),
-            (
-                "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).",
-                "Planejar · CFP®",
-                "https://www.planejar.org.br/",
-                32,
-            ),
-        ],
-        None,
-    ),
-    (
-        9,
-        "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-        [
-            (
-                "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.",
-                "Planejar · CFP®",
-                "https://www.planejar.org.br/",
-                24,
-            ),
-            (
-                "Realizar prova oficial CFP®, entregar o Plano Financeiro Integrado e protocolar comprovação de experiência PF.",
-                "Planejar · Exame Oficial CFP® (Pago)",
-                "https://www.planejar.org.br/",
-                8,
-            ),
-        ],
-        {
-            "role": "Planejador Financeiro CFP® (Planejar)",
-            "description": "Padrão ouro do planejamento patrimonial no Brasil: habilita Especialista Sênior e acesso ao Private Banking.",
-        },
-    ),
-    # --- P10: Valuation para Empresários & CFA® Level I (90h) ---
-    (
-        10,
-        "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-        [
-            (
-                "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e política de dividendos) para atender empresários e sócios PJ.",
-                "NYU Stern · Damodaran (Gratuito)",
+                "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e dividendos) para conversar de igual para igual com empresários PJ.",
+                "NYU Stern · Damodaran (Gratuito · R$ 0)",
                 "https://pages.stern.nyu.edu/~adamodar/",
                 16,
             ),
+        ],
+        None,
+    ),
+    (
+        8,
+        "2/2 · Aswath Damodaran (NYU Stern) — Valuation (Gratuito · R$ 0 · 14h)",
+        [
             (
-                "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e M&A junto ao Corporate/Private.",
-                "NYU Stern · Damodaran (Gratuito)",
+                "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e captação PJ/Alta Renda.",
+                "NYU Stern · Damodaran (Gratuito · R$ 0)",
                 "https://pages.stern.nyu.edu/~adamodar/",
                 14,
             ),
         ],
         None,
     ),
+    # --- P9: Certificação CFP® Planejar (120h | SOMENTE COM REEMBOLSO DO BANCO) ---
     (
-        10,
-        "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
+        9,
+        "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         [
             (
-                "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).",
-                "CFA Institute (Pago · Buscar Subsídio)",
-                "https://www.cfainstitute.org/programs/cfa-program",
-                24,
+                "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+                "Planejar · CFP® (Somente c/ Reembolso Banco)",
+                "https://www.planejar.org.br/",
+                48,
             ),
+        ],
+        None,
+    ),
+    (
+        9,
+        "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+        [
             (
-                "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.",
-                "CFA Institute (Pago · Buscar Subsídio)",
-                "https://www.cfainstitute.org/programs/cfa-program",
-                36,
+                "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+                "Planejar · CFP® (Somente c/ Reembolso Banco)",
+                "https://www.planejar.org.br/",
+                48,
+            ),
+        ],
+        None,
+    ),
+    (
+        9,
+        "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
+        [
+            (
+                "Rodar simulados (140q / 7h), realizar prova oficial (R$ 1.774 completa ou a partir de R$ 689 modular — custeada pelo banco) e entregar Plano Integrado.",
+                "Planejar · Exame CFP® (Reembolso Banco)",
+                "https://www.planejar.org.br/",
+                24,
             ),
         ],
         {
-            "role": "Prontidão Private Banking / Corporate / Elite Global",
-            "description": "Combinação rara no mercado: histórico comercial bancário + CFP® + Valuation + trilha CFA® em curso.",
+            "role": "Planejador Financeiro CFP® (Com Bolsa do Banco)",
+            "description": "Padrão ouro do Brasil para Especialista Sênior e Private Banking sem comprometer seu caixa pessoal.",
         },
     ),
 ]
@@ -766,7 +681,6 @@ def build() -> None:
         for text, platform, link, hours in raw_tasks:
             expanded.extend(split_task(text, platform, link, hours, course_title, cap=8))
 
-        # Empacota tarefas do mesmo curso em semanas de até 8h
         course_weeks: list[dict] = []
         cur_tasks: list[dict] = []
         cur_hours = 0

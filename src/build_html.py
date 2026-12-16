@@ -53,7 +53,7 @@ html = """<!DOCTYPE html>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Plano Bancário Comercial · Pedro</title>
-<meta name="description" content="Trilha prática para a área comercial bancária em Recife: certificações ANBIMA 2026 (CPA, C-Pro R, C-Pro I), CFP®, cursos gratuitos e pagos de vendas consultivas (FEBRABAN, ABBC, Sebrae, Bradesco, FGV, Insper, Saint Paul) e funil de ingresso. __PILARES__ módulos, __HORAS__ horas estimadas.">
+<meta name="description" content="Trilha enxuta e de baixo custo para a área comercial bancária em Recife: cursos gratuitos com certificado (ANBIMA Edu, B3 Educação, Sebrae, Fundação Bradesco, FGV, Santander, HubSpot, Damodaran), pagos opcionais até R$ 200/mês e certificações ANBIMA 2026 (CPA, C-Pro R, C-Pro I). __PILARES__ módulos, __HORAS__ horas estimadas.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -82,10 +82,10 @@ __STYLE__
 <div class="notice" id="notice" role="alert" hidden><p id="noticeText"></p><button type="button" class="btn" id="noticeClose">Entendi</button></div>
 
 <section class="plan-context" aria-label="Objetivo e prioridades"><details>
-  <summary><strong>Entrar na área comercial bancária em Recife e escalar até Especialista / Private</strong> · prioridades do plano</summary>
-  <p><strong>Sequência de entrada (Degraus 1 e 2):</strong> fechar CPA ANBIMA 2026 (já em 90% no Simulado #1) → cursos gratuitos curtos de atendimento/vendas (Sebrae, Fundação Bradesco, FGV, Santander Open Academy) → cursos pagos de chancela bancária (FEBRABAN Educação e ABBC) → certificação C-Pro R → roleplay SPIN Selling e funil ativo em cooperativas (Sicredi, Sicoob, Unicred) e bancos privados (Itaú, Bradesco, Santander).</p>
-  <p><strong>Sequência pós-ingresso (Degraus 3 e 4):</strong> certificação C-Pro I → negociação executiva Tier 1 (Insper / Saint Paul, preferencialmente com subsídio do banco) → certificação CFP® (8 módulos) → Valuation (Damodaran) e trilha CFA® Level I.</p>
-  <p class="hint">Regra de ouro: nunca deixar curso livre de vendas atrasar a aprovação na CPA ou na C-Pro R. Ajuste a carga semanal (padrão 8h/sem) no botão de configurações para recalcular todas as datas automaticamente.</p>
+  <summary><strong>Entrar na área comercial bancária em Recife com orçamento enxuto</strong> · prioridades e teto de gasto</summary>
+  <p><strong>Regra de caixa:</strong> prioridade absoluta para cursos <strong>100% gratuitos com certificado</strong> (ANBIMA Edu, B3 Educação, Sebrae, Fundação Bradesco, FGV Online, Santander Open Academy, Banco Central, HubSpot Academy e Damodaran). Qualquer pago opcional respeita o teto de <strong>até R$ 200/mês</strong> (TopInvest Simulados R$ 39,90/mês ou Saint Paul LIT ~R$ 98–129/mês).</p>
+  <p><strong>Mínimo para entrar no banco (Degraus 1 e 2):</strong> taxas oficiais da <strong>CPA (R$ 225)</strong> + <strong>C-Pro R (R$ 500)</strong> = <strong>R$ 725 no total</strong> + trilha gratuita completa + funil ativo em cooperativas e bancos privados de Recife. <strong>C-Pro I (R$ 500)</strong> e <strong>CFP®</strong> entram pós-ingresso (preferencialmente com reembolso do banco).</p>
+  <p class="hint">Nunca deixe curso livre atrasar CPA ou C-Pro R. Ajuste a carga semanal (padrão 8h/sem) no botão de configurações para recalcular todas as datas automaticamente.</p>
 </details></section>
 
 <div class="shell" id="shell">

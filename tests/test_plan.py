@@ -43,10 +43,12 @@ class TestPlanoBancarioComercial(unittest.TestCase):
     def test_html_contains_no_unresolved_placeholders(self) -> None:
         for placeholder in ("__WEEKS__", "__INTROS__", "__LEVELS__", "__STYLE__", "__SCRIPT__", "__KEY__"):
             self.assertNotIn(placeholder, INDEX_HTML)
-        self.assertIn("FEBRABAN Educação", INDEX_HTML)
-        self.assertIn("ABBC", INDEX_HTML)
+        self.assertIn("B3 Educação", INDEX_HTML)
+        self.assertIn("ANBIMA Edu", INDEX_HTML)
         self.assertIn("C-Pro R", INDEX_HTML)
         self.assertIn("Sebrae", INDEX_HTML)
+        self.assertNotIn("Insper Educação Executiva", INDEX_HTML)
+        self.assertNotIn("ABBC Educação Executiva", INDEX_HTML)
 
 
 if __name__ == "__main__":

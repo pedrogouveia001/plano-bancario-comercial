@@ -2,25 +2,25 @@
   {
     "id": 1,
     "fase": "fase1",
-    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)",
-    "title": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1",
+    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026 · Taxa R$ 225)",
+    "title": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1 (Gratuito · R$ 0)",
     "nivel": "base",
     "tasks": [
       {
         "text": "Corrigir Q24 e Q29: tributação de FIIs (20% DARF no ganho de capital, sem isenção de R$ 20k) e PGBL (IR sobre total) vs VGBL (IR sobre rendimentos).",
-        "platform": "ANBIMA Edu (Gratuito)",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
         "link": "https://anbimaedu.com.br/",
         "hours": 4,
-        "course": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1",
+        "course": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1 (Gratuito · R$ 0)",
         "completed": false,
         "id": "1_1"
       },
       {
         "text": "Corrigir Q33, Q34 e Q35: finanças comportamentais (Aversão à Perda / Efeito Disposição vs Ancoragem) e práticas vedadas (Churning vs Spoofing).",
-        "platform": "ANBIMA Edu (Gratuito)",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
         "link": "https://anbimaedu.com.br/",
         "hours": 4,
-        "course": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1",
+        "course": "1/3 · CPA ANBIMA 2026 — Correção dos 5 Erros do Simulado #1 (Gratuito · R$ 0)",
         "completed": false,
         "id": "1_2"
       }
@@ -29,16 +29,16 @@
   {
     "id": 2,
     "fase": "fase1",
-    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)",
-    "title": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026 · Taxa R$ 225)",
+    "title": "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Executar Simulado Balanceado #1 (50 questões em 2h30, foco nas 10 questões de árvore de decisão) e revisar 100% dos erros.",
-        "platform": "TopInvest · Simulados",
+        "text": "Executar Simulado Balanceado #1 (50q em 2h30, foco nas 10 questões de árvore de decisão) e revisar 100% dos erros. Pode usar simulados gratuitos ou assinatura mensal TopInvest (R$ 39,90/mês, cancelável).",
+        "platform": "TopInvest Simulados (Grátis / R$ 39,90/mês)",
         "link": "https://www.topinvest.com.br/",
         "hours": 5,
-        "course": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+        "course": "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
         "completed": false,
         "id": "2_1"
       }
@@ -47,16 +47,16 @@
   {
     "id": 3,
     "fase": "fase1",
-    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)",
-    "title": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026 · Taxa R$ 225)",
+    "title": "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Executar Simulado Balanceado #2 (50 questões cronometradas) buscando >= 85% de acertos gerais e >= 80% em contextualizadas.",
-        "platform": "TopInvest · Simulados",
+        "text": "Executar Simulado Balanceado #2 (50q cronometradas) buscando >= 85% no geral e >= 80% em contextualizadas.",
+        "platform": "TopInvest Simulados (Grátis / R$ 39,90/mês)",
         "link": "https://www.topinvest.com.br/",
         "hours": 5,
-        "course": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+        "course": "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
         "completed": false,
         "id": "3_1"
       }
@@ -65,16 +65,16 @@
   {
     "id": 4,
     "fase": "fase1",
-    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)",
-    "title": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026 · Taxa R$ 225)",
+    "title": "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Executar Simulado Balanceado #3 de validação final + revisão de ética, PLD/FT, API (suitability) e produtos básicos.",
-        "platform": "ANBIMA Certificações",
+        "text": "Executar Simulado Balanceado #3 de validação final + revisão de ética, PLD/FT e suitability (API).",
+        "platform": "ANBIMA Certificações (Gratuito · R$ 0)",
         "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/",
         "hours": 4,
-        "course": "2/3 · CPA ANBIMA 2026 — Simulados Balanceados & Árvores de Decisão",
+        "course": "2/3 · CPA ANBIMA 2026 — 3 Simulados Balanceados (Grátis ou R$ 39,90/mês)",
         "completed": false,
         "id": "4_1"
       }
@@ -83,47 +83,47 @@
   {
     "id": 5,
     "fase": "fase1",
-    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026)",
-    "title": "3/3 · CPA ANBIMA 2026 — Inscrição e Prova Oficial (Taxa R$ 225)",
+    "faseLabel": "Módulo 1: Certificação CPA (ANBIMA 2026 · Taxa R$ 225)",
+    "title": "3/3 · CPA ANBIMA 2026 — Prova Oficial (Taxa Única R$ 225)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Agendar e realizar exame oficial da Nova CPA (50 questões, 2h30, nota de corte 70% = 35 acertos) e emitir certificado no ANBIMA Edu.",
-        "platform": "ANBIMA Edu · Exame Oficial (Pago R$ 225)",
+        "text": "Agendar e fazer o exame oficial da Nova CPA (50 questões, 2h30, corte 70% = 35 acertos) e emitir certificado no ANBIMA Edu.",
+        "platform": "ANBIMA Edu · Exame (Taxa R$ 225)",
         "link": "https://anbimaedu.com.br/",
         "hours": 4,
-        "course": "3/3 · CPA ANBIMA 2026 — Inscrição e Prova Oficial (Taxa R$ 225)",
+        "course": "3/3 · CPA ANBIMA 2026 — Prova Oficial (Taxa Única R$ 225)",
         "completed": false,
         "id": "5_1"
       }
     ],
     "marketMilestone": {
-      "role": "Certificado CPA ANBIMA 2026",
-      "description": "Pré-requisito obrigatório destravado: currículo habilitado para triagem comercial em bancos privados e cooperativas."
+      "role": "Certificado CPA ANBIMA 2026 (R$ 225)",
+      "description": "Pré-requisito obrigatório destravado com desembolso mínimo; currículo liberado para triagem comercial em Recife."
     }
   },
   {
     "id": 6,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita",
-    "title": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)",
+    "faseLabel": "Módulo 2: Atendimento, Vendas & Negociação (100% Gratuito · R$ 0)",
+    "title": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · R$ 0 · 8h · Certificado)",
     "nivel": "base",
     "tasks": [
       {
         "text": "Concluir módulos 1 e 2: princípios de atendimento consultivo, geração de valor, escuta ativa e jornada do cliente.",
-        "platform": "Sebrae (Gratuito)",
+        "platform": "Sebrae (Gratuito · R$ 0)",
         "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
         "hours": 4,
-        "course": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)",
+        "course": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · R$ 0 · 8h · Certificado)",
         "completed": false,
         "id": "6_1"
       },
       {
-        "text": "Concluir módulos finais: gestão de reclamações, fidelização, uso de CRM e emissão do certificado digital Sebrae.",
-        "platform": "Sebrae (Gratuito)",
+        "text": "Concluir módulos finais: gestão de reclamações, fidelização, uso de CRM e emitir certificado digital Sebrae.",
+        "platform": "Sebrae (Gratuito · R$ 0)",
         "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
         "hours": 4,
-        "course": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · 8h · Certificado)",
+        "course": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · R$ 0 · 8h · Certificado)",
         "completed": false,
         "id": "6_2"
       }
@@ -132,25 +132,25 @@
   {
     "id": 7,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita",
-    "title": "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)",
+    "faseLabel": "Módulo 2: Atendimento, Vendas & Negociação (100% Gratuito · R$ 0)",
+    "title": "2/4 · Sebrae — Comunicação em Vendas & Negociação (Gratuito · R$ 0 · 7h)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Concluir 'Comunicação no Processo de Vendas para Pequenos Negócios' (abordagem empática, ciclo comercial e perfil de PMEs/conta PJ).",
-        "platform": "Sebrae (Gratuito)",
+        "text": "Concluir 'Comunicação no Processo de Vendas para Pequenos Negócios' (abordagem empática, ciclo comercial e perfil de PMEs / conta PJ).",
+        "platform": "Sebrae (Gratuito · R$ 0)",
         "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
         "hours": 4,
-        "course": "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)",
+        "course": "2/4 · Sebrae — Comunicação em Vendas & Negociação (Gratuito · R$ 0 · 7h)",
         "completed": false,
         "id": "7_1"
       },
       {
         "text": "Concluir 'Negociação para Empreendedores' (acordos ganha-ganha, condução de objeções e fechamento) e emitir certificado.",
-        "platform": "Sebrae (Gratuito)",
+        "platform": "Sebrae (Gratuito · R$ 0)",
         "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
         "hours": 3,
-        "course": "2/4 · Sebrae — Negociação & Comunicação no Processo de Vendas (Gratuito · 7h)",
+        "course": "2/4 · Sebrae — Comunicação em Vendas & Negociação (Gratuito · R$ 0 · 7h)",
         "completed": false,
         "id": "7_2"
       }
@@ -159,25 +159,25 @@
   {
     "id": 8,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita",
-    "title": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)",
+    "faseLabel": "Módulo 2: Atendimento, Vendas & Negociação (100% Gratuito · R$ 0)",
+    "title": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · R$ 0 · 6h)",
     "nivel": "base",
     "tasks": [
       {
         "text": "Concluir curso de Atendimento ao Público / Postura Profissional na Escola Virtual Fundação Bradesco + avaliação final.",
-        "platform": "Fundação Bradesco (Gratuito)",
+        "platform": "Fundação Bradesco (Gratuito · R$ 0)",
         "link": "https://www.ev.org.br/cursos",
         "hours": 3,
-        "course": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)",
+        "course": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · R$ 0 · 6h)",
         "completed": false,
         "id": "8_1"
       },
       {
         "text": "Concluir curso de Comunicação Empresarial ou Estratégia de Negócios na Escola Virtual Fundação Bradesco + certificado.",
-        "platform": "Fundação Bradesco (Gratuito)",
+        "platform": "Fundação Bradesco (Gratuito · R$ 0)",
         "link": "https://www.ev.org.br/cursos",
         "hours": 3,
-        "course": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · 6h)",
+        "course": "3/4 · Fundação Bradesco — Atendimento ao Público & Comunicação (Gratuito · R$ 0 · 6h)",
         "completed": false,
         "id": "8_2"
       }
@@ -186,83 +186,101 @@
   {
     "id": 9,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Vendas & Atendimento — Base Gratuita",
-    "title": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)",
+    "faseLabel": "Módulo 2: Atendimento, Vendas & Negociação (100% Gratuito · R$ 0)",
+    "title": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · R$ 0 · 5h)",
     "nivel": "base",
     "tasks": [
       {
         "text": "Concluir curso gratuito FGV: 'Aspectos Conceituais Associados ao Processo de Negociação' ou 'Empreendedorismo para o Mercado Financeiro'.",
-        "platform": "FGV Online (Gratuito)",
+        "platform": "FGV Online (Gratuito · R$ 0)",
         "link": "https://educacao-executiva.fgv.br/cursos/gratuitos",
         "hours": 3,
-        "course": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)",
+        "course": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · R$ 0 · 5h)",
         "completed": false,
         "id": "9_1"
       },
       {
         "text": "Concluir 1 módulo curto de Negociação ou Comunicação Persuasiva no Santander Open Academy + certificado.",
-        "platform": "Santander Open Academy (Gratuito)",
+        "platform": "Santander Open Academy (Gratuito · R$ 0)",
         "link": "https://www.santanderopenacademy.com/pt_br/index.html",
         "hours": 2,
-        "course": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · 5h)",
+        "course": "4/4 · FGV Online & Santander Open Academy — Negociação (Gratuito · R$ 0 · 5h)",
         "completed": false,
         "id": "9_2"
       }
     ],
     "marketMilestone": {
-      "role": "Base Comercial Gratuita Concluída",
-      "description": "Certificados Sebrae, Fundação Bradesco, FGV e Santander emitidos sem atrasar as certificações ANBIMA."
+      "role": "Base Comercial Gratuita Concluída (R$ 0)",
+      "description": "4 certificados gratuitos de peso (Sebrae, Fundação Bradesco, FGV e Santander) adicionados ao CV sem gastar nada."
     }
   },
   {
     "id": 10,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
-    "title": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+    "faseLabel": "Módulo 3: Produtos Bancários, Mercado & Venda Consultiva (100% Gratuito · R$ 0)",
+    "title": "1/4 · ANBIMA Edu — Planejamento de Investimentos & Produtos (Gratuito · R$ 0 · 8h)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Consultar turma vigente e concluir bloco 1: comportamento do consumidor bancário, ciclo de vida e jornada multicanal do cliente.",
-        "platform": "FEBRABAN Educação (Pago)",
-        "link": "https://febrabaneducacao.com.br/cursos",
-        "hours": 6,
-        "course": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+        "text": "Concluir curso gratuito 'Planejamento de Investimentos' no ANBIMA Edu (avaliação de perfil e recomendação consultiva).",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 4,
+        "course": "1/4 · ANBIMA Edu — Planejamento de Investimentos & Produtos (Gratuito · R$ 0 · 8h)",
         "completed": false,
         "id": "10_1"
+      },
+      {
+        "text": "Concluir módulos gratuitos 'Mercado Financeiro de A a Z' e 'Fundos / Renda Fixa / Renda Variável' + emitir microcertificações.",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 4,
+        "course": "1/4 · ANBIMA Edu — Planejamento de Investimentos & Produtos (Gratuito · R$ 0 · 8h)",
+        "completed": false,
+        "id": "10_2"
       }
     ]
   },
   {
     "id": 11,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
-    "title": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+    "faseLabel": "Módulo 3: Produtos Bancários, Mercado & Venda Consultiva (100% Gratuito · R$ 0)",
+    "title": "2/4 · B3 Educação — Carreira & Produtos do Mercado Financeiro (Gratuito · R$ 0 · 8h)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Concluir bloco 2: técnicas de abordagem consultiva, rapport, conexão e apresentação de valor em produtos financeiros.",
-        "platform": "FEBRABAN Educação (Pago)",
-        "link": "https://febrabaneducacao.com.br/cursos",
-        "hours": 6,
-        "course": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+        "text": "Concluir 'Carreira no Mercado Financeiro' e 'Principais Características do Mercado Financeiro' no Hub B3 Educação (certificado B3).",
+        "platform": "B3 Educação (Gratuito · R$ 0)",
+        "link": "https://edu.b3.com.br/",
+        "hours": 4,
+        "course": "2/4 · B3 Educação — Carreira & Produtos do Mercado Financeiro (Gratuito · R$ 0 · 8h)",
         "completed": false,
         "id": "11_1"
+      },
+      {
+        "text": "Concluir módulos práticos de Renda Fixa (Tesouro/CDB/LCI/LCA), FIIs e Ações no B3 Educação / Bora Investir.",
+        "platform": "B3 Educação (Gratuito · R$ 0)",
+        "link": "https://edu.b3.com.br/",
+        "hours": 4,
+        "course": "2/4 · B3 Educação — Carreira & Produtos do Mercado Financeiro (Gratuito · R$ 0 · 8h)",
+        "completed": false,
+        "id": "11_2"
       }
     ]
   },
   {
     "id": 12,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
-    "title": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+    "faseLabel": "Módulo 3: Produtos Bancários, Mercado & Venda Consultiva (100% Gratuito · R$ 0)",
+    "title": "3/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Concluir bloco 3: gestão prática de objeções em agência, pós-venda, fidelização e emissão do certificado oficial FEBRABAN.",
-        "platform": "FEBRABAN Educação (Pago)",
-        "link": "https://febrabaneducacao.com.br/cursos",
+        "text": "Concluir curso 'Inbound Sales' (identificação de perfil, discovery consultivo antes de ofertar e condução de pipeline) + certificado gratuito.",
+        "platform": "HubSpot Academy (Gratuito · R$ 0)",
+        "link": "https://academy.hubspot.com/courses/inbound-sales",
         "hours": 6,
-        "course": "1/3 · FEBRABAN Educação — Estratégias de Atendimento e Vendas em Produtos Bancários (Pago · ~18h)",
+        "course": "3/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h)",
         "completed": false,
         "id": "12_1"
       }
@@ -271,74 +289,56 @@
   {
     "id": 13,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
-    "title": "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)",
+    "faseLabel": "Módulo 3: Produtos Bancários, Mercado & Venda Consultiva (100% Gratuito · R$ 0)",
+    "title": "4/4 · Banco Central — Cidadania Financeira & Crédito Consciente (Gratuito · R$ 0 · 4h)",
     "nivel": "base",
     "tasks": [
       {
-        "text": "Estudar prateleira PF e PJ (conta, crédito consignado, capital de giro, financiamentos, cartões, adquirência, seguros e consórcios).",
-        "platform": "FEBRABAN Educação (Pago)",
-        "link": "https://febrabaneducacao.com.br/cursos",
+        "text": "Concluir módulos gratuitos de finanças pessoais, economia comportamental e crédito consciente no portal do Banco Central.",
+        "platform": "Banco Central do Brasil (Gratuito · R$ 0)",
+        "link": "https://www.bcb.gov.br/cidadaniafinanceira",
         "hours": 4,
-        "course": "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)",
+        "course": "4/4 · Banco Central — Cidadania Financeira & Crédito Consciente (Gratuito · R$ 0 · 4h)",
         "completed": false,
         "id": "13_1"
-      },
+      }
+    ],
+    "marketMilestone": {
+      "role": "Trilha Gratuita de Mercado & Vendas Completa (R$ 0)",
+      "description": "Certificados oficiais de ANBIMA Edu, B3 Educação, Sebrae, Bradesco, FGV e HubSpot no currículo com custo zero."
+    }
+  },
+  {
+    "id": 14,
+    "fase": "fase4",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+    "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
+    "nivel": "pleno",
+    "tasks": [
       {
-        "text": "Estudar custos, tributação, oferta responsável (autorregulação FEBRABAN/BCB) e emitir certificado.",
-        "platform": "FEBRABAN Educação (Pago)",
-        "link": "https://febrabaneducacao.com.br/cursos",
-        "hours": 4,
-        "course": "2/3 · FEBRABAN Educação — Introdução aos Principais Produtos e Serviços Bancários EAD (Pago · ~8h)",
+        "text": "Estudar prospecção ética, construção de confiança, jornada de relacionamento e comunicação transparente no ANBIMA Edu (R$ 0).",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 6,
+        "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
         "completed": false,
-        "id": "13_2"
+        "id": "14_1"
       }
     ]
   },
   {
-    "id": 14,
-    "fase": "fase3",
-    "faseLabel": "Módulo 3: Vendas Bancárias — Chancela FEBRABAN & ABBC (Pagos)",
-    "title": "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)",
-    "nivel": "base",
-    "tasks": [
-      {
-        "text": "Concluir módulo 1: migração de venda transacional para consultiva/corporativa, LTV e proteção de margem em negociações bancárias.",
-        "platform": "ABBC Educação Executiva (Pago)",
-        "link": "https://abbc.org.br/educacao-executiva/",
-        "hours": 4,
-        "course": "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)",
-        "completed": false,
-        "id": "14_1"
-      },
-      {
-        "text": "Concluir módulo 2: cross-sell/up-sell estruturado, defesa de propostas para empresários/CFOs, gestão de carteira e certificado ABBC.",
-        "platform": "ABBC Educação Executiva (Pago)",
-        "link": "https://abbc.org.br/educacao-executiva/",
-        "hours": 4,
-        "course": "3/3 · ABBC — Negociação e Vendas Consultivas para o Mercado Financeiro (Pago · ~8h)",
-        "completed": false,
-        "id": "14_2"
-      }
-    ],
-    "marketMilestone": {
-      "role": "Chancela Bancária Comercial (FEBRABAN + ABBC)",
-      "description": "Formação comercial paga diretamente das federações bancárias — forte diferenciação para Itaú, Bradesco, Santander, Safra e Cooperativas."
-    }
-  },
-  {
     "id": 15,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
-    "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+    "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Estudar prospecção ética, construção de confiança, jornada de relacionamento e comunicação transparente no modelo ANBIMA 2026.",
-        "platform": "ANBIMA Edu (Gratuito / Oficial)",
-        "link": "https://anbimaedu.com.br/",
-        "hours": 6,
-        "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor",
+        "text": "Resolver bateria de questões contextualizadas do Módulo 1 (simulados gratuitos ou TopInvest R$ 39,90/mês).",
+        "platform": "TopInvest Simulados (R$ 39,90/mês · Opcional)",
+        "link": "https://www.topinvest.com.br/",
+        "hours": 4,
+        "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
         "completed": false,
         "id": "15_1"
       }
@@ -347,16 +347,16 @@
   {
     "id": 16,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
-    "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+    "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Resolver bateria de questões contextualizadas do Módulo 1 + revisão dos erros.",
-        "platform": "TopInvest · Preparatório C-Pro R",
-        "link": "https://www.topinvest.com.br/",
-        "hours": 4,
-        "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento com o Investidor",
+        "text": "Dominar levantamento patrimonial, fluxo de caixa, objetivos, horizonte, tolerância a risco e regras formais de suitability (API).",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 6,
+        "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
         "completed": false,
         "id": "16_1"
       }
@@ -365,14 +365,14 @@
   {
     "id": 17,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
     "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Dominar levantamento patrimonial, fluxo de caixa, objetivos, horizonte, tolerância a risco e regras formais de suitability (API).",
-        "platform": "ANBIMA Edu (Gratuito / Oficial)",
-        "link": "https://anbimaedu.com.br/",
+        "text": "Resolver bateria de questões de desenquadramento (API vencido, recusa de perfil, termo de ciência).",
+        "platform": "TopInvest Simulados (R$ 39,90/mês · Opcional)",
+        "link": "https://www.topinvest.com.br/",
         "hours": 6,
         "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
         "completed": false,
@@ -383,16 +383,16 @@
   {
     "id": 18,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
-    "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+    "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Resolver bateria de questões de análise de perfil e desenquadramento (API vencido, recusa de perfil, termo de ciência).",
-        "platform": "TopInvest · Preparatório C-Pro R",
-        "link": "https://www.topinvest.com.br/",
-        "hours": 6,
-        "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
+        "text": "Dominar indicação de renda fixa, renda variável, fundos (CVM 175), previdência (PGBL/VGBL), COE e tributação comparada.",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 8,
+        "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
         "completed": false,
         "id": "18_1"
       }
@@ -401,15 +401,15 @@
   {
     "id": 19,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
     "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Dominar indicação de renda fixa, renda variável, fundos (Resolução CVM 175), previdência (PGBL/VGBL), COE e tributação comparada.",
-        "platform": "ANBIMA Edu (Gratuito / Oficial)",
-        "link": "https://anbimaedu.com.br/",
-        "hours": 8,
+        "text": "Resolver bateria de cases de indicação de produtos para perfis conservador, moderado e arrojado.",
+        "platform": "TopInvest Simulados (R$ 39,90/mês · Opcional)",
+        "link": "https://www.topinvest.com.br/",
+        "hours": 6,
         "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
         "completed": false,
         "id": "19_1"
@@ -419,16 +419,16 @@
   {
     "id": 20,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
-    "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+    "title": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Resolver bateria de cases de indicação de produtos para perfis conservador, moderado e arrojado.",
-        "platform": "TopInvest · Preparatório C-Pro R",
-        "link": "https://www.topinvest.com.br/",
-        "hours": 6,
-        "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
+        "text": "Estudar Módulo 4 (análise de portfólio e monitoramento) + 2 simulados completos (45q em 2h30: 30 contextualizadas + 15 cases/árvores).",
+        "platform": "ANBIMA Certificações (Gratuito · R$ 0)",
+        "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/",
+        "hours": 8,
+        "course": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
         "completed": false,
         "id": "20_1"
       }
@@ -437,56 +437,56 @@
   {
     "id": 21,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
-    "title": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)",
+    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA · Taxa R$ 500)",
+    "title": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Estudar Módulo 4 (análise de portfólio, rebalanceamento e monitoramento contínuo) + 2 simulados completos (45q em 2h30: 30 contextualizadas + 15 cases/árvores).",
-        "platform": "ANBIMA Certificações",
-        "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/",
-        "hours": 8,
-        "course": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)",
+        "text": "Agendar e aprovar na prova oficial C-Pro R (taxa única R$ 500) e atualizar selo no LinkedIn e CV.",
+        "platform": "ANBIMA Edu · Exame (Taxa R$ 500)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 4,
+        "course": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
         "completed": false,
         "id": "21_1"
+      }
+    ],
+    "marketMilestone": {
+      "role": "Certificado C-Pro R ANBIMA (R$ 500)",
+      "description": "Habilitação comercial completa para Varejo Alta Renda (Uniclass/Select/Prime), PJ e Cooperativas."
+    }
+  },
+  {
+    "id": 22,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Venda Consultiva na Prática (SPIN + Roleplay + LIT Opcional <= R$ 129/mês)",
+    "title": "1/2 · SPIN Selling, Prateleira PF/PJ & Roleplay de Objeções (Gratuito · R$ 0)",
+    "nivel": "pleno",
+    "tasks": [
+      {
+        "text": "Montar ficha de 1 página da prateleira real de agência (crédito consignado, capital de giro, consórcio, seguro vida/prestamista, PGBL/VGBL, adquirência) e estudar o método de 4 fases.",
+        "platform": "Dossiê · Comercial & Produtos (R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
+        "hours": 6,
+        "course": "1/2 · SPIN Selling, Prateleira PF/PJ & Roleplay de Objeções (Gratuito · R$ 0)",
+        "completed": false,
+        "id": "22_1"
       }
     ]
   },
   {
-    "id": 22,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento)",
-    "title": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)",
-    "nivel": "pleno",
-    "tasks": [
-      {
-        "text": "Agendar e aprovar na prova oficial C-Pro R (taxa R$ 500) e atualizar selo no LinkedIn e CV.",
-        "platform": "ANBIMA Edu · Exame Oficial (Pago R$ 500)",
-        "link": "https://anbimaedu.com.br/",
-        "hours": 4,
-        "course": "4/4 · C-Pro R — Módulo 4, Simulados de Árvore de Decisão & Prova Oficial (Taxa R$ 500)",
-        "completed": false,
-        "id": "22_1"
-      }
-    ],
-    "marketMilestone": {
-      "role": "Certificado C-Pro R ANBIMA",
-      "description": "Habilitação comercial completa para Varejo Alta Renda (Uniclass/Select/Prime), Gerência PJ e Cooperativas."
-    }
-  },
-  {
     "id": 23,
     "fase": "fase5",
-    "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay",
-    "title": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)",
+    "faseLabel": "Módulo 5: Venda Consultiva na Prática (SPIN + Roleplay + LIT Opcional <= R$ 129/mês)",
+    "title": "1/2 · SPIN Selling, Prateleira PF/PJ & Roleplay de Objeções (Gratuito · R$ 0)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Estudar módulos de Cidadania Financeira, finanças comportamentais e crédito consciente no portal do Banco Central.",
-        "platform": "Banco Central do Brasil (Gratuito)",
-        "link": "https://www.bcb.gov.br/cidadaniafinanceira",
-        "hours": 4,
-        "course": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)",
+        "text": "Executar e gravar 4 simulações de roleplay (10 min cada): cliente com CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e marcação a mercado.",
+        "platform": "Dossiê · Cases Práticos (R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
+        "hours": 8,
+        "course": "1/2 · SPIN Selling, Prateleira PF/PJ & Roleplay de Objeções (Gratuito · R$ 0)",
         "completed": false,
         "id": "23_1"
       }
@@ -495,16 +495,16 @@
   {
     "id": 24,
     "fase": "fase5",
-    "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay",
-    "title": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)",
+    "faseLabel": "Módulo 5: Venda Consultiva na Prática (SPIN + Roleplay + LIT Opcional <= R$ 129/mês)",
+    "title": "2/2 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Vendas no Mercado Financeiro",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Mapear em ficha de 1 página a prateleira PF/PJ (crédito consignado, capital de giro, consórcio, seguro de vida/prestamista, previdência, adquirência e matriz pós-IR).",
-        "platform": "Dossiê · Módulo 04 Produtos",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#04-dominio-tecnico-produtos",
-        "hours": 6,
-        "course": "1/2 · Prateleira Bancária Real & Cidadania Financeira (BCB + Dossiê)",
+        "text": "Opcional (só assinar se couber no caixa): cursar módulos de Técnicas de Negociação e Vendas Consultivas no LIT Onlearning (Saint Paul — planos promo ~R$ 98–129/mês). Se preferir custo zero, pular direto para o P6.",
+        "platform": "Saint Paul LIT (Opcional · ~R$ 98–129/mês)",
+        "link": "https://www.lit.com.br/",
+        "hours": 8,
+        "course": "2/2 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Vendas no Mercado Financeiro",
         "completed": false,
         "id": "24_1"
       }
@@ -513,16 +513,16 @@
   {
     "id": 25,
     "fase": "fase5",
-    "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay",
-    "title": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções",
+    "faseLabel": "Módulo 5: Venda Consultiva na Prática (SPIN + Roleplay + LIT Opcional <= R$ 129/mês)",
+    "title": "2/2 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Vendas no Mercado Financeiro",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Estudar e roteirizar o método de reunião consultiva em 4 fases (Discovery SPIN -> Diagnóstico -> 3 Caixas -> Fechamento) e as 5 objeções clássicas de agência.",
-        "platform": "Dossiê · Módulo 07 Comercial",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
-        "hours": 6,
-        "course": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções",
+        "text": "Opcional (só assinar se couber no caixa): cursar módulos de Técnicas de Negociação e Vendas Consultivas no LIT Onlearning (Saint Paul — planos promo ~R$ 98–129/mês). Se preferir custo zero, pular direto para o P6.",
+        "platform": "Saint Paul LIT (Opcional · ~R$ 98–129/mês)",
+        "link": "https://www.lit.com.br/",
+        "hours": 2,
+        "course": "2/2 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Vendas no Mercado Financeiro",
         "completed": false,
         "id": "25_1"
       }
@@ -530,44 +530,53 @@
   },
   {
     "id": 26,
-    "fase": "fase5",
-    "faseLabel": "Módulo 5: Venda Consultiva, Prateleira PF/PJ & Roleplay",
-    "title": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções",
+    "fase": "fase6",
+    "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos · R$ 0)",
+    "title": "1/3 · Reposicionamento de CV Comercial & LinkedIn Sob NDA (Gratuito · R$ 0)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Executar e gravar 4 simulações de roleplay (10 min cada): cliente conservador com CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e marcação a mercado.",
-        "platform": "Dossiê · Módulo 09 Cases",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
-        "hours": 8,
-        "course": "2/2 · SPIN Selling, Reunião Consultiva em 4 Fases & Roleplay de Objeções",
+        "text": "Montar CV comercial bancário de 1 página (Eng. Produção UFPE + CPA/C-Pro R + Sebrae/Bradesco/ANBIMA/B3 + portfólio no CDSID, sob NDA).",
+        "platform": "Dossiê · Estratégia de Ingresso (R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
+        "hours": 4,
+        "course": "1/3 · Reposicionamento de CV Comercial & LinkedIn Sob NDA (Gratuito · R$ 0)",
         "completed": false,
         "id": "26_1"
+      },
+      {
+        "text": "Preparar 6 histórias no método STAR (meta sob pressão, stakeholder cético convencido com dados, erro corrigido, ética, aprendizado rápido, priorização).",
+        "platform": "Dossiê · Estratégia de Ingresso (R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
+        "hours": 4,
+        "course": "1/3 · Reposicionamento de CV Comercial & LinkedIn Sob NDA (Gratuito · R$ 0)",
+        "completed": false,
+        "id": "26_2"
       }
     ]
   },
   {
     "id": 27,
     "fase": "fase6",
-    "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos)",
-    "title": "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)",
+    "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos · R$ 0)",
+    "title": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Montar CV comercial bancário de 1 página (Eng. Produção UFPE + CPA/C-Pro R + FEBRABAN/ABBC + portfólio/decisão no CDSID, respeitando NDA).",
-        "platform": "Dossiê · Módulo 08 Ingresso",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
-        "hours": 4,
-        "course": "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)",
+        "text": "Aplicar para Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.",
+        "platform": "Sicredi Carreiras (Gratuito)",
+        "link": "https://www.sicredi.com.br/site/carreiras/",
+        "hours": 3,
+        "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
         "completed": false,
         "id": "27_1"
       },
       {
-        "text": "Preparar 6 histórias no método STAR (meta sob pressão, stakeholder cético convencido com dados, erro corrigido, ética, aprendizado rápido, priorização).",
-        "platform": "Dossiê · Módulo 08 Ingresso",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
-        "hours": 4,
-        "course": "1/3 · Reposicionamento de CV Comercial & LinkedIn (Sob NDA)",
+        "text": "Aplicar no portal do Sicoob e cadastrar perfil nas cooperativas atuantes em Pernambuco destacando perfil consultivo + CPA/C-Pro R.",
+        "platform": "Sicoob Carreiras (Gratuito)",
+        "link": "https://www.sicoob.com.br/web/sicoob/trabalhe-conosco",
+        "hours": 3,
+        "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
         "completed": false,
         "id": "27_2"
       }
@@ -576,74 +585,65 @@
   {
     "id": 28,
     "fase": "fase6",
-    "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos)",
-    "title": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
-    "nivel": "pleno",
-    "tasks": [
-      {
-        "text": "Aplicar para vagas de Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.",
-        "platform": "Sicredi Carreiras",
-        "link": "https://www.sicredi.com.br/site/carreiras/",
-        "hours": 3,
-        "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
-        "completed": false,
-        "id": "28_1"
-      },
-      {
-        "text": "Aplicar no portal do Sicoob e cadastrar perfil em cooperativas atuantes em Pernambuco (Sicoob/Unicred) destacando perfil consultivo + CPA/C-Pro R.",
-        "platform": "Sicoob Carreiras",
-        "link": "https://www.sicoob.com.br/web/sicoob/trabalhe-conosco",
-        "hours": 3,
-        "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
-        "completed": false,
-        "id": "28_2"
-      }
-    ]
-  },
-  {
-    "id": 29,
-    "fase": "fase6",
-    "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos)",
+    "faseLabel": "Módulo 6: Funil Comercial Recife (CV, Cooperativas & Bancos · R$ 0)",
     "title": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Aplicar no portal de carreiras do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass / Personnalité) e abordar gerentes de agência de Recife.",
-        "platform": "Itaú Carreiras",
+        "text": "Aplicar no portal do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass) e abordar gerentes de agência de Recife.",
+        "platform": "Itaú Carreiras (Gratuito)",
         "link": "https://carreiras.itau.com.br/",
         "hours": 2,
         "course": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
         "completed": false,
-        "id": "29_1"
+        "id": "28_1"
       },
       {
-        "text": "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo cadência de 5–10 abordagens/semana.",
-        "platform": "Bradesco Carreiras",
+        "text": "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo 5–10 abordagens/semana.",
+        "platform": "Bradesco Carreiras (Gratuito)",
         "link": "https://banco.bradesco/html/classic/sobre/trabalhe-conosco/index.shtm",
         "hours": 2,
         "course": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
         "completed": false,
-        "id": "29_2"
+        "id": "28_2"
       }
     ],
     "marketMilestone": {
       "role": "Ingresso Comercial em Banco / Cooperativa (Recife)",
-      "description": "Entrada assinada em regime CLT (Assistente de Negócios, Agente Comercial ou Gerente/Especialista Jr.) para iniciar track record de carteira."
+      "description": "Entrada CLT assinada (Assistente de Negócios, Agente Comercial ou Gerente/Especialista Jr.) gastando apenas as taxas ANBIMA."
     }
+  },
+  {
+    "id": 29,
+    "fase": "fase7",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos (ANBIMA Edu · R$ 0)",
+    "nivel": "senior",
+    "tasks": [
+      {
+        "text": "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (CVM 175) e derivativos.",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
+        "link": "https://anbimaedu.com.br/",
+        "hours": 8,
+        "course": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos (ANBIMA Edu · R$ 0)",
+        "completed": false,
+        "id": "29_1"
+      }
+    ]
   },
   {
     "id": 30,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos (ANBIMA Edu · R$ 0)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (FIDC, FIP, FII, CVM 175) e derivativos (hedge e alavancagem).",
-        "platform": "ANBIMA Edu (Oficial)",
+        "text": "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (CVM 175) e derivativos.",
+        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
         "link": "https://anbimaedu.com.br/",
         "hours": 8,
-        "course": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos",
+        "course": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos (ANBIMA Edu · R$ 0)",
         "completed": false,
         "id": "30_1"
       }
@@ -652,16 +652,16 @@
   {
     "id": 31,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "2/3 · C-Pro I — Carteiras, Risco & Tributação (Grátis / TopInvest R$ 39,90/mês)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Estudar renda fixa avançada (marcação a mercado, duration, crédito privado), fundos estruturados (FIDC, FIP, FII, CVM 175) e derivativos (hedge e alavancagem).",
-        "platform": "ANBIMA Edu (Oficial)",
-        "link": "https://anbimaedu.com.br/",
+        "text": "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Beta, VaR), tributação onshore/offshore e previdência avançada.",
+        "platform": "TopInvest Simulados (R$ 39,90/mês · Opcional)",
+        "link": "https://www.topinvest.com.br/",
         "hours": 8,
-        "course": "1/3 · C-Pro I — Produtos Complexos, Fundos & Derivativos",
+        "course": "2/3 · C-Pro I — Carteiras, Risco & Tributação (Grátis / TopInvest R$ 39,90/mês)",
         "completed": false,
         "id": "31_1"
       }
@@ -670,16 +670,16 @@
   {
     "id": 32,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "2/3 · C-Pro I — Carteiras, Risco & Tributação (Grátis / TopInvest R$ 39,90/mês)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Treynor, Beta, VaR), tributação onshore/offshore (Lei 14.754) e previdência avançada.",
-        "platform": "TopInvest · Preparatório C-Pro I",
+        "text": "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Beta, VaR), tributação onshore/offshore e previdência avançada.",
+        "platform": "TopInvest Simulados (R$ 39,90/mês · Opcional)",
         "link": "https://www.topinvest.com.br/",
         "hours": 8,
-        "course": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada",
+        "course": "2/3 · C-Pro I — Carteiras, Risco & Tributação (Grátis / TopInvest R$ 39,90/mês)",
         "completed": false,
         "id": "32_1"
       }
@@ -688,16 +688,16 @@
   {
     "id": 33,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Dominar alocação estratégica/tática, medidas de risco/retorno (Sharpe, Treynor, Beta, VaR), tributação onshore/offshore (Lei 14.754) e previdência avançada.",
-        "platform": "TopInvest · Preparatório C-Pro I",
-        "link": "https://www.topinvest.com.br/",
+        "text": "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar cálculo financeiro na HP-12C.",
+        "platform": "ANBIMA Certificações (Gratuito · R$ 0)",
+        "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/",
         "hours": 8,
-        "course": "2/3 · C-Pro I — Construção de Carteiras, Risco & Tributação Avançada",
+        "course": "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
         "completed": false,
         "id": "33_1"
       }
@@ -706,16 +706,16 @@
   {
     "id": 34,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar pontos de cálculo financeiro (HP-12C).",
-        "platform": "ANBIMA Certificações",
+        "text": "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar cálculo financeiro na HP-12C.",
+        "platform": "ANBIMA Certificações (Gratuito · R$ 0)",
         "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/",
         "hours": 8,
-        "course": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
+        "course": "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
         "completed": false,
         "id": "34_1"
       }
@@ -724,56 +724,56 @@
   {
     "id": 35,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
+    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA · Taxa R$ 500 ou Reembolso)",
+    "title": "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Executar 4 simulados completos (40 questões em 2h30) com foco técnico >= 85% e revisar pontos de cálculo financeiro (HP-12C).",
-        "platform": "ANBIMA Certificações",
-        "link": "https://www.anbima.com.br/pt_br/educar/certificacoes/",
-        "hours": 8,
-        "course": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
-        "completed": false,
-        "id": "35_1"
-      }
-    ]
-  },
-  {
-    "id": 36,
-    "fase": "fase7",
-    "faseLabel": "Módulo 7: Certificação C-Pro I (ANBIMA — Investimentos)",
-    "title": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Agendar e aprovar na prova oficial C-Pro I para habilitar atuação como Especialista de Investimentos.",
-        "platform": "ANBIMA Edu · Exame Oficial (Pago)",
+        "text": "Agendar e aprovar na prova oficial C-Pro I (taxa R$ 500 — solicitar reembolso se já estiver no banco).",
+        "platform": "ANBIMA Edu · Exame (Taxa R$ 500)",
         "link": "https://anbimaedu.com.br/",
         "hours": 6,
-        "course": "3/3 · C-Pro I — Simulados Cronometrados & Prova Oficial",
+        "course": "3/3 · C-Pro I — Simulados & Prova Oficial (Taxa R$ 500 — Buscar Reembolso Banco)",
         "completed": false,
-        "id": "36_1"
+        "id": "35_1"
       }
     ],
     "marketMilestone": {
       "role": "Certificado C-Pro I ANBIMA",
-      "description": "Qualificação técnica avançada concluída: elegível a Especialista de Investimentos e suporte a carteiras de maior ticket."
+      "description": "Qualificação técnica avançada concluída: habilita promoção a Especialista de Investimentos."
     }
+  },
+  {
+    "id": 36,
+    "fase": "fase8",
+    "faseLabel": "Módulo 8: Valuation & Finanças para Empresários PJ (100% Gratuito · R$ 0)",
+    "title": "1/2 · Aswath Damodaran (NYU Stern) — Corporate Finance (Gratuito · R$ 0 · 16h)",
+    "nivel": "senior",
+    "tasks": [
+      {
+        "text": "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e dividendos) para conversar de igual para igual com empresários PJ.",
+        "platform": "NYU Stern · Damodaran (Gratuito · R$ 0)",
+        "link": "https://pages.stern.nyu.edu/~adamodar/",
+        "hours": 8,
+        "course": "1/2 · Aswath Damodaran (NYU Stern) — Corporate Finance (Gratuito · R$ 0 · 16h)",
+        "completed": false,
+        "id": "36_1"
+      }
+    ]
   },
   {
     "id": 37,
     "fase": "fase8",
-    "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)",
-    "title": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)",
+    "faseLabel": "Módulo 8: Valuation & Finanças para Empresários PJ (100% Gratuito · R$ 0)",
+    "title": "1/2 · Aswath Damodaran (NYU Stern) — Corporate Finance (Gratuito · R$ 0 · 16h)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Solicitar subsídio corporativo (após ingresso no banco) e concluir módulo de planejamento de negociação complexa e Método Harvard.",
-        "platform": "Insper Educação Executiva (Pago)",
-        "link": "https://www.insper.edu.br/pt/cursos/educacao-executiva",
+        "text": "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e dividendos) para conversar de igual para igual com empresários PJ.",
+        "platform": "NYU Stern · Damodaran (Gratuito · R$ 0)",
+        "link": "https://pages.stern.nyu.edu/~adamodar/",
         "hours": 8,
-        "course": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)",
+        "course": "1/2 · Aswath Damodaran (NYU Stern) — Corporate Finance (Gratuito · R$ 0 · 16h)",
         "completed": false,
         "id": "37_1"
       }
@@ -782,16 +782,16 @@
   {
     "id": 38,
     "fase": "fase8",
-    "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)",
-    "title": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)",
+    "faseLabel": "Módulo 8: Valuation & Finanças para Empresários PJ (100% Gratuito · R$ 0)",
+    "title": "2/2 · Aswath Damodaran (NYU Stern) — Valuation (Gratuito · R$ 0 · 14h)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Concluir módulo prático de vendas B2B de alto desempenho, gestão de conflitos e storytelling de valor para empresários/PJ.",
-        "platform": "Insper Educação Executiva (Pago)",
-        "link": "https://www.insper.edu.br/pt/cursos/educacao-executiva",
+        "text": "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e captação PJ/Alta Renda.",
+        "platform": "NYU Stern · Damodaran (Gratuito · R$ 0)",
+        "link": "https://pages.stern.nyu.edu/~adamodar/",
         "hours": 8,
-        "course": "1/2 · Insper — Negociação Estratégica (Modelo Harvard) / Vendas B2B (Pago · Subsídio)",
+        "course": "2/2 · Aswath Damodaran (NYU Stern) — Valuation (Gratuito · R$ 0 · 14h)",
         "completed": false,
         "id": "38_1"
       }
@@ -800,16 +800,16 @@
   {
     "id": 39,
     "fase": "fase8",
-    "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)",
-    "title": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)",
+    "faseLabel": "Módulo 8: Valuation & Finanças para Empresários PJ (100% Gratuito · R$ 0)",
+    "title": "2/2 · Aswath Damodaran (NYU Stern) — Valuation (Gratuito · R$ 0 · 14h)",
     "nivel": "senior",
     "tasks": [
       {
-        "text": "Concluir trilha de Técnicas de Negociação e Vendas Consultivas aplicadas ao ecossistema de bancos, assets e corretoras.",
-        "platform": "Saint Paul Escola de Negócios (Pago)",
-        "link": "https://www.saintpaul.com.br/",
-        "hours": 8,
-        "course": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)",
+        "text": "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e captação PJ/Alta Renda.",
+        "platform": "NYU Stern · Damodaran (Gratuito · R$ 0)",
+        "link": "https://pages.stern.nyu.edu/~adamodar/",
+        "hours": 6,
+        "course": "2/2 · Aswath Damodaran (NYU Stern) — Valuation (Gratuito · R$ 0 · 14h)",
         "completed": false,
         "id": "39_1"
       }
@@ -817,17 +817,17 @@
   },
   {
     "id": 40,
-    "fase": "fase8",
-    "faseLabel": "Módulo 8: Negociação Executiva & Vendas B2B Tier 1 (Pagos)",
-    "title": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)",
-    "nivel": "senior",
+    "fase": "fase9",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Aplicar pílulas práticas da plataforma LIT Onlearning em simulações de reuniões com clientes Alta Renda e PJ.",
-        "platform": "LIT · Saint Paul (Pago)",
-        "link": "https://www.lit.com.br/",
-        "hours": 6,
-        "course": "2/2 · Saint Paul / LIT — Negociação & Relacionamento no Mercado Financeiro (Pago)",
+        "text": "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
+        "link": "https://www.planejar.org.br/",
+        "hours": 8,
+        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "40_1"
       }
@@ -836,16 +836,16 @@
   {
     "id": 41,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).",
-        "platform": "Planejar · CFP® (Buscar Bolsa Banco)",
+        "text": "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "41_1"
       }
@@ -854,16 +854,16 @@
   {
     "id": 42,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).",
-        "platform": "Planejar · CFP® (Buscar Bolsa Banco)",
+        "text": "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "42_1"
       }
@@ -872,16 +872,16 @@
   {
     "id": 43,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 1, 2 e 8 (Processo de Planejamento Financeiro, Gestão Financeira/Fluxo de Caixa e Ética/Regulação Planejar).",
-        "platform": "Planejar · CFP® (Buscar Bolsa Banco)",
+        "text": "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "43_1"
       }
@@ -890,16 +890,16 @@
   {
     "id": 44,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).",
-        "platform": "Planejar · CFP®",
+        "text": "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "44_1"
       }
@@ -908,16 +908,16 @@
   {
     "id": 45,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).",
-        "platform": "Planejar · CFP®",
+        "text": "Apenas após entrar no banco e aprovar subsídio corporativo: estudar Módulos 1, 2, 3, 4 e 8 (aproveitando base da C-Pro I).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão, Investimentos, Aposentadoria e Ética (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "45_1"
       }
@@ -926,16 +926,16 @@
   {
     "id": 46,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).",
-        "platform": "Planejar · CFP®",
+        "text": "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "46_1"
       }
@@ -944,16 +944,16 @@
   {
     "id": 47,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 3 e 4 (Gestão de Investimentos e Planejamento da Aposentadoria — aproveitando base de C-Pro I).",
-        "platform": "Planejar · CFP®",
+        "text": "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "1/3 · CFP® Bloco 1 — Planejamento, Gestão Financeira, Investimentos, Aposentadoria e Ética",
+        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "47_1"
       }
@@ -962,16 +962,16 @@
   {
     "id": 48,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).",
-        "platform": "Planejar · CFP®",
+        "text": "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "48_1"
       }
@@ -980,16 +980,16 @@
   {
     "id": 49,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).",
-        "platform": "Planejar · CFP®",
+        "text": "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "49_1"
       }
@@ -998,16 +998,16 @@
   {
     "id": 50,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulo 5 (Gestão de Riscos e Seguros: vida, patrimonial, sucessório e proteção de sócios).",
-        "platform": "Planejar · CFP®",
+        "text": "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
-        "hours": 4,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "hours": 8,
+        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "50_1"
       }
@@ -1016,16 +1016,16 @@
   {
     "id": 51,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).",
-        "platform": "Planejar · CFP®",
+        "text": "Estudar Módulos 5, 6 e 7 (Gestão de Riscos/Seguros, Planejamento Fiscal PF/PJ e Sucessório: ITCMD, holdings, previdência).",
+        "platform": "Planejar · CFP® (Somente c/ Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Fiscal e Sucessório (Só c/ Bolsa Banco)",
         "completed": false,
         "id": "51_1"
       }
@@ -1034,16 +1034,16 @@
   {
     "id": 52,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).",
-        "platform": "Planejar · CFP®",
+        "text": "Rodar simulados (140q / 7h), realizar prova oficial (R$ 1.774 completa ou a partir de R$ 689 modular — custeada pelo banco) e entregar Plano Integrado.",
+        "platform": "Planejar · Exame CFP® (Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "course": "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
         "completed": false,
         "id": "52_1"
       }
@@ -1052,16 +1052,16 @@
   {
     "id": 53,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).",
-        "platform": "Planejar · CFP®",
+        "text": "Rodar simulados (140q / 7h), realizar prova oficial (R$ 1.774 completa ou a partir de R$ 689 modular — custeada pelo banco) e entregar Plano Integrado.",
+        "platform": "Planejar · Exame CFP® (Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "course": "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
         "completed": false,
         "id": "53_1"
       }
@@ -1070,315 +1070,23 @@
   {
     "id": 54,
     "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
-    "nivel": "senior",
+    "faseLabel": "Módulo 9: Certificação CFP® (Planejar · Somente c/ Reembolso do Banco)",
+    "title": "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
+    "nivel": "staff",
     "tasks": [
       {
-        "text": "Estudar Módulos 6 e 7 (Planejamento Fiscal PF/PJ e Planejamento Sucessório: ITCMD, holdings, doação, testamento e previdência).",
-        "platform": "Planejar · CFP®",
+        "text": "Rodar simulados (140q / 7h), realizar prova oficial (R$ 1.774 completa ou a partir de R$ 689 modular — custeada pelo banco) e entregar Plano Integrado.",
+        "platform": "Planejar · Exame CFP® (Reembolso Banco)",
         "link": "https://www.planejar.org.br/",
         "hours": 8,
-        "course": "2/3 · CFP® Bloco 2 — Riscos/Seguros, Planejamento Fiscal e Sucessório",
+        "course": "3/3 · CFP® — Simulados, Plano Integrado & Prova Oficial (Reembolso Banco)",
         "completed": false,
         "id": "54_1"
       }
-    ]
-  },
-  {
-    "id": 55,
-    "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.",
-        "platform": "Planejar · CFP®",
-        "link": "https://www.planejar.org.br/",
-        "hours": 8,
-        "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-        "completed": false,
-        "id": "55_1"
-      }
-    ]
-  },
-  {
-    "id": 56,
-    "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.",
-        "platform": "Planejar · CFP®",
-        "link": "https://www.planejar.org.br/",
-        "hours": 8,
-        "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-        "completed": false,
-        "id": "56_1"
-      }
-    ]
-  },
-  {
-    "id": 57,
-    "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Rodar simulados completos de 140 questões (7h) com foco em casos integrados multidisciplinares e gestão de tempo.",
-        "platform": "Planejar · CFP®",
-        "link": "https://www.planejar.org.br/",
-        "hours": 8,
-        "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-        "completed": false,
-        "id": "57_1"
-      }
-    ]
-  },
-  {
-    "id": 58,
-    "fase": "fase9",
-    "faseLabel": "Módulo 9: Certificação CFP® (Planejar — 8 Módulos)",
-    "title": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Realizar prova oficial CFP®, entregar o Plano Financeiro Integrado e protocolar comprovação de experiência PF.",
-        "platform": "Planejar · Exame Oficial CFP® (Pago)",
-        "link": "https://www.planejar.org.br/",
-        "hours": 8,
-        "course": "3/3 · CFP® — Simulados (140q / 7h), Plano Integrado & Prova Oficial",
-        "completed": false,
-        "id": "58_1"
-      }
     ],
     "marketMilestone": {
-      "role": "Planejador Financeiro CFP® (Planejar)",
-      "description": "Padrão ouro do planejamento patrimonial no Brasil: habilita Especialista Sênior e acesso ao Private Banking."
-    }
-  },
-  {
-    "id": 59,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e política de dividendos) para atender empresários e sócios PJ.",
-        "platform": "NYU Stern · Damodaran (Gratuito)",
-        "link": "https://pages.stern.nyu.edu/~adamodar/",
-        "hours": 8,
-        "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-        "completed": false,
-        "id": "59_1"
-      }
-    ]
-  },
-  {
-    "id": 60,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Estudar Corporate Finance (custo de capital, WACC, estrutura de dívida e política de dividendos) para atender empresários e sócios PJ.",
-        "platform": "NYU Stern · Damodaran (Gratuito)",
-        "link": "https://pages.stern.nyu.edu/~adamodar/",
-        "hours": 8,
-        "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-        "completed": false,
-        "id": "60_1"
-      }
-    ]
-  },
-  {
-    "id": 61,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e M&A junto ao Corporate/Private.",
-        "platform": "NYU Stern · Damodaran (Gratuito)",
-        "link": "https://pages.stern.nyu.edu/~adamodar/",
-        "hours": 8,
-        "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-        "completed": false,
-        "id": "61_1"
-      }
-    ]
-  },
-  {
-    "id": 62,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Estudar Valuation (DCF, múltiplos e avaliação de empresas fechadas) para atuar em eventos de liquidez e M&A junto ao Corporate/Private.",
-        "platform": "NYU Stern · Damodaran (Gratuito)",
-        "link": "https://pages.stern.nyu.edu/~adamodar/",
-        "hours": 6,
-        "course": "1/2 · Aswath Damodaran (NYU Stern Aberto) — Valuation & Corporate Finance (Gratuito · 30h)",
-        "completed": false,
-        "id": "62_1"
-      }
-    ]
-  },
-  {
-    "id": 63,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "63_1"
-      }
-    ]
-  },
-  {
-    "id": 64,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "64_1"
-      }
-    ]
-  },
-  {
-    "id": 65,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Quantitative Methods, Economics, Financial Statement Analysis e Corporate Issuers (base quant + balanços).",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "65_1"
-      }
-    ]
-  },
-  {
-    "id": 66,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "66_1"
-      }
-    ]
-  },
-  {
-    "id": 67,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "67_1"
-      }
-    ]
-  },
-  {
-    "id": 68,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "68_1"
-      }
-    ]
-  },
-  {
-    "id": 69,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 8,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "69_1"
-      }
-    ]
-  },
-  {
-    "id": 70,
-    "fase": "fase10",
-    "faseLabel": "Módulo 10: Valuation para Empresários & CFA® Level I",
-    "title": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Cobrir Equity, Fixed Income, Derivatives, Alternative Investments, Portfolio Management e Ethics + mock exams oficiais.",
-        "platform": "CFA Institute (Pago · Buscar Subsídio)",
-        "link": "https://www.cfainstitute.org/programs/cfa-program",
-        "hours": 4,
-        "course": "2/2 · CFA® Program Level I — Preparação Estruturada (Subsídio Corporativo)",
-        "completed": false,
-        "id": "70_1"
-      }
-    ],
-    "marketMilestone": {
-      "role": "Prontidão Private Banking / Corporate / Elite Global",
-      "description": "Combinação rara no mercado: histórico comercial bancário + CFP® + Valuation + trilha CFA® em curso."
+      "role": "Planejador Financeiro CFP® (Com Bolsa do Banco)",
+      "description": "Padrão ouro do Brasil para Especialista Sênior e Private Banking sem comprometer seu caixa pessoal."
     }
   }
 ]
