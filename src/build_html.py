@@ -82,10 +82,10 @@ __STYLE__
 <div class="notice" id="notice" role="alert" hidden><p id="noticeText"></p><button type="button" class="btn" id="noticeClose">Entendi</button></div>
 
 <section class="plan-context" aria-label="Objetivo e prioridades"><details>
-  <summary><strong>Foco total em Vendas Consultivas, Gestão Comercial e Ingresso em Recife</strong> · prioridades e orçamento</summary>
-  <p><strong>Núcleo do plano (~66% das horas):</strong> atendimento consultivo, administração de vendas, experiência do cliente, CRM (HubSpot + Salesforce Trailhead), gestão comercial/metas, gestão de equipes e liderança, negociação, gestão financeira PJ e roleplay de agência — <strong>100% gratuito com certificados</strong> (Sebrae, FGV, Fundação Bradesco, ENAP, HubSpot, Salesforce, ANBIMA Edu, B3, Santander Open Academy e BCB).</p>
-  <p><strong>Certificações comerciais obrigatórias (~34%):</strong> apenas <strong>CPA (R$ 225)</strong> e <strong>C-Pro R (R$ 500)</strong> = <strong>R$ 725 total</strong>. Pagos opcionais respeitam teto de <strong>até R$ 200/mês</strong> (TopInvest Simulados R$ 39,90/mês e Saint Paul LIT ~R$ 98–129/mês).</p>
-  <p class="hint">Certificações mais avançadas (C-Pro I, CFP®) ficam fora deste tracker comercial — só entram após a contratação, no dossiê de longo prazo e com reembolso do banco.</p>
+  <summary><strong>Foco total em Vendas, Gestão, Simulações de Bancos Globais e Ingresso em Recife</strong> · prioridades e orçamento</summary>
+  <p><strong>100% Gratuitos com Certificado (R$ 0):</strong> <strong>The Forage</strong> (simulações oficiais de <strong>Bank of America, PNC Bank PJ, Citi e J.P. Morgan</strong>), <strong>HubSpot Academy</strong> (Inbound Sales, Frictionless Sales, Sales Management), <strong>Salesforce Trailhead</strong> (CRM real dos bancos), <strong>Sebrae</strong>, <strong>FGV Online</strong>, <strong>Fundação Bradesco</strong>, <strong>ENAP</strong>, <strong>ANBIMA Edu</strong>, <strong>B3 Educação</strong> e <strong>Banco Central</strong>.</p>
+  <p><strong>Internacionais Coursera (Financial Aid R$ 0 ou Coursera Plus ~R$ 179/mês):</strong> <strong>University of Michigan</strong> (Successful Negotiation), <strong>Yale</strong> (Negotiation &amp; Financial Markets), <strong>Wharton</strong> (Corporate Finance &amp; Financial Modeling) e <strong>Salesforce</strong> (Sales Operations / SDR).</p>
+  <p class="hint">Único gasto obrigatório para entrar no banco: taxas oficiais ANBIMA <strong>CPA (R$ 225)</strong> + <strong>C-Pro R (R$ 500)</strong> = <strong>R$ 725 total</strong> (TopInvest Simulados opcional por R$ 39,90/mês). Todos os cursos respeitam o teto de R$ 0 a R$ 200/mês.</p>
 </details></section>
 
 <div class="shell" id="shell">

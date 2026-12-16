@@ -1,18 +1,16 @@
 # plano-bancario-comercial
 
-Tracker interativo focado em **Vendas Consultivas, Gestão Comercial/de Pessoas e Ingresso Bancário em Recife** no formato **Campus v6** (mesma engine de `plano-engenharia-ia`).
+Tracker interativo focado em **Vendas Consultivas, Gestão Comercial, Simulações Oficiais de Bancos e Ingresso em Recife** (BR + Inglês) no formato **Campus v6**.
 
 Site público (GitHub Pages): <https://pedrogouveia001.github.io/plano-bancario-comercial/>
 
-## Foco e Orçamento
+## O que entrega (Orçamento R$ 0 até <= R$ 200/mês)
 
-- **~66% Vendas & Gestão (100% gratuito com certificado — R$ 0):**
-  - Atendimento, Vendas & Negociação: **Sebrae**, **FGV Online**, **Fundação Bradesco**, **Santander Open Academy**.
-  - Venda Consultiva B2B & CRM: **HubSpot Academy** (*Inbound Sales*, *Frictionless Sales*, *Sales Management*) e **Salesforce Trailhead** (CRM real dos grandes bancos).
-  - Gestão Comercial, Metas & Liderança: **Sebrae** (*Gestão de Equipe de Vendas* + *Gestão de Pessoas*), **ENAP (EV.G)** (*Liderança* + *Comunicação Assertiva*) e **Fundação Bradesco** (*Estratégia de Negócios*).
-  - Gestão Financeira PJ & Produtos: **FGV Corporate Finance**, **Sebrae**, **Banco Central**, **ANBIMA Edu** e **B3 Educação**.
-- **~34% Certificações Comerciais Obrigatórias:** apenas **CPA (R$ 225)** e **C-Pro R (R$ 500)** = **R$ 725 total**.
-- **Pagos opcionais <= R$ 200/mês:** TopInvest Simulados (**R$ 39,90/mês**) e Saint Paul LIT (**~R$ 98–129/mês**, opcional).
+- **Simulações Oficiais de Grandes Bancos (100% Gratuito · The Forage):** **Bank of America** (*The Private Bank*), **PNC Bank** (*Relationship Manager PJ*), **Citi** (*Personal/Institutional Banking*) e **J.P. Morgan** (*Excel/Banking*).
+- **Internacionais de Elite (Coursera — Financial Aid R$ 0 ou Coursera Plus ~R$ 179/mês):** **University of Michigan** (*Successful Negotiation*), **Yale** (*Negotiation* & *Financial Markets*), **Wharton** (*Corporate Finance* & *Financial Modeling*) e **Salesforce** (*Sales Operations* / *SDR*).
+- **Vendas, Gestão & CRM Gratuitos (R$ 0):** **HubSpot Academy** (*Inbound Sales*, *Frictionless Sales*, *Sales Management*), **Salesforce Trailhead**, **Sebrae**, **FGV Online**, **Fundação Bradesco**, **ENAP**, **ANBIMA Edu**, **B3 Educação**, **Santander Open Academy** e **Banco Central**.
+- **Certificações Comerciais Obrigatórias:** **CPA (R$ 225)** + **C-Pro R (R$ 500)** = **R$ 725 total** (simulados opcionais TopInvest R$ 39,90/mês).
+- **Portfólio Prático em Excel (R$ 0):** *Simulador Líquido Pós-IR* + *Dashboard de Carteira ABC & Funil Comercial*.
 
 ## Como gerar e testar
 

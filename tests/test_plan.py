@@ -43,6 +43,9 @@ class TestPlanoBancarioComercial(unittest.TestCase):
     def test_html_contains_no_unresolved_placeholders(self) -> None:
         for placeholder in ("__WEEKS__", "__INTROS__", "__LEVELS__", "__STYLE__", "__SCRIPT__", "__KEY__"):
             self.assertNotIn(placeholder, INDEX_HTML)
+        self.assertIn("Bank of America", INDEX_HTML)
+        self.assertIn("University of Michigan", INDEX_HTML)
+        self.assertIn("Wharton", INDEX_HTML)
         self.assertIn("Salesforce Trailhead", INDEX_HTML)
         self.assertIn("Sales Management Training", INDEX_HTML)
         self.assertIn("Gestão de Equipe de Vendas", INDEX_HTML)

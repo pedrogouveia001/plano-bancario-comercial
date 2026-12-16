@@ -105,7 +105,7 @@
   {
     "id": 6,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Atendimento Consultivo, Experiência do Cliente & Vendas (Gratuito · R$ 0)",
+    "faseLabel": "Módulo 2: Atendimento, Experiência do Cliente & Vendas BR (Gratuito · R$ 0)",
     "title": "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · R$ 0 · 8h · Certificado)",
     "nivel": "base",
     "tasks": [
@@ -132,7 +132,7 @@
   {
     "id": 7,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Atendimento Consultivo, Experiência do Cliente & Vendas (Gratuito · R$ 0)",
+    "faseLabel": "Módulo 2: Atendimento, Experiência do Cliente & Vendas BR (Gratuito · R$ 0)",
     "title": "2/4 · Sebrae — Comunicação em Vendas & Negociação (Gratuito · R$ 0 · 7h)",
     "nivel": "base",
     "tasks": [
@@ -159,7 +159,7 @@
   {
     "id": 8,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Atendimento Consultivo, Experiência do Cliente & Vendas (Gratuito · R$ 0)",
+    "faseLabel": "Módulo 2: Atendimento, Experiência do Cliente & Vendas BR (Gratuito · R$ 0)",
     "title": "3/4 · FGV Online — Administração de Vendas & Experiência do Cliente (Gratuito · R$ 0 · 7h)",
     "nivel": "base",
     "tasks": [
@@ -186,7 +186,7 @@
   {
     "id": 9,
     "fase": "fase2",
-    "faseLabel": "Módulo 2: Atendimento Consultivo, Experiência do Cliente & Vendas (Gratuito · R$ 0)",
+    "faseLabel": "Módulo 2: Atendimento, Experiência do Cliente & Vendas BR (Gratuito · R$ 0)",
     "title": "4/4 · Fundação Bradesco — Atendimento ao Público & Comunicação Empresarial (Gratuito · R$ 0 · 6h)",
     "nivel": "base",
     "tasks": [
@@ -210,23 +210,23 @@
       }
     ],
     "marketMilestone": {
-      "role": "Base Comercial & Atendimento Concluída (R$ 0)",
+      "role": "Base Comercial BR Concluída (R$ 0)",
       "description": "Certificados de Sebrae, FGV e Fundação Bradesco em vendas, atendimento e experiência do cliente sem gastar nada."
     }
   },
   {
     "id": 10,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Venda Consultiva B2B, CRM & Prateleira de Mercado (Gratuito · R$ 0)",
-    "title": "1/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h)",
+    "faseLabel": "Módulo 3: Venda Consultiva, CRM & Operação Comercial (HubSpot + Salesforce)",
+    "title": "1/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h · EN)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Concluir certificação gratuita 'Inbound Sales' (qualificação, discovery consultivo antes de ofertar, condução de reunião e fechamento).",
+        "text": "Concluir certificação internacional 'Inbound Sales' (qualificação, discovery consultivo antes de ofertar, condução de reunião e fechamento).",
         "platform": "HubSpot Academy (Gratuito · R$ 0)",
         "link": "https://academy.hubspot.com/courses/inbound-sales",
         "hours": 6,
-        "course": "1/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h)",
+        "course": "1/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h · EN)",
         "completed": false,
         "id": "10_1"
       }
@@ -235,8 +235,8 @@
   {
     "id": 11,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Venda Consultiva B2B, CRM & Prateleira de Mercado (Gratuito · R$ 0)",
-    "title": "2/4 · HubSpot Academy — Frictionless Sales / Funil & Metas (Gratuito · R$ 0 · 4h)",
+    "faseLabel": "Módulo 3: Venda Consultiva, CRM & Operação Comercial (HubSpot + Salesforce)",
+    "title": "2/4 · HubSpot Academy — Frictionless Sales / Funil & Metas (Gratuito · R$ 0 · 4h · EN)",
     "nivel": "pleno",
     "tasks": [
       {
@@ -244,7 +244,7 @@
         "platform": "HubSpot Academy (Gratuito · R$ 0)",
         "link": "https://academy.hubspot.com/courses/frictionless-sales",
         "hours": 4,
-        "course": "2/4 · HubSpot Academy — Frictionless Sales / Funil & Metas (Gratuito · R$ 0 · 4h)",
+        "course": "2/4 · HubSpot Academy — Frictionless Sales / Funil & Metas (Gratuito · R$ 0 · 4h · EN)",
         "completed": false,
         "id": "11_1"
       }
@@ -253,16 +253,16 @@
   {
     "id": 12,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Venda Consultiva B2B, CRM & Prateleira de Mercado (Gratuito · R$ 0)",
-    "title": "3/4 · Salesforce Trailhead — CRM & Gestão de Carteira de Clientes (Gratuito · R$ 0 · 6h)",
+    "faseLabel": "Módulo 3: Venda Consultiva, CRM & Operação Comercial (HubSpot + Salesforce)",
+    "title": "3/4 · Salesforce Trailhead — CRM & Gestão de Carteira de Clientes (Gratuito · R$ 0 · 6h · EN)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Completar trilha gratuita de CRM, Gestão de Contas, Oportunidades e Pipeline no Salesforce Trailhead (CRM usado nos grandes bancos) + badges.",
+        "text": "Completar trilha gratuita de CRM, Gestão de Contas, Oportunidades e Pipeline no Salesforce Trailhead (CRM real dos grandes bancos) + badges.",
         "platform": "Salesforce Trailhead (Gratuito · R$ 0)",
         "link": "https://trailhead.salesforce.com/",
         "hours": 6,
-        "course": "3/4 · Salesforce Trailhead — CRM & Gestão de Carteira de Clientes (Gratuito · R$ 0 · 6h)",
+        "course": "3/4 · Salesforce Trailhead — CRM & Gestão de Carteira de Clientes (Gratuito · R$ 0 · 6h · EN)",
         "completed": false,
         "id": "12_1"
       }
@@ -271,16 +271,16 @@
   {
     "id": 13,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Venda Consultiva B2B, CRM & Prateleira de Mercado (Gratuito · R$ 0)",
-    "title": "4/4 · ANBIMA Edu & B3 Educação — Produtos & Planejamento (Gratuito · R$ 0 · 10h)",
+    "faseLabel": "Módulo 3: Venda Consultiva, CRM & Operação Comercial (HubSpot + Salesforce)",
+    "title": "4/4 · Coursera · Salesforce — Sales Operations / SDR Certificate (Financial Aid R$ 0 ou Plus <= R$ 179/mês · EN)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Concluir 'Planejamento de Investimentos' e 'Mercado Financeiro de A a Z' no ANBIMA Edu + emitir microcertificações gratuitas.",
-        "platform": "ANBIMA Edu (Gratuito · R$ 0)",
-        "link": "https://anbimaedu.com.br/",
-        "hours": 5,
-        "course": "4/4 · ANBIMA Edu & B3 Educação — Produtos & Planejamento (Gratuito · R$ 0 · 10h)",
+        "text": "Cursar módulos centrais de 'Salesforce Sales Operations' (métricas de funil, CRM, previsão de vendas e gestão comercial) — usar Audit/Financial Aid (R$ 0) ou Coursera Plus.",
+        "platform": "Coursera · Salesforce (Aid R$ 0 / Plus ~R$ 179/mês)",
+        "link": "https://www.coursera.org/professional-certificates/salesforce-sales-operations",
+        "hours": 6,
+        "course": "4/4 · Coursera · Salesforce — Sales Operations / SDR Certificate (Financial Aid R$ 0 ou Plus <= R$ 179/mês · EN)",
         "completed": false,
         "id": "13_1"
       }
@@ -289,29 +289,105 @@
   {
     "id": 14,
     "fase": "fase3",
-    "faseLabel": "Módulo 3: Venda Consultiva B2B, CRM & Prateleira de Mercado (Gratuito · R$ 0)",
-    "title": "4/4 · ANBIMA Edu & B3 Educação — Produtos & Planejamento (Gratuito · R$ 0 · 10h)",
+    "faseLabel": "Módulo 3: Venda Consultiva, CRM & Operação Comercial (HubSpot + Salesforce)",
+    "title": "4/4 · Coursera · Salesforce — Sales Operations / SDR Certificate (Financial Aid R$ 0 ou Plus <= R$ 179/mês · EN)",
     "nivel": "pleno",
     "tasks": [
       {
-        "text": "Concluir 'Carreira no Mercado Financeiro' e módulos de Renda Fixa / Fundos no Hub B3 Educação + certificado B3.",
-        "platform": "B3 Educação (Gratuito · R$ 0)",
-        "link": "https://edu.b3.com.br/",
-        "hours": 5,
-        "course": "4/4 · ANBIMA Edu & B3 Educação — Produtos & Planejamento (Gratuito · R$ 0 · 10h)",
+        "text": "Complementar com módulos de prospecção ativa e qualificação do 'Salesforce Sales Development Representative (SDR)' + emitir certificado.",
+        "platform": "Coursera · Salesforce (Aid R$ 0 / Plus ~R$ 179/mês)",
+        "link": "https://www.coursera.org/professional-certificates/sales-development-representative",
+        "hours": 6,
+        "course": "4/4 · Coursera · Salesforce — Sales Operations / SDR Certificate (Financial Aid R$ 0 ou Plus <= R$ 179/mês · EN)",
         "completed": false,
         "id": "14_1"
       }
     ],
     "marketMilestone": {
-      "role": "Domínio de Venda Consultiva & CRM Bancário (R$ 0)",
-      "description": "Certificados HubSpot + badges Salesforce CRM + ANBIMA Edu + B3 Educação prontos para provar execução comercial estruturada."
+      "role": "Domínio de Venda Consultiva & CRM Global",
+      "description": "Certificados HubSpot + badges Salesforce Trailhead + formação Salesforce Coursera comprovando inglês e domínio de CRM."
     }
   },
   {
     "id": 15,
     "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "faseLabel": "Módulo 4: Simulações Práticas de Grandes Bancos — The Forage (Gratuito · R$ 0)",
+    "title": "1/4 · Bank of America — The Private Bank Job Simulation (Gratuito · R$ 0 · 3h · EN)",
+    "nivel": "pleno",
+    "tasks": [
+      {
+        "text": "Concluir simulação oficial do Bank of America no Forage (relacionamento alta renda, preparação de reunião e estratégia patrimonial) + certificado oficial.",
+        "platform": "The Forage · Bank of America (Gratuito · R$ 0)",
+        "link": "https://www.theforage.com/simulations/bank-of-america/private-bank-job-simulation",
+        "hours": 3,
+        "course": "1/4 · Bank of America — The Private Bank Job Simulation (Gratuito · R$ 0 · 3h · EN)",
+        "completed": false,
+        "id": "15_1"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "fase": "fase4",
+    "faseLabel": "Módulo 4: Simulações Práticas de Grandes Bancos — The Forage (Gratuito · R$ 0)",
+    "title": "2/4 · PNC Bank — Banking: Building Career Skills / Relationship Manager PJ (Gratuito · R$ 0 · 4h · EN)",
+    "nivel": "pleno",
+    "tasks": [
+      {
+        "text": "Concluir simulação do PNC Bank no catálogo Banking do Forage (papel de Relationship Manager atendendo PMEs, fluxo de caixa e gestão de risco de carteira) + certificado.",
+        "platform": "The Forage · PNC Bank (Gratuito · R$ 0)",
+        "link": "https://www.theforage.com/simulations?careers=finance-banking",
+        "hours": 4,
+        "course": "2/4 · PNC Bank — Banking: Building Career Skills / Relationship Manager PJ (Gratuito · R$ 0 · 4h · EN)",
+        "completed": false,
+        "id": "16_1"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "fase": "fase4",
+    "faseLabel": "Módulo 4: Simulações Práticas de Grandes Bancos — The Forage (Gratuito · R$ 0)",
+    "title": "3/4 · Citi — Personal / Institutional Banking Job Simulation (Gratuito · R$ 0 · 5h · EN)",
+    "nivel": "pleno",
+    "tasks": [
+      {
+        "text": "Concluir simulação do Citi no Forage (análise de base de clientes, necessidades de mercado e estruturação de proposta comercial em Excel/PPT) + certificado.",
+        "platform": "The Forage · Citi (Gratuito · R$ 0)",
+        "link": "https://www.theforage.com/simulations?careers=finance-banking",
+        "hours": 5,
+        "course": "3/4 · Citi — Personal / Institutional Banking Job Simulation (Gratuito · R$ 0 · 5h · EN)",
+        "completed": false,
+        "id": "17_1"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "fase": "fase4",
+    "faseLabel": "Módulo 4: Simulações Práticas de Grandes Bancos — The Forage (Gratuito · R$ 0)",
+    "title": "4/4 · J.P. Morgan Chase — Excel Skills / Banking Job Simulation (Gratuito · R$ 0 · 4h · EN)",
+    "nivel": "pleno",
+    "tasks": [
+      {
+        "text": "Concluir simulação prática do J.P. Morgan no Forage (Excel financeiro aplicado a banco e análise de clientes) + adicionar os 4 certificados Forage no CV e LinkedIn.",
+        "platform": "The Forage · J.P. Morgan (Gratuito · R$ 0)",
+        "link": "https://www.theforage.com/simulations?careers=finance-banking",
+        "hours": 4,
+        "course": "4/4 · J.P. Morgan Chase — Excel Skills / Banking Job Simulation (Gratuito · R$ 0 · 4h · EN)",
+        "completed": false,
+        "id": "18_1"
+      }
+    ],
+    "marketMilestone": {
+      "role": "4 Simulações Práticas de Bancos Globais no CV (R$ 0)",
+      "description": "Bank of America, PNC Bank (PJ), Citi e J.P. Morgan concluídos no Forage — quebra a barreira de 'zero experiência bancária'."
+    }
+  },
+  {
+    "id": 19,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
     "nivel": "pleno",
     "tasks": [
@@ -322,14 +398,14 @@
         "hours": 6,
         "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
         "completed": false,
-        "id": "15_1"
+        "id": "19_1"
       }
     ]
   },
   {
-    "id": 16,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 20,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
     "nivel": "pleno",
     "tasks": [
@@ -340,14 +416,14 @@
         "hours": 4,
         "course": "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
         "completed": false,
-        "id": "16_1"
+        "id": "20_1"
       }
     ]
   },
   {
-    "id": 17,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 21,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
     "nivel": "pleno",
     "tasks": [
@@ -358,14 +434,14 @@
         "hours": 6,
         "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
         "completed": false,
-        "id": "17_1"
+        "id": "21_1"
       }
     ]
   },
   {
-    "id": 18,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 22,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
     "nivel": "pleno",
     "tasks": [
@@ -376,14 +452,14 @@
         "hours": 6,
         "course": "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
         "completed": false,
-        "id": "18_1"
+        "id": "22_1"
       }
     ]
   },
   {
-    "id": 19,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 23,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
     "nivel": "pleno",
     "tasks": [
@@ -394,14 +470,14 @@
         "hours": 8,
         "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
         "completed": false,
-        "id": "19_1"
+        "id": "23_1"
       }
     ]
   },
   {
-    "id": 20,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 24,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
     "nivel": "pleno",
     "tasks": [
@@ -412,14 +488,14 @@
         "hours": 6,
         "course": "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
         "completed": false,
-        "id": "20_1"
+        "id": "24_1"
       }
     ]
   },
   {
-    "id": 21,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 25,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
     "nivel": "pleno",
     "tasks": [
@@ -430,14 +506,14 @@
         "hours": 8,
         "course": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
         "completed": false,
-        "id": "21_1"
+        "id": "25_1"
       }
     ]
   },
   {
-    "id": 22,
-    "fase": "fase4",
-    "faseLabel": "Módulo 4: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
+    "id": 26,
+    "fase": "fase5",
+    "faseLabel": "Módulo 5: Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
     "title": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
     "nivel": "pleno",
     "tasks": [
@@ -448,7 +524,7 @@
         "hours": 4,
         "course": "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
         "completed": false,
-        "id": "22_1"
+        "id": "26_1"
       }
     ],
     "marketMilestone": {
@@ -457,9 +533,9 @@
     }
   },
   {
-    "id": 23,
-    "fase": "fase5",
-    "faseLabel": "Módulo 5: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
+    "id": 27,
+    "fase": "fase6",
+    "faseLabel": "Módulo 6: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
     "title": "1/4 · Sebrae — Gestão de Equipe de Vendas & Gestão de Pessoas (Gratuito · R$ 0 · 10h)",
     "nivel": "senior",
     "tasks": [
@@ -470,14 +546,14 @@
         "hours": 5,
         "course": "1/4 · Sebrae — Gestão de Equipe de Vendas & Gestão de Pessoas (Gratuito · R$ 0 · 10h)",
         "completed": false,
-        "id": "23_1"
+        "id": "27_1"
       }
     ]
   },
   {
-    "id": 24,
-    "fase": "fase5",
-    "faseLabel": "Módulo 5: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
+    "id": 28,
+    "fase": "fase6",
+    "faseLabel": "Módulo 6: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
     "title": "1/4 · Sebrae — Gestão de Equipe de Vendas & Gestão de Pessoas (Gratuito · R$ 0 · 10h)",
     "nivel": "senior",
     "tasks": [
@@ -488,15 +564,15 @@
         "hours": 5,
         "course": "1/4 · Sebrae — Gestão de Equipe de Vendas & Gestão de Pessoas (Gratuito · R$ 0 · 10h)",
         "completed": false,
-        "id": "24_1"
+        "id": "28_1"
       }
     ]
   },
   {
-    "id": 25,
-    "fase": "fase5",
-    "faseLabel": "Módulo 5: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
-    "title": "2/4 · HubSpot Academy — Sales Management Training (Gratuito · R$ 0 · 6h)",
+    "id": 29,
+    "fase": "fase6",
+    "faseLabel": "Módulo 6: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
+    "title": "2/4 · HubSpot Academy — Sales Management Training (Gratuito · R$ 0 · 6h · EN)",
     "nivel": "senior",
     "tasks": [
       {
@@ -504,16 +580,16 @@
         "platform": "HubSpot Academy (Gratuito · R$ 0)",
         "link": "https://academy.hubspot.com/courses/sales-management",
         "hours": 6,
-        "course": "2/4 · HubSpot Academy — Sales Management Training (Gratuito · R$ 0 · 6h)",
+        "course": "2/4 · HubSpot Academy — Sales Management Training (Gratuito · R$ 0 · 6h · EN)",
         "completed": false,
-        "id": "25_1"
+        "id": "29_1"
       }
     ]
   },
   {
-    "id": 26,
-    "fase": "fase5",
-    "faseLabel": "Módulo 5: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
+    "id": 30,
+    "fase": "fase6",
+    "faseLabel": "Módulo 6: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
     "title": "3/4 · ENAP (EV.G) — Liderança, Gestão de Equipes & Comunicação Assertiva (Gratuito · R$ 0 · 8h)",
     "nivel": "senior",
     "tasks": [
@@ -524,7 +600,7 @@
         "hours": 4,
         "course": "3/4 · ENAP (EV.G) — Liderança, Gestão de Equipes & Comunicação Assertiva (Gratuito · R$ 0 · 8h)",
         "completed": false,
-        "id": "26_1"
+        "id": "30_1"
       },
       {
         "text": "Concluir curso de Comunicação Assertiva e Gestão de Conflitos na ENAP (EV.G) + certificado gratuito.",
@@ -533,14 +609,14 @@
         "hours": 4,
         "course": "3/4 · ENAP (EV.G) — Liderança, Gestão de Equipes & Comunicação Assertiva (Gratuito · R$ 0 · 8h)",
         "completed": false,
-        "id": "26_2"
+        "id": "30_2"
       }
     ]
   },
   {
-    "id": 27,
-    "fase": "fase5",
-    "faseLabel": "Módulo 5: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
+    "id": 31,
+    "fase": "fase6",
+    "faseLabel": "Módulo 6: Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
     "title": "4/4 · Fundação Bradesco — Estratégia de Negócios & Administração (Gratuito · R$ 0 · 6h)",
     "nivel": "senior",
     "tasks": [
@@ -551,7 +627,7 @@
         "hours": 3,
         "course": "4/4 · Fundação Bradesco — Estratégia de Negócios & Administração (Gratuito · R$ 0 · 6h)",
         "completed": false,
-        "id": "27_1"
+        "id": "31_1"
       },
       {
         "text": "Concluir 'Introdução à Administração' ou 'Fundamentos de Gestão de Projetos' na Fundação Bradesco + certificado.",
@@ -560,7 +636,7 @@
         "hours": 3,
         "course": "4/4 · Fundação Bradesco — Estratégia de Negócios & Administração (Gratuito · R$ 0 · 6h)",
         "completed": false,
-        "id": "27_2"
+        "id": "31_2"
       }
     ],
     "marketMilestone": {
@@ -569,193 +645,81 @@
     }
   },
   {
-    "id": 28,
-    "fase": "fase6",
-    "faseLabel": "Módulo 6: Negociação, Gestão de Carteira & Roleplay (R$ 0 + LIT Opcional <= R$ 129/mês)",
-    "title": "1/3 · FGV Online & Santander Open Academy — Negociação e Processos (Gratuito · R$ 0 · 8h)",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Concluir na FGV Online: 'Aspectos Conceituais Associados ao Processo de Negociação' + 'Fundamentos de Gestão por Processos'.",
-        "platform": "FGV Online (Gratuito · R$ 0)",
-        "link": "https://educacao-executiva.fgv.br/cursos/gratuitos",
-        "hours": 4,
-        "course": "1/3 · FGV Online & Santander Open Academy — Negociação e Processos (Gratuito · R$ 0 · 8h)",
-        "completed": false,
-        "id": "28_1"
-      },
-      {
-        "text": "Concluir módulos curtos de Negociação, Liderança e Comunicação Persuasiva no Santander Open Academy + certificados.",
-        "platform": "Santander Open Academy (Gratuito · R$ 0)",
-        "link": "https://www.santanderopenacademy.com/pt_br/index.html",
-        "hours": 4,
-        "course": "1/3 · FGV Online & Santander Open Academy — Negociação e Processos (Gratuito · R$ 0 · 8h)",
-        "completed": false,
-        "id": "28_2"
-      }
-    ]
-  },
-  {
-    "id": 29,
-    "fase": "fase6",
-    "faseLabel": "Módulo 6: Negociação, Gestão de Carteira & Roleplay (R$ 0 + LIT Opcional <= R$ 129/mês)",
-    "title": "2/3 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Dominar métricas reais de gestão de carteira (NNM, ROA, Principalidade, segmentação ABC) e método de reunião consultiva em 4 fases (SPIN).",
-        "platform": "Dossiê · Comercial & CRM (Gratuito · R$ 0)",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
-        "hours": 4,
-        "course": "2/3 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
-        "completed": false,
-        "id": "29_1"
-      },
-      {
-        "text": "Gravar e revisar 4 simulações de roleplay (10 min cada): CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e queda de mercado.",
-        "platform": "Dossiê · Cases Práticos (Gratuito · R$ 0)",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
-        "hours": 4,
-        "course": "2/3 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
-        "completed": false,
-        "id": "29_2"
-      }
-    ]
-  },
-  {
-    "id": 30,
-    "fase": "fase6",
-    "faseLabel": "Módulo 6: Negociação, Gestão de Carteira & Roleplay (R$ 0 + LIT Opcional <= R$ 129/mês)",
-    "title": "3/3 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Gestão Comercial Financeira",
-    "nivel": "senior",
-    "tasks": [
-      {
-        "text": "Opcional (só assinar se couber no orçamento): cursar pílulas de Negociação, Vendas Consultivas e Gestão Comercial no LIT Onlearning (Saint Paul — planos promo ~R$ 98–129/mês). Se quiser custo zero, pular direto para o P7.",
-        "platform": "Saint Paul LIT (Opcional · ~R$ 98–129/mês)",
-        "link": "https://www.lit.com.br/",
-        "hours": 8,
-        "course": "3/3 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Gestão Comercial Financeira",
-        "completed": false,
-        "id": "30_1"
-      }
-    ]
-  },
-  {
-    "id": 31,
-    "fase": "fase7",
-    "faseLabel": "Módulo 7: Gestão Financeira & Crédito para Clientes PJ (Gratuito · R$ 0)",
-    "title": "1/3 · FGV Online — Corporate Finance & Matemática Financeira (Gratuito · R$ 0 · 6h)",
-    "nivel": "staff",
-    "tasks": [
-      {
-        "text": "Concluir 'Fundamentos Aplicados a Corporate Finance' e módulo de matemática financeira / planejamento na FGV Online (base para atender empresários PJ).",
-        "platform": "FGV Online (Gratuito · R$ 0)",
-        "link": "https://educacao-executiva.fgv.br/cursos/gratuitos",
-        "hours": 6,
-        "course": "1/3 · FGV Online — Corporate Finance & Matemática Financeira (Gratuito · R$ 0 · 6h)",
-        "completed": false,
-        "id": "31_1"
-      }
-    ]
-  },
-  {
     "id": 32,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Gestão Financeira & Crédito para Clientes PJ (Gratuito · R$ 0)",
-    "title": "2/3 · Sebrae & Banco Central — Gestão Financeira de PMEs e Crédito (Gratuito · R$ 0 · 6h)",
-    "nivel": "staff",
+    "faseLabel": "Módulo 7: Negociação de Elite (Michigan / Yale) & Roleplay Comercial",
+    "title": "1/4 · University of Michigan — Successful Negotiation (Coursera · Aid R$ 0 / Plus · 10h · EN)",
+    "nivel": "senior",
     "tasks": [
       {
-        "text": "Concluir curso gratuito de Gestão Financeira / Fluxo de Caixa no Sebrae (entender a dor real de capital de giro do pequeno/médio empresário).",
-        "platform": "Sebrae (Gratuito · R$ 0)",
-        "link": "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
-        "hours": 3,
-        "course": "2/3 · Sebrae & Banco Central — Gestão Financeira de PMEs e Crédito (Gratuito · R$ 0 · 6h)",
+        "text": "Concluir módulos 1 a 4 (preparação, BATNA, táticas de barganha, psicologia da negociação e fechamento) — solicitar Financial Aid (R$ 0) ou usar Coursera Plus.",
+        "platform": "Coursera · Univ. of Michigan (Aid R$ 0 / Plus)",
+        "link": "https://www.coursera.org/learn/negotiation-skills",
+        "hours": 6,
+        "course": "1/4 · University of Michigan — Successful Negotiation (Coursera · Aid R$ 0 / Plus · 10h · EN)",
         "completed": false,
         "id": "32_1"
-      },
-      {
-        "text": "Concluir módulos de Cidadania Financeira, finanças comportamentais e crédito consciente no portal do Banco Central.",
-        "platform": "Banco Central do Brasil (Gratuito · R$ 0)",
-        "link": "https://www.bcb.gov.br/cidadaniafinanceira",
-        "hours": 3,
-        "course": "2/3 · Sebrae & Banco Central — Gestão Financeira de PMEs e Crédito (Gratuito · R$ 0 · 6h)",
-        "completed": false,
-        "id": "32_2"
       }
     ]
   },
   {
     "id": 33,
     "fase": "fase7",
-    "faseLabel": "Módulo 7: Gestão Financeira & Crédito para Clientes PJ (Gratuito · R$ 0)",
-    "title": "3/3 · Prateleira Bancária PF/PJ na Prática (Gratuito · R$ 0 · 4h)",
-    "nivel": "staff",
+    "faseLabel": "Módulo 7: Negociação de Elite (Michigan / Yale) & Roleplay Comercial",
+    "title": "1/4 · University of Michigan — Successful Negotiation (Coursera · Aid R$ 0 / Plus · 10h · EN)",
+    "nivel": "senior",
     "tasks": [
       {
-        "text": "Montar guia de bolso de 1 página com pitch consultivo de 2 frases para cada produto: crédito consignado, capital de giro, financiamento, consórcio, seguro vida/prestamista, PGBL/VGBL e maquininha.",
-        "platform": "Dossiê · Produtos PF/PJ (Gratuito · R$ 0)",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#04-dominio-tecnico-produtos",
+        "text": "Concluir módulos finais, avaliação prática e emitir certificado oficial da University of Michigan.",
+        "platform": "Coursera · Univ. of Michigan (Aid R$ 0 / Plus)",
+        "link": "https://www.coursera.org/learn/negotiation-skills",
         "hours": 4,
-        "course": "3/3 · Prateleira Bancária PF/PJ na Prática (Gratuito · R$ 0 · 4h)",
+        "course": "1/4 · University of Michigan — Successful Negotiation (Coursera · Aid R$ 0 / Plus · 10h · EN)",
         "completed": false,
         "id": "33_1"
       }
-    ],
-    "marketMilestone": {
-      "role": "Domínio de Gestão Financeira & Prateleira PJ (R$ 0)",
-      "description": "Pronto para conversar de negócio, caixa e crédito com clientes PF e empresários PJ em entrevistas e agências."
-    }
+    ]
   },
   {
     "id": 34,
-    "fase": "fase8",
-    "faseLabel": "Módulo 8: Reposicionamento & Funil Comercial em Recife (Gratuito · R$ 0)",
-    "title": "1/3 · CV Comercial/Gestão & LinkedIn Reposicionado Sob NDA (Gratuito · R$ 0 · 8h)",
-    "nivel": "staff",
+    "fase": "fase7",
+    "faseLabel": "Módulo 7: Negociação de Elite (Michigan / Yale) & Roleplay Comercial",
+    "title": "2/4 · Yale University — Introduction to Negotiation: A Strategic Playbook (Coursera · 8h · EN)",
+    "nivel": "senior",
     "tasks": [
       {
-        "text": "Montar CV comercial de 1 página destacando Eng. Produção UFPE + CPA/C-Pro R + trilha de Vendas/Gestão/CRM + experiência analítica sob NDA.",
-        "platform": "Dossiê · Estratégia de Ingresso (R$ 0)",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
-        "hours": 4,
-        "course": "1/3 · CV Comercial/Gestão & LinkedIn Reposicionado Sob NDA (Gratuito · R$ 0 · 8h)",
+        "text": "Concluir playbook analítico de negociação de Yale (criação de valor, divisão de ganhos e negociação baseada em princípios) via Audit/Financial Aid (R$ 0) ou Coursera Plus.",
+        "platform": "Coursera · Yale (Aid R$ 0 / Plus)",
+        "link": "https://www.coursera.org/learn/negotiation",
+        "hours": 8,
+        "course": "2/4 · Yale University — Introduction to Negotiation: A Strategic Playbook (Coursera · 8h · EN)",
         "completed": false,
         "id": "34_1"
-      },
-      {
-        "text": "Preparar 6 histórias no método STAR (meta difícil, negociação com stakeholder cético, gestão de conflito, erro corrigido, liderança, ética).",
-        "platform": "Dossiê · Estratégia de Ingresso (R$ 0)",
-        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
-        "hours": 4,
-        "course": "1/3 · CV Comercial/Gestão & LinkedIn Reposicionado Sob NDA (Gratuito · R$ 0 · 8h)",
-        "completed": false,
-        "id": "34_2"
       }
     ]
   },
   {
     "id": 35,
-    "fase": "fase8",
-    "faseLabel": "Módulo 8: Reposicionamento & Funil Comercial em Recife (Gratuito · R$ 0)",
-    "title": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
-    "nivel": "staff",
+    "fase": "fase7",
+    "faseLabel": "Módulo 7: Negociação de Elite (Michigan / Yale) & Roleplay Comercial",
+    "title": "3/4 · FGV Online & Santander Open Academy — Negociação & Processos (Gratuito · R$ 0 · 6h)",
+    "nivel": "senior",
     "tasks": [
       {
-        "text": "Aplicar para Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.",
-        "platform": "Sicredi Carreiras (Gratuito)",
-        "link": "https://www.sicredi.com.br/site/carreiras/",
+        "text": "Concluir na FGV Online: 'Aspectos Conceituais Associados ao Processo de Negociação' + 'Fundamentos de Gestão por Processos'.",
+        "platform": "FGV Online (Gratuito · R$ 0)",
+        "link": "https://educacao-executiva.fgv.br/cursos/gratuitos",
         "hours": 3,
-        "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
+        "course": "3/4 · FGV Online & Santander Open Academy — Negociação & Processos (Gratuito · R$ 0 · 6h)",
         "completed": false,
         "id": "35_1"
       },
       {
-        "text": "Aplicar no portal do Sicoob e cooperativas atuantes em Pernambuco destacando perfil de vendas consultivas, gestão PJ e CPA/C-Pro R.",
-        "platform": "Sicoob Carreiras (Gratuito)",
-        "link": "https://www.sicoob.com.br/web/sicoob/trabalhe-conosco",
+        "text": "Concluir módulo de Negociação / Comunicação Persuasiva no Santander Open Academy + certificado.",
+        "platform": "Santander Open Academy (Gratuito · R$ 0)",
+        "link": "https://www.santanderopenacademy.com/pt_br/index.html",
         "hours": 3,
-        "course": "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
+        "course": "3/4 · FGV Online & Santander Open Academy — Negociação & Processos (Gratuito · R$ 0 · 6h)",
         "completed": false,
         "id": "35_2"
       }
@@ -763,33 +727,212 @@
   },
   {
     "id": 36,
-    "fase": "fase8",
-    "faseLabel": "Módulo 8: Reposicionamento & Funil Comercial em Recife (Gratuito · R$ 0)",
-    "title": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
-    "nivel": "staff",
+    "fase": "fase7",
+    "faseLabel": "Módulo 7: Negociação de Elite (Michigan / Yale) & Roleplay Comercial",
+    "title": "4/4 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
+    "nivel": "senior",
     "tasks": [
       {
-        "text": "Aplicar no portal do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass) e abordar gerentes de agência de Recife.",
-        "platform": "Itaú Carreiras (Gratuito)",
-        "link": "https://carreiras.itau.com.br/",
-        "hours": 2,
-        "course": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
+        "text": "Dominar métricas reais de gestão de carteira (NNM, ROA, Principalidade, segmentação ABC) e método de reunião consultiva em 4 fases (SPIN).",
+        "platform": "Dossiê · Comercial & CRM (Gratuito · R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
+        "hours": 4,
+        "course": "4/4 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
         "completed": false,
         "id": "36_1"
       },
       {
-        "text": "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo 5–10 abordagens/semana.",
-        "platform": "Bradesco Carreiras (Gratuito)",
-        "link": "https://banco.bradesco/html/classic/sobre/trabalhe-conosco/index.shtm",
-        "hours": 2,
-        "course": "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
+        "text": "Gravar e revisar 4 simulações de roleplay (10 min cada): CDB de banco digital, empresário PJ com crédito caro, objeção de seguro/consórcio e queda de mercado.",
+        "platform": "Dossiê · Cases Práticos (Gratuito · R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
+        "hours": 4,
+        "course": "4/4 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
         "completed": false,
         "id": "36_2"
       }
     ],
     "marketMilestone": {
+      "role": "Domínio de Negociação Internacional & Roleplay Bancário",
+      "description": "University of Michigan + Yale + FGV + 4 roleplays práticos gravados — pronto para qualquer dinâmica comercial."
+    }
+  },
+  {
+    "id": 37,
+    "fase": "fase8",
+    "faseLabel": "Módulo 8: Finanças Corporativas & Mercado p/ Vender PJ/Alta Renda (Wharton / Yale / B3)",
+    "title": "1/3 · Wharton (UPenn) — Corporate Finance & Financial Modeling (Coursera · 12h · EN)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Concluir 'Introduction to Corporate Finance' de Wharton (valor do dinheiro no tempo, risco-retorno e orçamento de capital para conversar com clientes PJ).",
+        "platform": "Coursera · Wharton (Aid R$ 0 / Plus)",
+        "link": "https://www.coursera.org/learn/wharton-finance",
+        "hours": 6,
+        "course": "1/3 · Wharton (UPenn) — Corporate Finance & Financial Modeling (Coursera · 12h · EN)",
+        "completed": false,
+        "id": "37_1"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "fase": "fase8",
+    "faseLabel": "Módulo 8: Finanças Corporativas & Mercado p/ Vender PJ/Alta Renda (Wharton / Yale / B3)",
+    "title": "1/3 · Wharton (UPenn) — Corporate Finance & Financial Modeling (Coursera · 12h · EN)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Fazer módulos práticos de fluxo de caixa e análise de risco em Excel na 'Wharton Business and Financial Modeling Specialization' (Audit/Aid R$ 0 ou Plus).",
+        "platform": "Coursera · Wharton (Aid R$ 0 / Plus)",
+        "link": "https://www.coursera.org/specializations/wharton-business-financial-modeling",
+        "hours": 6,
+        "course": "1/3 · Wharton (UPenn) — Corporate Finance & Financial Modeling (Coursera · 12h · EN)",
+        "completed": false,
+        "id": "38_1"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "fase": "fase8",
+    "faseLabel": "Módulo 8: Finanças Corporativas & Mercado p/ Vender PJ/Alta Renda (Wharton / Yale / B3)",
+    "title": "2/3 · Yale University — Financial Markets (Prof. Robert Shiller · Coursera · 6h · EN)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Concluir blocos principais de 'Financial Markets' (bancos, seguros, gestão de risco, finanças comportamentais e mercados globais) via Audit/Aid R$ 0 ou Plus.",
+        "platform": "Coursera · Yale (Aid R$ 0 / Plus)",
+        "link": "https://www.coursera.org/learn/financial-markets-global",
+        "hours": 6,
+        "course": "2/3 · Yale University — Financial Markets (Prof. Robert Shiller · Coursera · 6h · EN)",
+        "completed": false,
+        "id": "39_1"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "fase": "fase8",
+    "faseLabel": "Módulo 8: Finanças Corporativas & Mercado p/ Vender PJ/Alta Renda (Wharton / Yale / B3)",
+    "title": "3/3 · ANBIMA Edu + B3 Educação + BCB + Sebrae PJ (Gratuito · R$ 0 · 8h)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Emitir microcertificações gratuitas no ANBIMA Edu ('Planejamento de Investimentos') e B3 Educação ('Carreira e Produtos do Mercado Financeiro').",
+        "platform": "ANBIMA Edu & B3 Educação (Gratuito · R$ 0)",
+        "link": "https://edu.b3.com.br/",
+        "hours": 4,
+        "course": "3/3 · ANBIMA Edu + B3 Educação + BCB + Sebrae PJ (Gratuito · R$ 0 · 8h)",
+        "completed": false,
+        "id": "40_1"
+      },
+      {
+        "text": "Concluir módulo de Fluxo de Caixa PJ (Sebrae) + Cidadania Financeira (BCB) e montar ficha de 1 página da prateleira PF/PJ (consignado, giro, consórcio, seguros, PGBL/VGBL, adquirência).",
+        "platform": "Banco Central & Sebrae (Gratuito · R$ 0)",
+        "link": "https://www.bcb.gov.br/cidadaniafinanceira",
+        "hours": 4,
+        "course": "3/3 · ANBIMA Edu + B3 Educação + BCB + Sebrae PJ (Gratuito · R$ 0 · 8h)",
+        "completed": false,
+        "id": "40_2"
+      }
+    ],
+    "marketMilestone": {
+      "role": "Base Financeira Internacional & Prateleira PF/PJ",
+      "description": "Wharton + Yale + ANBIMA Edu + B3 Educação + prateleira completa PF/PJ prontos para atendimento consultivo."
+    }
+  },
+  {
+    "id": 41,
+    "fase": "fase9",
+    "faseLabel": "Módulo 9: Portfólio Excel Comercial, CV (BR/EN) & Funil Recife (Gratuito · R$ 0)",
+    "title": "1/3 · 2 Projetos Práticos em Excel para Diferenciar na Entrevista (Gratuito · R$ 0 · 6h)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Construir Planilha #1 — Simulador Líquido Pós-IR (CDB vs LCI/LCA vs Tesouro vs Poupança) com tabela regressiva automática para usar em cases e entrevistas.",
+        "platform": "Dossiê · Ferramentas Práticas (Gratuito · R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
+        "hours": 3,
+        "course": "1/3 · 2 Projetos Práticos em Excel para Diferenciar na Entrevista (Gratuito · R$ 0 · 6h)",
+        "completed": false,
+        "id": "41_1"
+      },
+      {
+        "text": "Construir Planilha #2 — Dashboard de Carteira ABC & Funil Comercial (NNM, Principalidade, Metas, Conversão e Vencimentos D-30) para provar visão de gestor.",
+        "platform": "Dossiê · Comercial & CRM (Gratuito · R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
+        "hours": 3,
+        "course": "1/3 · 2 Projetos Práticos em Excel para Diferenciar na Entrevista (Gratuito · R$ 0 · 6h)",
+        "completed": false,
+        "id": "41_2"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "fase": "fase9",
+    "faseLabel": "Módulo 9: Portfólio Excel Comercial, CV (BR/EN) & Funil Recife (Gratuito · R$ 0)",
+    "title": "2/3 · CV Comercial/Gestão (BR + EN) Sob NDA & 6 Histórias STAR (Gratuito · R$ 0 · 6h)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Montar CV comercial de 1 página destacando Eng. Produção UFPE + CPA/C-Pro R + Forage (BofA/PNC/Citi/JPM) + Michigan/Wharton/Salesforce + Vendas/Gestão sob NDA.",
+        "platform": "Dossiê · Estratégia de Ingresso (R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
+        "hours": 3,
+        "course": "2/3 · CV Comercial/Gestão (BR + EN) Sob NDA & 6 Histórias STAR (Gratuito · R$ 0 · 6h)",
+        "completed": false,
+        "id": "42_1"
+      },
+      {
+        "text": "Treinar 6 histórias STAR em português (e 2 em inglês): meta sob pressão, negociação com stakeholder cético, conflito resolvido, erro corrigido, liderança e ética.",
+        "platform": "Dossiê · Estratégia de Ingresso (R$ 0)",
+        "link": "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
+        "hours": 3,
+        "course": "2/3 · CV Comercial/Gestão (BR + EN) Sob NDA & 6 Histórias STAR (Gratuito · R$ 0 · 6h)",
+        "completed": false,
+        "id": "42_2"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "fase": "fase9",
+    "faseLabel": "Módulo 9: Portfólio Excel Comercial, CV (BR/EN) & Funil Recife (Gratuito · R$ 0)",
+    "title": "3/3 · Funil Recife — Cooperativas & Bancos Privados (Gratuito · R$ 0 · 10h)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Aplicar no Sicredi e Sicoob/Unicred em Recife/RMR (Assistente de Negócios / Agente de Atendimento) + abordar gerentes locais no LinkedIn.",
+        "platform": "Sicredi & Sicoob Carreiras (Gratuito)",
+        "link": "https://www.sicredi.com.br/site/carreiras/",
+        "hours": 5,
+        "course": "3/3 · Funil Recife — Cooperativas & Bancos Privados (Gratuito · R$ 0 · 10h)",
+        "completed": false,
+        "id": "43_1"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "fase": "fase9",
+    "faseLabel": "Módulo 9: Portfólio Excel Comercial, CV (BR/EN) & Funil Recife (Gratuito · R$ 0)",
+    "title": "3/3 · Funil Recife — Cooperativas & Bancos Privados (Gratuito · R$ 0 · 10h)",
+    "nivel": "staff",
+    "tasks": [
+      {
+        "text": "Aplicar no Itaú, Bradesco e Santander em Recife (Agente Comercial / Assistente Alta Renda / Uniclass / Select / Prime) mantendo 5–10 abordagens/semana.",
+        "platform": "Itaú & Bradesco Carreiras (Gratuito)",
+        "link": "https://carreiras.itau.com.br/",
+        "hours": 5,
+        "course": "3/3 · Funil Recife — Cooperativas & Bancos Privados (Gratuito · R$ 0 · 10h)",
+        "completed": false,
+        "id": "44_1"
+      }
+    ],
+    "marketMilestone": {
       "role": "Ingresso Comercial em Banco / Cooperativa (Recife)",
-      "description": "Entrada CLT assinada (Assistente de Negócios, Agente Comercial ou Gerente Jr.) com foco em vendas e gestão de carteira."
+      "description": "Entrada CLT assinada com portfólio comercial real, certificações ANBIMA e chancelas internacionais no CV."
     }
   }
 ]

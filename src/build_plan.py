@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
 """Gera data/comercial_weeks.json e data/comercial_route.json de forma determinística.
 
-Plano de estudos focado em VENDAS CONSULTIVAS + GESTÃO COMERCIAL/DE PESSOAS para a área bancária (Recife):
-- ~66% da carga em Vendas, Atendimento, CRM (HubSpot/Salesforce), Negociação, Gestão Comercial,
-  Gestão de Equipes/Liderança e Gestão Financeira PJ
-- ~34% nas 2 certificações comerciais obrigatórias (CPA R$ 225 + C-Pro R R$ 500)
-- Prioridade absoluta para cursos gratuitos com certificado (R$ 0); pagos opcionais <= R$ 200/mês
+Plano de estudos focado em VENDAS CONSULTIVAS + GESTÃO COMERCIAL/DE PESSOAS + PESO NO CV BANCÁRIO (BR + Inglês):
+- Prioridade absoluta para cursos 100% gratuitos com certificado (The Forage — Bank of America/PNC/Citi/J.P. Morgan,
+  HubSpot Academy, Salesforce Trailhead, Sebrae, FGV, Fundação Bradesco, ENAP, ANBIMA Edu, B3 Educação, BCB)
+- Cursos internacionais de elite no Coursera (Michigan, Yale, Wharton, Salesforce) via Financial Aid/Audit (R$ 0)
+  ou Coursera Plus (~R$ 179/mês mensal / ~R$ 102/mês anual — dentro do teto de R$ 200/mês)
+- Certificações comerciais obrigatórias: CPA (R$ 225) + C-Pro R (R$ 500) = R$ 725 total
 """
 from __future__ import annotations
 
@@ -22,19 +23,19 @@ LEVELS = {
         "meta": "Aprovar na CPA (R$ 225) + concluir base gratuita de atendimento, experiência do cliente e vendas (R$ 0)",
     },
     "pleno": {
-        "nome": "Consultiva, CRM & C-Pro R",
-        "pilares": [3, 4],
-        "meta": "Dominar venda consultiva, CRM (HubSpot/Salesforce) e aprovar na C-Pro R (R$ 500)",
+        "nome": "CRM, Forage & C-Pro R",
+        "pilares": [3, 4, 5],
+        "meta": "Dominar CRM (HubSpot/Salesforce), fechar simulações Forage (BofA/PNC/Citi/JPM) e aprovar na C-Pro R (R$ 500)",
     },
     "senior": {
         "nome": "Gestão, Liderança & Negociação",
-        "pilares": [5, 6],
-        "meta": "Gestão comercial, metas, gestão de equipes/liderança, negociação e roleplay (R$ 0 + LIT opcional)",
+        "pilares": [6, 7],
+        "meta": "Gestão comercial/equipes (Sebrae/HubSpot/ENAP/Bradesco) + Negociação (Michigan/Yale) e roleplay SPIN",
     },
     "staff": {
-        "nome": "Gestão PJ & Ingresso Recife",
-        "pilares": [7, 8],
-        "meta": "Gestão financeira/crédito PJ (R$ 0) + CV comercial e funil ativo em cooperativas e bancos de Recife",
+        "nome": "Finanças PJ, Excel & Ingresso",
+        "pilares": [8, 9],
+        "meta": "Wharton/Yale/ANBIMA/B3 para clientes PJ + 2 projetos Excel no portfólio + funil ativo em Recife",
     },
 }
 
@@ -50,26 +51,36 @@ INTROS = {
         ],
     },
     2: {
-        "nome": "Atendimento Consultivo, Experiência do Cliente & Vendas (Gratuito · R$ 0)",
-        "oque": "Fundação prática de vendas e atendimento com 4 instituições fortes no mercado brasileiro: Sebrae, FGV Online e Fundação Bradesco — 100% gratuito com certificados/declarações.",
-        "porque": "Constrói repertório comercial real (escuta ativa, jornada do cliente, funil de vendas, negociação básica) gastando R$ 0 e adicionando marcas reconhecidas no currículo bancário.",
+        "nome": "Atendimento, Experiência do Cliente & Vendas BR (Gratuito · R$ 0)",
+        "oque": "Fundação prática de vendas e atendimento com 3 instituições reconhecidas pelo RH brasileiro: Sebrae, FGV Online e Fundação Bradesco — 100% gratuito com certificados/declarações.",
+        "porque": "Constrói vocabulário comercial real (escuta ativa, jornada do cliente, administração de vendas, negociação básica) gastando R$ 0 e adicionando marcas que o recrutador local reconhece de imediato.",
         "sai": [
-            "Domínio de atendimento consultivo, gestão de reclamações e fidelização (Sebrae + Bradesco)",
-            "Base formal de Administração de Vendas e Experiência do Cliente (FGV)",
-            "Certificados gratuitos prontos para LinkedIn e Gupy",
+            "Certificados gratuitos do Sebrae em Atendimento, Comunicação em Vendas e Negociação",
+            "Declarações FGV em Administração de Vendas e Experiência do Cliente",
+            "Certificados Fundação Bradesco em Atendimento ao Público e Comunicação Empresarial",
         ],
     },
     3: {
-        "nome": "Venda Consultiva B2B, CRM & Prateleira de Mercado (Gratuito · R$ 0)",
-        "oque": "Treinamento gratuito nas metodologias e CRMs mais usados no mercado comercial (HubSpot Academy + Salesforce Trailhead) combinado com cursos oficiais da ANBIMA Edu e B3 Educação.",
-        "porque": "Bancos privados (Itaú, Bradesco, Santander) e cooperativas operam metas via CRM (especialmente Salesforce) e cobram abordagem consultiva. Saber gerir pipeline e carteira no CRM te diferencia imediatamente.",
+        "nome": "Venda Consultiva, CRM & Operação Comercial (HubSpot + Salesforce)",
+        "oque": "Certificações internacionais gratuitas da HubSpot Academy + badges práticos no Salesforce Trailhead + formação Salesforce Sales Operations / SDR no Coursera (Financial Aid R$ 0 ou Coursera Plus ~R$ 179/mês).",
+        "porque": "Itaú, Bradesco, Santander e grandes cooperativas operam metas e carteiras em CRM (especialmente Salesforce). Provar domínio de CRM + operação de pipeline em inglês te destaca drasticamente na triagem.",
         "sai": [
-            "Certificados gratuitos de Inbound Sales e Frictionless Sales (HubSpot Academy)",
-            "Domínio prático de CRM, gestão de carteira e pipeline (Salesforce Trailhead)",
-            "Microcertificações gratuitas de produtos e planejamento (ANBIMA Edu + B3 Educação)",
+            "Certificados HubSpot Academy (Inbound Sales + Frictionless Sales — R$ 0)",
+            "Badges práticos de CRM, Contas e Pipeline no Salesforce Trailhead (R$ 0)",
+            "Certificado profissional Salesforce (Sales Operations ou SDR) via Coursera",
         ],
     },
     4: {
+        "nome": "Simulações Práticas de Grandes Bancos — The Forage (Gratuito · R$ 0)",
+        "oque": "Simulações de trabalho real (2h a 6h cada) criadas oficialmente por Bank of America, PNC Bank, Citi e J.P. Morgan na plataforma The Forage — 100% gratuitas, em inglês e com certificado oficial do banco.",
+        "porque": "Matam a principal objeção de quem entra de fora ('nunca trabalhou em banco'), provam inglês profissional na prática e colocam 4 nomes globais de bancos no seu currículo sem gastar um centavo.",
+        "sai": [
+            "Certificado Bank of America (Private Bank — relacionamento com clientes alta renda)",
+            "Certificado PNC Bank (Relationship Manager atendendo pequenas empresas PJ)",
+            "Certificados Citi (Personal/Institutional Banking) e J.P. Morgan (Excel/Banking)",
+        ],
+    },
+    5: {
         "nome": "Certificação C-Pro R (ANBIMA — Relacionamento · Taxa R$ 500)",
         "oque": "Certificação comercial da nova trilha em Y da ANBIMA (45 questões: 30 contextualizadas + 15 cases/árvores de decisão, 2h30). Estudo pelo ANBIMA Edu (R$ 0) + TopInvest Simulados opcional (R$ 39,90/mês).",
         "porque": "É a certificação feita exatamente para quem quer atuar em vendas e gestão de carteira em bancos (Gerente de Relacionamento PF/PJ, Assistente Alta Renda, Cooperativas).",
@@ -79,44 +90,44 @@ INTROS = {
             "Certificado C-Pro R ativo no currículo",
         ],
     },
-    5: {
-        "nome": "Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
-        "oque": "Núcleo duro de gestão comercial e liderança com cursos gratuitos de Sebrae, HubSpot Academy (Sales Management), ENAP (EV.G) e Fundação Bradesco.",
-        "porque": "No banco, você não é apenas um vendedor avulso: você gere uma carteira (metas, indicadores, previsão de receita/forecast, priorização e trabalho em equipe). Esse módulo constrói postura de gestor desde a entrada.",
-        "sai": [
-            "Gestão de metas, indicadores comerciais, forecast e coaching (Sebrae + HubSpot Sales Management)",
-            "Fundamentos de Liderança, Gestão de Equipes e Comunicação Assertiva (ENAP + Sebrae)",
-            "Visão de Estratégia de Negócios e Administração (Fundação Bradesco)",
-        ],
-    },
     6: {
-        "nome": "Negociação, Gestão de Carteira & Roleplay (R$ 0 + LIT Opcional <= R$ 129/mês)",
-        "oque": "Negociação estruturada (FGV + Santander Open Academy), prática falada de SPIN Selling e objeções de agência + opção paga enxuta de escola de negócios dentro do teto (Saint Paul LIT ~R$ 98–129/mês).",
-        "porque": "Consolida toda a teoria de vendas e gestão na hora H: conduzir reuniões difíceis, defender taxa/margem sem dar desconto à toa e passar com folga no roleplay da entrevista.",
+        "nome": "Gestão Comercial, Metas, Equipes & Liderança (Gratuito · R$ 0)",
+        "oque": "Núcleo de gestão comercial e pessoas com cursos gratuitos de Sebrae, HubSpot Academy (Sales Management), ENAP (EV.G) e Fundação Bradesco.",
+        "porque": "No banco, você gere uma carteira e metas (forecast, indicadores, priorização e trabalho em equipe). Esse módulo constrói repertório de gestor comercial desde o primeiro dia.",
         "sai": [
-            "Domínio de processo de negociação e comunicação persuasiva (FGV + Santander Open Academy)",
-            "4 roleplays comerciais gravados (CDB de concorrente, crédito PJ, seguro/consórcio, marcação a mercado)",
-            "Opcional: módulos de gestão e negociação bancária no Saint Paul LIT (<= R$ 129/mês)",
+            "Gestão de metas, indicadores, forecast e coaching (Sebrae + HubSpot Sales Management)",
+            "Liderança, Gestão de Equipes e Comunicação Assertiva (ENAP + Sebrae)",
+            "Estratégia de Negócios e fundamentos de administração (Fundação Bradesco)",
         ],
     },
     7: {
-        "nome": "Gestão Financeira & Crédito para Clientes PJ (Gratuito · R$ 0)",
-        "oque": "Base gratuita de gestão financeira corporativa e PMEs (FGV Corporate Finance, Sebrae Gestão Financeira e Banco Central) aplicada à venda consultiva de crédito e produtos PJ.",
-        "porque": "Em Recife, a porta comercial mais rentável (especialmente em cooperativas como Sicredi/Sicoob e segmentos PJ) exige entender fluxo de caixa, capital de giro e gestão financeira do empresário.",
+        "nome": "Negociação de Elite (Michigan / Yale) & Roleplay Comercial",
+        "oque": "Os dois cursos de negociação mais respeitados do Coursera — University of Michigan (George Siedel) e Yale University — (Financial Aid/Audit R$ 0 ou Coursera Plus <= R$ 179/mês) + FGV/Santander + 4 roleplays gravados.",
+        "porque": "Eleva sua capacidade de conduzir reuniões difíceis, defender taxa/margem sem ceder preço fácil e brilhar nas simulações de venda das entrevistas bancárias — com chancelas de Michigan e Yale no CV.",
         "sai": [
-            "Leitura prática de fluxo de caixa, capital de giro e estrutura de capital de PMEs (FGV + Sebrae)",
-            "Domínio da prateleira real PF/PJ (consignado, giro, consórcio, seguros, previdência, adquirência)",
-            "Argumentação consultiva baseada nos números do negócio do cliente",
+            "Certificado University of Michigan — Successful Negotiation (estratégia, objeções e fechamento)",
+            "Base de negociação analítica de Yale + Processo de Negociação FGV/Santander",
+            "4 roleplays comerciais bancários gravados e revisados (SPIN Selling + gestão de carteira ABC)",
         ],
     },
     8: {
-        "nome": "Reposicionamento & Funil Comercial em Recife (Gratuito · R$ 0)",
-        "oque": "CV comercial/gestão de 1 página (respeitando NDA), 6 histórias STAR e funil semanal de candidaturas + abordagem direta a gerentes de Recife (Sicredi, Sicoob, Unicred, Itaú, Bradesco, Santander).",
-        "porque": "Seu LinkedIn de Backend Dev não conversa com vagas comerciais. Traduzir sua Eng. de Produção UFPE + cursos de vendas/gestão + CPA/C-Pro R e abordar gestores locais é o que converte em contratação.",
+        "nome": "Finanças Corporativas & Mercado p/ Vender PJ/Alta Renda (Wharton / Yale / B3)",
+        "oque": "Wharton (Corporate Finance + Financial Modeling) e Yale (Financial Markets — Robert Shiller) via Coursera (Financial Aid/Audit R$ 0 ou Plus) + microcertificações gratuitas de ANBIMA Edu, B3 Educação, Sebrae e Banco Central.",
+        "porque": "Em Recife, cooperativas e gerências PJ/Alta Renda valorizam quem consegue ler o caixa do empresário e explicar produtos com autoridade — sem precisar de MBA caro.",
         "sai": [
-            "CV focado em vendas, gestão e negócios bancários (100% sob NDA)",
-            "6 histórias STAR treinadas para entrevista com RH e gerente geral",
-            "Funil ativo rodando em cooperativas e bancos privados de Recife até assinar CLT",
+            "Wharton Corporate Finance & modelagem de fluxo de caixa/risco em Excel para clientes PJ",
+            "Yale Financial Markets + microcertificações ANBIMA Edu e B3 Educação",
+            "Guia de bolso da prateleira PF/PJ (crédito, giro, consórcio, seguros, previdência, adquirência)",
+        ],
+    },
+    9: {
+        "nome": "Portfólio Excel Comercial, CV (BR/EN) & Funil Recife (Gratuito · R$ 0)",
+        "oque": "Construção de 2 entregas práticas em Excel voltadas a metas/carteira, reposicionamento do CV sob NDA (destacando Eng. Produção UFPE + ANBIMA + Forage + Coursera + Vendas/Gestão) e funil semanal em Recife.",
+        "porque": "Mostrar na entrevista que você já controla carteira ABC, funil de vendas e rentabilidade líquida no Excel + abordar diretamente gerentes de Sicredi, Sicoob, Itaú, Bradesco e Santander em Recife multiplica sua conversão.",
+        "sai": [
+            "2 projetos práticos em Excel no portfólio (Simulador Pós-IR + Dashboard Carteira ABC & Funil)",
+            "CV comercial/gestão de 1 página sob NDA + 6 histórias STAR treinadas",
+            "Funil semanal ativo em cooperativas e bancos privados de Recife até assinar CLT",
         ],
     },
 }
@@ -185,7 +196,7 @@ MODULES_PLAN = [
             "description": "Barreira regulatória de entrada destravada; currículo liberado para triagem comercial em Recife.",
         },
     ),
-    # --- P2: Atendimento, Experiência do Cliente & Vendas (28h | 100% Gratuito R$ 0) ---
+    # --- P2: Atendimento, Experiência do Cliente & Vendas BR (28h | 100% Gratuito R$ 0) ---
     (
         2,
         "1/4 · Sebrae — Atendimento ao Cliente (Gratuito · R$ 0 · 8h · Certificado)",
@@ -261,17 +272,17 @@ MODULES_PLAN = [
             ),
         ],
         {
-            "role": "Base Comercial & Atendimento Concluída (R$ 0)",
+            "role": "Base Comercial BR Concluída (R$ 0)",
             "description": "Certificados de Sebrae, FGV e Fundação Bradesco em vendas, atendimento e experiência do cliente sem gastar nada.",
         },
     ),
-    # --- P3: Venda Consultiva B2B, CRM & Prateleira de Mercado (26h | 100% Gratuito R$ 0) ---
+    # --- P3: Venda Consultiva, CRM & Operação Comercial (28h | HubSpot + Salesforce) ---
     (
         3,
-        "1/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h)",
+        "1/4 · HubSpot Academy — Inbound Sales / Vendas Consultivas (Gratuito · R$ 0 · 6h · EN)",
         [
             (
-                "Concluir certificação gratuita 'Inbound Sales' (qualificação, discovery consultivo antes de ofertar, condução de reunião e fechamento).",
+                "Concluir certificação internacional 'Inbound Sales' (qualificação, discovery consultivo antes de ofertar, condução de reunião e fechamento).",
                 "HubSpot Academy (Gratuito · R$ 0)",
                 "https://academy.hubspot.com/courses/inbound-sales",
                 6,
@@ -281,7 +292,7 @@ MODULES_PLAN = [
     ),
     (
         3,
-        "2/4 · HubSpot Academy — Frictionless Sales / Funil & Metas (Gratuito · R$ 0 · 4h)",
+        "2/4 · HubSpot Academy — Frictionless Sales / Funil & Metas (Gratuito · R$ 0 · 4h · EN)",
         [
             (
                 "Concluir 'Frictionless Sales' (eliminação de atrito no funil comercial, rotina produtiva de vendas e alinhamento de metas) + certificado.",
@@ -294,10 +305,10 @@ MODULES_PLAN = [
     ),
     (
         3,
-        "3/4 · Salesforce Trailhead — CRM & Gestão de Carteira de Clientes (Gratuito · R$ 0 · 6h)",
+        "3/4 · Salesforce Trailhead — CRM & Gestão de Carteira de Clientes (Gratuito · R$ 0 · 6h · EN)",
         [
             (
-                "Completar trilha gratuita de CRM, Gestão de Contas, Oportunidades e Pipeline no Salesforce Trailhead (CRM usado nos grandes bancos) + badges.",
+                "Completar trilha gratuita de CRM, Gestão de Contas, Oportunidades e Pipeline no Salesforce Trailhead (CRM real dos grandes bancos) + badges.",
                 "Salesforce Trailhead (Gratuito · R$ 0)",
                 "https://trailhead.salesforce.com/",
                 6,
@@ -307,29 +318,85 @@ MODULES_PLAN = [
     ),
     (
         3,
-        "4/4 · ANBIMA Edu & B3 Educação — Produtos & Planejamento (Gratuito · R$ 0 · 10h)",
+        "4/4 · Coursera · Salesforce — Sales Operations / SDR Certificate (Financial Aid R$ 0 ou Plus <= R$ 179/mês · EN)",
         [
             (
-                "Concluir 'Planejamento de Investimentos' e 'Mercado Financeiro de A a Z' no ANBIMA Edu + emitir microcertificações gratuitas.",
-                "ANBIMA Edu (Gratuito · R$ 0)",
-                "https://anbimaedu.com.br/",
-                5,
+                "Cursar módulos centrais de 'Salesforce Sales Operations' (métricas de funil, CRM, previsão de vendas e gestão comercial) — usar Audit/Financial Aid (R$ 0) ou Coursera Plus.",
+                "Coursera · Salesforce (Aid R$ 0 / Plus ~R$ 179/mês)",
+                "https://www.coursera.org/professional-certificates/salesforce-sales-operations",
+                6,
             ),
             (
-                "Concluir 'Carreira no Mercado Financeiro' e módulos de Renda Fixa / Fundos no Hub B3 Educação + certificado B3.",
-                "B3 Educação (Gratuito · R$ 0)",
-                "https://edu.b3.com.br/",
-                5,
+                "Complementar com módulos de prospecção ativa e qualificação do 'Salesforce Sales Development Representative (SDR)' + emitir certificado.",
+                "Coursera · Salesforce (Aid R$ 0 / Plus ~R$ 179/mês)",
+                "https://www.coursera.org/professional-certificates/sales-development-representative",
+                6,
             ),
         ],
         {
-            "role": "Domínio de Venda Consultiva & CRM Bancário (R$ 0)",
-            "description": "Certificados HubSpot + badges Salesforce CRM + ANBIMA Edu + B3 Educação prontos para provar execução comercial estruturada.",
+            "role": "Domínio de Venda Consultiva & CRM Global",
+            "description": "Certificados HubSpot + badges Salesforce Trailhead + formação Salesforce Coursera comprovando inglês e domínio de CRM.",
         },
     ),
-    # --- P4: Certificação C-Pro R ANBIMA (48h | Taxa única R$ 500) ---
+    # --- P4: Simulações Práticas Oficiais de Grandes Bancos — The Forage (16h | 100% Gratuito R$ 0) ---
     (
         4,
+        "1/4 · Bank of America — The Private Bank Job Simulation (Gratuito · R$ 0 · 3h · EN)",
+        [
+            (
+                "Concluir simulação oficial do Bank of America no Forage (relacionamento alta renda, preparação de reunião e estratégia patrimonial) + certificado oficial.",
+                "The Forage · Bank of America (Gratuito · R$ 0)",
+                "https://www.theforage.com/simulations/bank-of-america/private-bank-job-simulation",
+                3,
+            ),
+        ],
+        None,
+    ),
+    (
+        4,
+        "2/4 · PNC Bank — Banking: Building Career Skills / Relationship Manager PJ (Gratuito · R$ 0 · 4h · EN)",
+        [
+            (
+                "Concluir simulação do PNC Bank no catálogo Banking do Forage (papel de Relationship Manager atendendo PMEs, fluxo de caixa e gestão de risco de carteira) + certificado.",
+                "The Forage · PNC Bank (Gratuito · R$ 0)",
+                "https://www.theforage.com/simulations?careers=finance-banking",
+                4,
+            ),
+        ],
+        None,
+    ),
+    (
+        4,
+        "3/4 · Citi — Personal / Institutional Banking Job Simulation (Gratuito · R$ 0 · 5h · EN)",
+        [
+            (
+                "Concluir simulação do Citi no Forage (análise de base de clientes, necessidades de mercado e estruturação de proposta comercial em Excel/PPT) + certificado.",
+                "The Forage · Citi (Gratuito · R$ 0)",
+                "https://www.theforage.com/simulations?careers=finance-banking",
+                5,
+            ),
+        ],
+        None,
+    ),
+    (
+        4,
+        "4/4 · J.P. Morgan Chase — Excel Skills / Banking Job Simulation (Gratuito · R$ 0 · 4h · EN)",
+        [
+            (
+                "Concluir simulação prática do J.P. Morgan no Forage (Excel financeiro aplicado a banco e análise de clientes) + adicionar os 4 certificados Forage no CV e LinkedIn.",
+                "The Forage · J.P. Morgan (Gratuito · R$ 0)",
+                "https://www.theforage.com/simulations?careers=finance-banking",
+                4,
+            ),
+        ],
+        {
+            "role": "4 Simulações Práticas de Bancos Globais no CV (R$ 0)",
+            "description": "Bank of America, PNC Bank (PJ), Citi e J.P. Morgan concluídos no Forage — quebra a barreira de 'zero experiência bancária'.",
+        },
+    ),
+    # --- P5: Certificação C-Pro R ANBIMA (48h | Taxa única R$ 500) ---
+    (
+        5,
         "1/4 · C-Pro R — Módulo 1: Prospecção e Relacionamento (Grátis / R$ 39,90/mês)",
         [
             (
@@ -348,7 +415,7 @@ MODULES_PLAN = [
         None,
     ),
     (
-        4,
+        5,
         "2/4 · C-Pro R — Módulo 2: Análise de Informações do Cliente & API",
         [
             (
@@ -367,7 +434,7 @@ MODULES_PLAN = [
         None,
     ),
     (
-        4,
+        5,
         "3/4 · C-Pro R — Módulo 3: Indicação de Investimentos",
         [
             (
@@ -386,7 +453,7 @@ MODULES_PLAN = [
         None,
     ),
     (
-        4,
+        5,
         "4/4 · C-Pro R — Módulo 4, Árvores de Decisão & Prova Oficial (Taxa R$ 500)",
         [
             (
@@ -407,9 +474,9 @@ MODULES_PLAN = [
             "description": "Habilitação comercial completa para Gerente de Relacionamento PF/PJ, Assistente Alta Renda e Cooperativas.",
         },
     ),
-    # --- P5: Gestão Comercial, Metas, Equipes & Liderança (30h | 100% Gratuito R$ 0) ---
+    # --- P6: Gestão Comercial, Metas, Equipes & Liderança (30h | 100% Gratuito R$ 0) ---
     (
-        5,
+        6,
         "1/4 · Sebrae — Gestão de Equipe de Vendas & Gestão de Pessoas (Gratuito · R$ 0 · 10h)",
         [
             (
@@ -428,8 +495,8 @@ MODULES_PLAN = [
         None,
     ),
     (
-        5,
-        "2/4 · HubSpot Academy — Sales Management Training (Gratuito · R$ 0 · 6h)",
+        6,
+        "2/4 · HubSpot Academy — Sales Management Training (Gratuito · R$ 0 · 6h · EN)",
         [
             (
                 "Concluir certificação 'Sales Management Training' (gestão de processo comercial, forecast de metas, coaching de vendas e métricas de conversão).",
@@ -441,7 +508,7 @@ MODULES_PLAN = [
         None,
     ),
     (
-        5,
+        6,
         "3/4 · ENAP (EV.G) — Liderança, Gestão de Equipes & Comunicação Assertiva (Gratuito · R$ 0 · 8h)",
         [
             (
@@ -460,7 +527,7 @@ MODULES_PLAN = [
         None,
     ),
     (
-        5,
+        6,
         "4/4 · Fundação Bradesco — Estratégia de Negócios & Administração (Gratuito · R$ 0 · 6h)",
         [
             (
@@ -481,29 +548,61 @@ MODULES_PLAN = [
             "description": "Base sólida de gestão de metas, indicadores, pessoas e estratégia (Sebrae, HubSpot, ENAP e Fundação Bradesco).",
         },
     ),
-    # --- P6: Negociação, Gestão de Carteira & Roleplay (24h | R$ 0 + LIT Opcional <= R$ 129/mês) ---
+    # --- P7: Negociação de Elite (Michigan / Yale) & Roleplay Comercial (32h) ---
     (
-        6,
-        "1/3 · FGV Online & Santander Open Academy — Negociação e Processos (Gratuito · R$ 0 · 8h)",
+        7,
+        "1/4 · University of Michigan — Successful Negotiation (Coursera · Aid R$ 0 / Plus · 10h · EN)",
         [
             (
-                "Concluir na FGV Online: 'Aspectos Conceituais Associados ao Processo de Negociação' + 'Fundamentos de Gestão por Processos'.",
-                "FGV Online (Gratuito · R$ 0)",
-                "https://educacao-executiva.fgv.br/cursos/gratuitos",
-                4,
+                "Concluir módulos 1 a 4 (preparação, BATNA, táticas de barganha, psicologia da negociação e fechamento) — solicitar Financial Aid (R$ 0) ou usar Coursera Plus.",
+                "Coursera · Univ. of Michigan (Aid R$ 0 / Plus)",
+                "https://www.coursera.org/learn/negotiation-skills",
+                6,
             ),
             (
-                "Concluir módulos curtos de Negociação, Liderança e Comunicação Persuasiva no Santander Open Academy + certificados.",
-                "Santander Open Academy (Gratuito · R$ 0)",
-                "https://www.santanderopenacademy.com/pt_br/index.html",
+                "Concluir módulos finais, avaliação prática e emitir certificado oficial da University of Michigan.",
+                "Coursera · Univ. of Michigan (Aid R$ 0 / Plus)",
+                "https://www.coursera.org/learn/negotiation-skills",
                 4,
             ),
         ],
         None,
     ),
     (
-        6,
-        "2/3 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
+        7,
+        "2/4 · Yale University — Introduction to Negotiation: A Strategic Playbook (Coursera · 8h · EN)",
+        [
+            (
+                "Concluir playbook analítico de negociação de Yale (criação de valor, divisão de ganhos e negociação baseada em princípios) via Audit/Financial Aid (R$ 0) ou Coursera Plus.",
+                "Coursera · Yale (Aid R$ 0 / Plus)",
+                "https://www.coursera.org/learn/negotiation",
+                8,
+            ),
+        ],
+        None,
+    ),
+    (
+        7,
+        "3/4 · FGV Online & Santander Open Academy — Negociação & Processos (Gratuito · R$ 0 · 6h)",
+        [
+            (
+                "Concluir na FGV Online: 'Aspectos Conceituais Associados ao Processo de Negociação' + 'Fundamentos de Gestão por Processos'.",
+                "FGV Online (Gratuito · R$ 0)",
+                "https://educacao-executiva.fgv.br/cursos/gratuitos",
+                3,
+            ),
+            (
+                "Concluir módulo de Negociação / Comunicação Persuasiva no Santander Open Academy + certificado.",
+                "Santander Open Academy (Gratuito · R$ 0)",
+                "https://www.santanderopenacademy.com/pt_br/index.html",
+                3,
+            ),
+        ],
+        None,
+    ),
+    (
+        7,
+        "4/4 · SPIN Selling, Gestão de Carteira ABC & 4 Roleplays Gravados (Gratuito · R$ 0 · 8h)",
         [
             (
                 "Dominar métricas reais de gestão de carteira (NNM, ROA, Principalidade, segmentação ABC) e método de reunião consultiva em 4 fases (SPIN).",
@@ -518,129 +617,125 @@ MODULES_PLAN = [
                 4,
             ),
         ],
-        None,
+        {
+            "role": "Domínio de Negociação Internacional & Roleplay Bancário",
+            "description": "University of Michigan + Yale + FGV + 4 roleplays práticos gravados — pronto para qualquer dinâmica comercial.",
+        },
     ),
+    # --- P8: Finanças Corporativas & Mercado p/ Vender PJ/Alta Renda (26h) ---
     (
-        6,
-        "3/3 · [OPCIONAL <= R$ 129/mês] Saint Paul LIT — Negociação & Gestão Comercial Financeira",
+        8,
+        "1/3 · Wharton (UPenn) — Corporate Finance & Financial Modeling (Coursera · 12h · EN)",
         [
             (
-                "Opcional (só assinar se couber no orçamento): cursar pílulas de Negociação, Vendas Consultivas e Gestão Comercial no LIT Onlearning (Saint Paul — planos promo ~R$ 98–129/mês). Se quiser custo zero, pular direto para o P7.",
-                "Saint Paul LIT (Opcional · ~R$ 98–129/mês)",
-                "https://www.lit.com.br/",
-                8,
+                "Concluir 'Introduction to Corporate Finance' de Wharton (valor do dinheiro no tempo, risco-retorno e orçamento de capital para conversar com clientes PJ).",
+                "Coursera · Wharton (Aid R$ 0 / Plus)",
+                "https://www.coursera.org/learn/wharton-finance",
+                6,
             ),
-        ],
-        None,
-    ),
-    # --- P7: Gestão Financeira & Crédito para Clientes PJ (16h | 100% Gratuito R$ 0) ---
-    (
-        7,
-        "1/3 · FGV Online — Corporate Finance & Matemática Financeira (Gratuito · R$ 0 · 6h)",
-        [
             (
-                "Concluir 'Fundamentos Aplicados a Corporate Finance' e módulo de matemática financeira / planejamento na FGV Online (base para atender empresários PJ).",
-                "FGV Online (Gratuito · R$ 0)",
-                "https://educacao-executiva.fgv.br/cursos/gratuitos",
+                "Fazer módulos práticos de fluxo de caixa e análise de risco em Excel na 'Wharton Business and Financial Modeling Specialization' (Audit/Aid R$ 0 ou Plus).",
+                "Coursera · Wharton (Aid R$ 0 / Plus)",
+                "https://www.coursera.org/specializations/wharton-business-financial-modeling",
                 6,
             ),
         ],
         None,
     ),
     (
-        7,
-        "2/3 · Sebrae & Banco Central — Gestão Financeira de PMEs e Crédito (Gratuito · R$ 0 · 6h)",
+        8,
+        "2/3 · Yale University — Financial Markets (Prof. Robert Shiller · Coursera · 6h · EN)",
         [
             (
-                "Concluir curso gratuito de Gestão Financeira / Fluxo de Caixa no Sebrae (entender a dor real de capital de giro do pequeno/médio empresário).",
-                "Sebrae (Gratuito · R$ 0)",
-                "https://sebrae.com.br/sites/PortalSebrae/cursosonline",
-                3,
-            ),
-            (
-                "Concluir módulos de Cidadania Financeira, finanças comportamentais e crédito consciente no portal do Banco Central.",
-                "Banco Central do Brasil (Gratuito · R$ 0)",
-                "https://www.bcb.gov.br/cidadaniafinanceira",
-                3,
+                "Concluir blocos principais de 'Financial Markets' (bancos, seguros, gestão de risco, finanças comportamentais e mercados globais) via Audit/Aid R$ 0 ou Plus.",
+                "Coursera · Yale (Aid R$ 0 / Plus)",
+                "https://www.coursera.org/learn/financial-markets-global",
+                6,
             ),
         ],
         None,
     ),
     (
-        7,
-        "3/3 · Prateleira Bancária PF/PJ na Prática (Gratuito · R$ 0 · 4h)",
+        8,
+        "3/3 · ANBIMA Edu + B3 Educação + BCB + Sebrae PJ (Gratuito · R$ 0 · 8h)",
         [
             (
-                "Montar guia de bolso de 1 página com pitch consultivo de 2 frases para cada produto: crédito consignado, capital de giro, financiamento, consórcio, seguro vida/prestamista, PGBL/VGBL e maquininha.",
-                "Dossiê · Produtos PF/PJ (Gratuito · R$ 0)",
-                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#04-dominio-tecnico-produtos",
+                "Emitir microcertificações gratuitas no ANBIMA Edu ('Planejamento de Investimentos') e B3 Educação ('Carreira e Produtos do Mercado Financeiro').",
+                "ANBIMA Edu & B3 Educação (Gratuito · R$ 0)",
+                "https://edu.b3.com.br/",
+                4,
+            ),
+            (
+                "Concluir módulo de Fluxo de Caixa PJ (Sebrae) + Cidadania Financeira (BCB) e montar ficha de 1 página da prateleira PF/PJ (consignado, giro, consórcio, seguros, PGBL/VGBL, adquirência).",
+                "Banco Central & Sebrae (Gratuito · R$ 0)",
+                "https://www.bcb.gov.br/cidadaniafinanceira",
                 4,
             ),
         ],
         {
-            "role": "Domínio de Gestão Financeira & Prateleira PJ (R$ 0)",
-            "description": "Pronto para conversar de negócio, caixa e crédito com clientes PF e empresários PJ em entrevistas e agências.",
+            "role": "Base Financeira Internacional & Prateleira PF/PJ",
+            "description": "Wharton + Yale + ANBIMA Edu + B3 Educação + prateleira completa PF/PJ prontos para atendimento consultivo.",
         },
     ),
-    # --- P8: Reposicionamento & Funil Comercial em Recife (18h | R$ 0) ---
+    # --- P9: Portfólio Excel Comercial, CV (BR/EN) & Funil Recife (22h | R$ 0) ---
     (
-        8,
-        "1/3 · CV Comercial/Gestão & LinkedIn Reposicionado Sob NDA (Gratuito · R$ 0 · 8h)",
+        9,
+        "1/3 · 2 Projetos Práticos em Excel para Diferenciar na Entrevista (Gratuito · R$ 0 · 6h)",
         [
             (
-                "Montar CV comercial de 1 página destacando Eng. Produção UFPE + CPA/C-Pro R + trilha de Vendas/Gestão/CRM + experiência analítica sob NDA.",
-                "Dossiê · Estratégia de Ingresso (R$ 0)",
-                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
-                4,
+                "Construir Planilha #1 — Simulador Líquido Pós-IR (CDB vs LCI/LCA vs Tesouro vs Poupança) com tabela regressiva automática para usar em cases e entrevistas.",
+                "Dossiê · Ferramentas Práticas (Gratuito · R$ 0)",
+                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#09-cases-praticos-simulacoes",
+                3,
             ),
             (
-                "Preparar 6 histórias no método STAR (meta difícil, negociação com stakeholder cético, gestão de conflito, erro corrigido, liderança, ética).",
-                "Dossiê · Estratégia de Ingresso (R$ 0)",
-                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
-                4,
+                "Construir Planilha #2 — Dashboard de Carteira ABC & Funil Comercial (NNM, Principalidade, Metas, Conversão e Vencimentos D-30) para provar visão de gestor.",
+                "Dossiê · Comercial & CRM (Gratuito · R$ 0)",
+                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#07-comercial-relacionamento-elite",
+                3,
             ),
         ],
         None,
     ),
     (
-        8,
-        "2/3 · Funil Recife — Cooperativas de Crédito (Sicredi, Sicoob, Unicred)",
+        9,
+        "2/3 · CV Comercial/Gestão (BR + EN) Sob NDA & 6 Histórias STAR (Gratuito · R$ 0 · 6h)",
         [
             (
-                "Aplicar para Assistente de Negócios / Agente de Atendimento em Recife/RMR no portal do Sicredi e abordar gerentes locais no LinkedIn.",
-                "Sicredi Carreiras (Gratuito)",
+                "Montar CV comercial de 1 página destacando Eng. Produção UFPE + CPA/C-Pro R + Forage (BofA/PNC/Citi/JPM) + Michigan/Wharton/Salesforce + Vendas/Gestão sob NDA.",
+                "Dossiê · Estratégia de Ingresso (R$ 0)",
+                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
+                3,
+            ),
+            (
+                "Treinar 6 histórias STAR em português (e 2 em inglês): meta sob pressão, negociação com stakeholder cético, conflito resolvido, erro corrigido, liderança e ética.",
+                "Dossiê · Estratégia de Ingresso (R$ 0)",
+                "https://pedrogouveia001.github.io/roadmap-bancario-elite/#08-estrategia-carreira-ingresso-global",
+                3,
+            ),
+        ],
+        None,
+    ),
+    (
+        9,
+        "3/3 · Funil Recife — Cooperativas & Bancos Privados (Gratuito · R$ 0 · 10h)",
+        [
+            (
+                "Aplicar no Sicredi e Sicoob/Unicred em Recife/RMR (Assistente de Negócios / Agente de Atendimento) + abordar gerentes locais no LinkedIn.",
+                "Sicredi & Sicoob Carreiras (Gratuito)",
                 "https://www.sicredi.com.br/site/carreiras/",
-                3,
+                5,
             ),
             (
-                "Aplicar no portal do Sicoob e cooperativas atuantes em Pernambuco destacando perfil de vendas consultivas, gestão PJ e CPA/C-Pro R.",
-                "Sicoob Carreiras (Gratuito)",
-                "https://www.sicoob.com.br/web/sicoob/trabalhe-conosco",
-                3,
-            ),
-        ],
-        None,
-    ),
-    (
-        8,
-        "3/3 · Funil Recife — Bancos Privados (Itaú, Bradesco, Santander)",
-        [
-            (
-                "Aplicar no portal do Itaú (Agente Comercial / Assistente Alta Renda / Uniclass) e abordar gerentes de agência de Recife.",
-                "Itaú Carreiras (Gratuito)",
+                "Aplicar no Itaú, Bradesco e Santander em Recife (Agente Comercial / Assistente Alta Renda / Uniclass / Select / Prime) mantendo 5–10 abordagens/semana.",
+                "Itaú & Bradesco Carreiras (Gratuito)",
                 "https://carreiras.itau.com.br/",
-                2,
-            ),
-            (
-                "Aplicar nos portais de Bradesco e Santander (Assistente Comercial / Select / Prime / Novos Talentos) mantendo 5–10 abordagens/semana.",
-                "Bradesco Carreiras (Gratuito)",
-                "https://banco.bradesco/html/classic/sobre/trabalhe-conosco/index.shtm",
-                2,
+                5,
             ),
         ],
         {
             "role": "Ingresso Comercial em Banco / Cooperativa (Recife)",
-            "description": "Entrada CLT assinada (Assistente de Negócios, Agente Comercial ou Gerente Jr.) com foco em vendas e gestão de carteira.",
+            "description": "Entrada CLT assinada com portfólio comercial real, certificações ANBIMA e chancelas internacionais no CV.",
         },
     ),
 ]
